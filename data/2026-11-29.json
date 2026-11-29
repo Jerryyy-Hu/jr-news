@@ -1,0 +1,185 @@
+{
+  "date": "2026-11-29",
+  "windowStart": "2026-11-28T22:00:00+08:00",
+  "windowEnd": "2026-11-29T22:00:00+08:00",
+  "backfilled": false,
+  "outlook": "周末A股和美股都没有新收盘，美国黑五网购增长给零售情绪带来支撑，原油供给和部分科技股的解禁安排仍值得关注。",
+  "coverageNote": "本期覆盖北京时间11/28 22:00之后至11/29 22:00。窗口内A股、美股均无新的常规交易收盘。本期已核实黑五全天网购额，韩国稳市基金的实际缴款和买入、OPEC+正式配额决定均未在截稿前核实。",
+  "featuredArticleIds": [
+    "20261129-us-black-friday-online-final",
+    "20261129-moore-threads-share-disclosures",
+    "20261129-opec-capacity-disagreement"
+  ],
+  "items": [
+    {
+      "id": "20261129-us-black-friday-online-final",
+      "category": "positive",
+      "markets": [
+        "美股"
+      ],
+      "topic": "美国零售与电商",
+      "publishedAt": "2026-11-28T09:07:00-05:00",
+      "timeLabel": "路透11/28 美东09:07报道，对应北京时间22:07",
+      "title": "Adobe确认美国黑五全天网购额为131亿美元",
+      "summary": "Adobe统计美国黑五全天网购额达131亿美元、同比增11.1%，给美股零售和电商企业的旺季收入预期带来支撑。",
+      "highlights": [
+        "全天网购额达131亿美元、同比增11.1%"
+      ],
+      "analysis": "上一期核实的是晚间累计额和全天预测。新公布的全天金额落在此前130亿至134亿美元的预测区间内。美联社援引万事达卡数据称，剔除汽油和汽车后，线上和线下零售合计同比增长5.8%，两组数据覆盖的商家和销售渠道不同。",
+      "knowledge": {
+        "term": "统计口径",
+        "explanation": "统计口径说明一组数据收录哪些对象、来自哪些渠道、覆盖什么时段。购物网站的销售额和包含实体店的总销售额适合回答不同问题。",
+        "example": "假设某商家网上销售从100元升到110元，店内销售仍为100元，网上销售增10%，两个渠道合计只增5%。"
+      },
+      "watch": "观察网络星期一实际销售额，以及零售商财报中的折扣、退货和利润率。",
+      "caveat": "这是Adobe统计口径下的全天销售额，名义金额同时受售价和销量影响。单日销售强劲无法确定整季需求或公司利润。",
+      "sources": [
+        {
+          "name": "Adobe Digital Insights｜美国黑五全天网购实际金额",
+          "url": "https://business.adobe.com/resources/holiday-shopping-report.html",
+          "verification": "full_text"
+        },
+        {
+          "name": "路透／StreetInsider｜黑五结果与报道时间",
+          "url": "https://new.streetinsider.com/Reuters/Black%2BFriday%2Bonline%2Bshopping%2Brises%2Bto%2B%2413.1%2Bbillion%2Bin%2Bthe%2BUS%2C%2BAdobe%2BAnalytics%2Bdata%2Bshows/27409568.html",
+          "verification": "full_text",
+          "publishedAt": "2026-11-28T09:07:00-05:00"
+        },
+        {
+          "name": "美联社｜黑五线上与实体零售的不同统计",
+          "url": "https://apnews.com/article/202af21d2cc7899131eaf7ecbf171b1b",
+          "verification": "full_text",
+          "publishedAt": "2026-11-28T22:32:53Z"
+        }
+      ]
+    },
+    {
+      "id": "20261129-kr-stabilization-fund-capital-call",
+      "category": "positive",
+      "markets": [
+        "A股",
+        "美股"
+      ],
+      "topic": "韩国股市稳定措施",
+      "publishedAt": "2026-11-29T19:34:53+09:00",
+      "timeLabel": "韩联社11/29 韩国时间19:34报道，对应北京时间18:34",
+      "title": "韩国金融机构拟缴付10.76万亿韩元稳市基金承诺额",
+      "summary": "韩联社报道，韩国金融机构同意按原承诺筹缴10.76万亿韩元稳市基金资金，可能缓和亚洲股市的部分避险情绪。",
+      "highlights": [
+        "同意按原承诺筹缴10.76万亿韩元"
+      ],
+      "analysis": "据韩联社，基金投资管理委员会决定发出缴款通知，参与机构此前主要作出出资承诺。把资金划入基金和基金实际买入证券是两个步骤，潜在的市场影响取决于资金何时可用及启动条件。",
+      "knowledge": {
+        "term": "出资承诺",
+        "aliases": [
+          "出资认缴"
+        ],
+        "explanation": "出资承诺是出资人同意在符合约定时投入一定金额，基金可按规则发出缴款通知，收到款后才有这部分可用资金。",
+        "example": "假设三家机构各承诺出资100万元，基金管理人先通知每家缴50万元，这次缴齐后基金就收到150万元，合计承诺额仍为300万元。"
+      },
+      "watch": "观察韩国监管部门11月30日会议后是否公布缴款、启动条件和基金规模的进一步安排。",
+      "caveat": "本期核实到的是媒体报道的缴款决定。实际到账和买入仍待确认，约20万亿韩元的扩容规模也仍在讨论。",
+      "sources": [
+        {
+          "name": "韩联社｜基金出资安排、启动条件与扩容状态",
+          "url": "https://www.yna.co.kr/view/AKR20261129053400002",
+          "verification": "full_text",
+          "publishedAt": "2026-11-29T19:34:53+09:00"
+        },
+        {
+          "name": "The Herald Business｜缴款决定与后续会议",
+          "url": "https://biz.heraldcorp.com/article/10953039",
+          "verification": "full_text",
+          "publishedAt": "2026-11-29T19:44:48+09:00"
+        }
+      ]
+    },
+    {
+      "id": "20261129-moore-threads-share-disclosures",
+      "category": "negative",
+      "markets": [
+        "A股"
+      ],
+      "topic": "A股芯片公司股份流通",
+      "publishedAt": "2026-11-29T15:47:00+08:00",
+      "timeLabel": "11/29 15:38回购报道、15:47解禁报道（北京时间）",
+      "title": "摩尔线程披露近四成总股本将解禁，同日拟回购",
+      "summary": "摩尔线程约1.86亿股限售股计划12月7日上市流通，同日披露拟回购5亿至10亿元，若股东集中卖出，个股短线可能承压。",
+      "highlights": [
+        "约1.86亿股限售股计划12月7日上市流通",
+        "拟回购5亿至10亿元"
+      ],
+      "analysis": "拟流通股份约占公司总股本39.55%，回购计划则拟将买回股份用于员工持股计划或股权激励。按公告采用的回购价格上限测算，预计回购约占总股本0.21%至0.42%，这个数量会随实际买入价格和金额变化。",
+      "knowledge": {
+        "term": "员工持股计划",
+        "explanation": "员工持股计划让符合条件的员工通过约定安排持有公司股份，股份可能来自公司此前的回购，员工通常需遵守计划的持有和转让规则。",
+        "example": "假设公司回购100万股，其中60万股划入员工持股计划，参与员工须按计划持有这些股份，满了规定期限才可按规则转让。"
+      },
+      "watch": "观察12月7日上市流通是否按公告执行、股东实际减持披露，以及回购成交进度。",
+      "caveat": "39.55%是拟解除流通限制的股份占总股本的比例，实际进入卖盘的规模仍待观察，回购金额也属于计划。",
+      "sources": [
+        {
+          "name": "摩尔线程／中财网｜限售股上市流通公告全文",
+          "url": "https://www.cfi.cn/p20261129000323.html",
+          "verification": "full_text"
+        },
+        {
+          "name": "东方财富｜限售股安排与报道时间",
+          "url": "https://finance.eastmoney.com/a/202611293942469127.html",
+          "verification": "full_text",
+          "publishedAt": "2026-11-29T15:47:00+08:00"
+        },
+        {
+          "name": "21财经／东方财富｜回购预算、用途与测算",
+          "url": "https://finance.eastmoney.com/a/202611293942480617.html",
+          "verification": "full_text",
+          "publishedAt": "2026-11-29T15:38:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "20261129-opec-capacity-disagreement",
+      "category": "neutral",
+      "markets": [
+        "A股",
+        "美股"
+      ],
+      "topic": "原油供给",
+      "publishedAt": "2026-11-29T17:12:26+08:00",
+      "timeLabel": "11/29 17:12路透稿经The Edge Malaysia发布（北京时间）",
+      "title": "OPEC+成员对产能评估有分歧，配额仍待公布",
+      "summary": "路透报道，伊拉克与哈萨克斯坦对产能评估有异议，OPEC+正式配额仍待核实，供给不确定性可能放大油价波动。",
+      "highlights": [
+        "对产能评估有异议",
+        "正式配额仍待核实"
+      ],
+      "analysis": "成员的产能评估原本用于帮助确定2027年的配额。媒体援引知情人士称，部分成员认为评估偏低，且现有产量目标可能先延续至2027年一季度。原油供应如果偏紧，产油商和用油企业面临的影响可能不同。",
+      "knowledge": {
+        "term": "产量配额",
+        "explanation": "产量配额是在协议下分配给产油国的产量上限或目标。国内产能、设备运转和运输条件也会左右实际产量。",
+        "example": "假设某国的产量配额为每天100万桶，但设备受限只能生产80万桶，即使配额保持不变，实际产量仍低于配额20万桶。"
+      },
+      "watch": "跟踪OPEC+正式公报中适用的月份和国家，以及成员的实际产量、出口和进口国库存。",
+      "caveat": "配额可能延续的说法来自媒体援引知情人士，截稿前尚未核实正式决议或新的期货结算价。",
+      "sources": [
+        {
+          "name": "路透／The Edge Malaysia｜产能评估分歧与配额预期",
+          "url": "https://theedgemalaysia.com/node/827791",
+          "verification": "full_text",
+          "publishedAt": "2026-11-29T17:12:26+08:00"
+        },
+        {
+          "name": "华盛顿邮报｜11月29日会前报道及成员对评估的回应",
+          "url": "https://www.washingtonpost.com/world/2026/11/29/opec-set-oil-production-targets-2027-amid-internal-divisions/",
+          "verification": "full_text",
+          "publishedAt": "2026-11-29T07:01:00-05:00"
+        },
+        {
+          "name": "OPEC｜11月29日部长级会议日程",
+          "url": "https://www.opec.org/pr-detail/605-7-june-2026.html",
+          "verification": "full_text"
+        }
+      ]
+    }
+  ]
+}
