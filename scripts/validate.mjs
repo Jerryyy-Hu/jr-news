@@ -4,10 +4,11 @@ import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
-const files = (await readdir(path.join(root, 'data'))).filter(name => /^\d{4}-\d{2}-\d{2}\.json$/.test(name)).sort();
+const dataFiles = await readdir(path.join(root, 'data'));
+const files = dataFiles.filter(name => /^\d{4}-\d{2}-\d{2}\.json$/.test(name)).sort();
 assert(files.length > 0, 'At least one edition is required.');
 const timelineStages = new Set(['background', 'proposal', 'announcement', 'scheduled', 'effective', 'outcome', 'watch']);
-const articleLinks = new Set();
+const articleLinks = new Map();
 const references = [];
 const isText = value => typeof value === 'string' && value.trim().length > 0;
 
@@ -52,6 +53,41 @@ function validateWeeklyReview(review, editionDate) {
   review.sources.forEach(validateSource);
 }
 
+function requireArticle(ref, from) {
+  const item = articleLinks.get(`${ref?.date}/${ref?.id}`);
+  assert(item, `${from}: missing referenced article ${ref?.date}/${ref?.id}`);
+  return item;
+}
+
+function validateObservations(data) {
+  assert(Array.isArray(data?.items), 'observations.json: items must be an array');
+  const ids = new Set();
+  for (const entry of data.items) {
+    assert(typeof entry?.id === 'string' && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(entry.id), 'Invalid observation ID');
+    const {id, title, original, context, asOf, latest} = entry;
+    assert(!ids.has(id), `Duplicate observation ID: ${id}`);
+    ids.add(id);
+    assert(isText(title) && (context === undefined || isText(context)), `${id}: invalid observation text`);
+    const originalItem = requireArticle(original, id);
+    assert(isDate(asOf) && asOf >= original.date, `${id}: invalid as-of date`);
+    assert(timelineStages.has(latest?.stage) && latest.stage !== 'background' && isText(latest.text), `${id}: invalid evidence stage or text`);
+
+    let evidenceItem = originalItem;
+    if (latest.article !== undefined) {
+      evidenceItem = requireArticle(latest.article, id);
+      assert(latest.article.date > original.date && latest.article.date <= asOf, `${id}: follow-up must be later than the original and on or before the as-of date`);
+    }
+    if (latest.stage !== 'watch') {
+      assert(latest.article && isText(latest.sourceUrl), `${id}: progress requires a follow-up article and a source`);
+    }
+    if (latest.sourceUrl !== undefined) {
+      const source = evidenceItem.sources.find(candidate => candidate.url === latest.sourceUrl);
+      assert(source, `${id}: evidence source must belong to the cited article`);
+      if (latest.stage !== 'watch') assert.equal(source.verification, 'full_text', `${id}: progress requires a full-text source`);
+    }
+  }
+}
+
 let total = 0;
 const globalIds = new Set();
 for (const name of files) {
@@ -76,7 +112,7 @@ for (const name of files) {
   for (const item of edition.items) {
     assert(!globalIds.has(item.id), `Duplicate archive item id: ${item.id}`);
     globalIds.add(item.id);
-    articleLinks.add(`${edition.date}/${item.id}`);
+    articleLinks.set(`${edition.date}/${item.id}`, item);
     assert(['positive', 'negative', 'neutral'].includes(item.category));
     assert(item.markets.length > 0 && item.markets.every(value => ['A股', '美股'].includes(value)));
     for (const key of ['title', 'summary', 'analysis', 'watch', 'caveat', 'topic', 'timeLabel']) {
@@ -98,11 +134,14 @@ for (const name of files) {
     total += 1;
   }
 }
-for (const {from, ref} of references) {
-  assert(ref && articleLinks.has(`${ref.date}/${ref.id}`), `${from}: missing referenced article ${ref?.date}/${ref?.id}`);
-}
+for (const {from, ref} of references) requireArticle(ref, from);
 const manifest = JSON.parse(await readFile(path.join(root, 'data/index.json'), 'utf8'));
 assert.deepEqual(manifest.dates, files.map(name => name.slice(0, -5)).reverse());
 assert.equal(manifest.latestDate, manifest.dates[0]);
 assert.equal(manifest.timezone, 'Asia/Shanghai');
+if (dataFiles.includes('observations.json')) {
+  const observations = JSON.parse(await readFile(path.join(root, 'data/observations.json'), 'utf8'));
+  validateObservations(observations);
+  console.log(`Validated ${observations.items.length} curated observations.`);
+}
 console.log(`Validated ${files.length} editions and ${total} learning articles.`);

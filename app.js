@@ -1,6 +1,11 @@
 "use strict";
 
 const CATEGORY_LABELS = {positive: "利好", negative: "负面", neutral: "中立"};
+const VIEWS = {
+  news: {heading: "edition-title", skip: "news-list"},
+  learn: {heading: "learn-title", skip: "learn-title"},
+  watch: {heading: "watch-title", skip: "watch-list"}
+};
 const state = {manifest: null, editions: new Map(), date: "", category: "all", market: "all", query: "", allDates: false, expanded: false, view: "news"};
 const byId = id => document.getElementById(id);
 const dayFormatter = new Intl.DateTimeFormat("zh-CN", {timeZone: "Asia/Shanghai", weekday: "long"});
@@ -208,16 +213,27 @@ function formatWindow(edition) {
 
 function getHashState() {
   const params = new URLSearchParams(window.location.hash.slice(1));
-  return {date: params.get("date"), article: params.get("article"), view: params.get("view"), term: params.get("term")};
+  const view = params.get("view");
+  return {
+    date: params.get("date"), article: params.get("article"),
+    view: Object.hasOwn(VIEWS, view) ? view : "news",
+    term: params.get("term"), observation: params.get("observation")
+  };
 }
 
-function setHash(date, article = null, view = "news", term = null, push = false) {
+function routeHash({date, article, view = "news", term, observation}) {
   const params = new URLSearchParams();
   if (date) params.set("date", date);
   if (article) params.set("article", article);
-  if (view === "learn") params.set("view", "learn");
+  if (view !== "news") params.set("view", view);
   if (term) params.set("term", term);
-  if (window.location.hash !== `#${params}`) history[push ? "pushState" : "replaceState"](null, "", `${window.location.pathname}${window.location.search}#${params}`);
+  if (observation) params.set("observation", observation);
+  return `#${params}`;
+}
+
+function setHash(route, push = false) {
+  const hash = routeHash(route);
+  if (window.location.hash !== hash) history[push ? "pushState" : "replaceState"](null, "", `${window.location.pathname}${window.location.search}${hash}`);
 }
 
 function knowledgeAliases(knowledge) {
@@ -271,7 +287,7 @@ function findTerms(text, item = null) {
 }
 
 function glossaryHref(term) {
-  return `#${new URLSearchParams({date: state.date, view: "learn", term})}`;
+  return routeHash({date: state.date, view: "learn", term});
 }
 
 function handleInternalLink(event, navigate) {
@@ -282,14 +298,19 @@ function handleInternalLink(event, navigate) {
 
 function createArticleLink(date, id, label, className) {
   const link = createElement("a", className, label);
-  link.href = `#${new URLSearchParams({date, article: id})}`;
+  link.href = routeHash({date, article: id});
   link.addEventListener("click", event => handleInternalLink(event, () => selectDate(date, id)));
   return link;
 }
 
-function createArchiveArticleLink({date, id}, label) {
-  const item = state.editions.get(date)?.items.find(story => story.id === id);
+function findArchiveArticle(ref) {
+  return state.editions.get(ref?.date)?.items.find(story => story.id === ref.id);
+}
+
+function createArchiveArticleLink(ref, label) {
+  const item = findArchiveArticle(ref);
   if (!item) return null;
+  const {date, id} = ref;
   return createArticleLink(date, id, label || `${formatDate(date)} · ${item.title}`);
 }
 
@@ -372,7 +393,7 @@ function focusGlossaryTerm(term) {
 function openGlossaryTerm(term) {
   byId("glossary-search").value = "";
   setView("learn", false);
-  setHash(state.date, null, "learn", term, true);
+  setHash({date: state.date, view: "learn", term}, true);
   focusGlossaryTerm(term);
 }
 
@@ -487,7 +508,7 @@ function selectDate(date, article = null, push = true) {
   state.allDates = false;
   byId("search-all-dates").checked = false;
   setView("news", false);
-  setHash(date, article, "news", null, push);
+  setHash({date, article}, push);
   renderEdition(changed);
   if (article) focusArticle(article);
 }
@@ -496,12 +517,12 @@ function setView(view, updateHash = true) {
   cancelDestination();
   const changed = state.view !== view;
   state.view = view;
-  byId("news-view").hidden = view !== "news";
-  byId("learn-view").hidden = view !== "learn";
+  for (const name of Object.keys(VIEWS)) byId(`${name}-view`).hidden = name !== view;
+  byId("skip-link").href = `#${VIEWS[view].skip}`;
   for (const button of document.querySelectorAll("[data-view]")) button.setAttribute("aria-pressed", String(button.dataset.view === view));
   if (view === "learn") renderGlossary();
   updateViewIndicator();
-  if (updateHash && changed) setHash(state.date, null, view, null, true);
+  if (updateHash && changed) setHash({date: view === "watch" ? null : state.date, view}, true);
 }
 
 function resolveEditionDate(requestedDate) {
@@ -577,6 +598,95 @@ function renderWeeklyReview(edition) {
   sources.append(createElement("span", "", "核实来源"), ...review.sources.map(createSourceLink).filter(Boolean));
   body.append(sources);
   section.append(summary, body);
+}
+
+function createObservationRow(label, date, paragraphs, links) {
+  const row = createElement("div", "observation-row");
+  const time = createElement("time", "", formatDate(date, true));
+  time.dateTime = date;
+  const heading = createElement("dt", "timeline-stage");
+  heading.append(time, createElement("span", "", label));
+  const body = createElement("dd");
+  for (const text of paragraphs.filter(Boolean)) body.append(createElement("p", "", text));
+  const actions = createElement("div", "observation-links");
+  actions.append(...links.filter(Boolean));
+  if (actions.childElementCount) body.append(actions);
+  row.append(heading, body);
+  return row;
+}
+
+function createObservationCard(entry, original, source) {
+  const {id, title, asOf, latest} = entry;
+  const pending = latest.stage === "watch";
+  const card = createElement("article", "observation-card");
+  card.id = `observation-${id}`;
+  card.dataset.observation = id;
+  card.setAttribute("aria-labelledby", `${card.id}-title`);
+  const header = createElement("header", "observation-heading");
+  const heading = createElement("h2");
+  heading.id = `${card.id}-title`;
+  const titleLink = createElement("a", "", title);
+  const route = {view: "watch", observation: id};
+  titleLink.href = routeHash(route);
+  titleLink.addEventListener("click", event => handleInternalLink(event, () => {
+    setHash(route, true);
+    focusObservation(id);
+  }));
+  heading.append(titleLink);
+  const status = createElement("span", "observation-status", pending ? "待核实" : "已有进展");
+  status.dataset.status = pending ? "pending" : "updated";
+  header.append(heading, status);
+
+  const details = createElement("dl", "observation-details");
+  details.append(
+    createObservationRow("原观察", entry.original.date, [entry.context, original.watch], [
+      createArchiveArticleLink(entry.original, "查看原简报")
+    ]),
+    createObservationRow(pending ? "截至当日 · 待核实的证据" : TIMELINE_STAGES[latest.stage], asOf, [latest.text], [
+      latest.article ? createArchiveArticleLink(latest.article, "查看后续简报") : null,
+      source ? createSourceLink(source) : null
+    ])
+  );
+  card.append(header, details);
+  return card;
+}
+
+function renderObservations(entries) {
+  const list = byId("watch-list");
+  const status = byId("watch-status");
+  if (!Array.isArray(entries)) {
+    status.textContent = "暂时无法载入后续观察，可稍后刷新重试。";
+    return;
+  }
+  const cards = [];
+  for (const entry of entries) {
+    const original = findArchiveArticle(entry?.original);
+    const latest = entry?.latest;
+    if (!original || !latest || !Object.hasOwn(TIMELINE_STAGES, latest.stage) ||
+        typeof entry.id !== "string" || typeof entry.asOf !== "string") continue;
+    const evidence = latest.article ? findArchiveArticle(latest.article) : original;
+    const source = evidence?.sources?.find(item => item.url === latest.sourceUrl);
+    if (!evidence || (latest.stage !== "watch" && (!latest.article || source?.verification !== "full_text"))) continue;
+    cards.push(createObservationCard(entry, original, source));
+  }
+  list.replaceChildren(...cards);
+  status.textContent = cards.length !== entries.length ? "部分观察引用的简报暂时无法载入。" :
+    cards.length ? "" : "暂时还没有精选观察。";
+  status.hidden = !status.textContent;
+}
+
+async function loadObservations(bundle) {
+  const data = bundle ? bundle.observations : await fetchJson("./data/observations.json").catch(() => null);
+  renderObservations(data?.items);
+  const {observation} = getHashState();
+  if (state.view === "watch" && observation) focusObservation(observation);
+}
+
+function focusObservation(id) {
+  const card = byId(`observation-${id}`);
+  if (!card) return false;
+  focusDestination(() => card);
+  return true;
 }
 
 function renderEdition(smoothArchive = false) {
@@ -715,7 +825,7 @@ function createNewsCard(item, edition, index) {
   permalink.type = "button";
   permalink.setAttribute("aria-label", `生成「${item.title}」的定位链接`);
   permalink.addEventListener("click", () => {
-    setHash(edition.date, item.id);
+    setHash({date: edition.date, article: item.id});
     permalink.textContent = "地址已定位 ✓";
     emphasizeDestination(article);
   });
@@ -801,6 +911,21 @@ function focusArticle(id) {
   focusDestination(() => document.getElementById(`article-${date}-${id}`), true);
 }
 
+function openHashView(hash) {
+  if (hash.view === "learn" && hash.term) byId("glossary-search").value = "";
+  setView(hash.view, false);
+  if (hash.view === "watch" && hash.observation) return focusObservation(hash.observation);
+  if (hash.view === "learn" && hash.term) {
+    focusGlossaryTerm(hash.term);
+    return true;
+  }
+  if (hash.view === "news" && hash.article) {
+    focusArticle(hash.article);
+    return true;
+  }
+  return false;
+}
+
 function bindControls() {
   document.addEventListener("pointerdown", () => {
     document.documentElement.dataset.input = "pointer";
@@ -818,6 +943,11 @@ function bindControls() {
   document.fonts?.ready.then(() => updateViewIndicator(false));
   updateViewIndicator(false);
   for (const button of document.querySelectorAll("[data-view]")) button.addEventListener("click", () => setView(button.dataset.view));
+  byId("skip-link").addEventListener("click", event => handleInternalLink(event, () => {
+    const target = byId(VIEWS[state.view].skip);
+    target.tabIndex = -1;
+    target.focus();
+  }));
   for (const button of document.querySelectorAll("[data-category]")) button.addEventListener("click", () => {state.category = button.dataset.category; renderNews();});
   byId("search-form").addEventListener("submit", event => event.preventDefault());
   byId("news-search").addEventListener("input", event => {state.query = event.target.value; renderNews();});
@@ -847,8 +977,9 @@ function bindControls() {
     window.scrollTo({top: 0, behavior: canAnimate() ? "smooth" : "auto"});
   });
   window.addEventListener("hashchange", () => {
+    if (byId(window.location.hash.slice(1))) return;
     const hash = getHashState();
-    const previousViewHadFocus = byId("news-view").contains(document.activeElement) || byId("learn-view").contains(document.activeElement);
+    const previousViewHadFocus = byId(`${state.view}-view`).contains(document.activeElement);
     const date = hash.date ? resolveEditionDate(hash.date) : state.date;
     const changed = state.date !== date;
     state.date = date;
@@ -858,17 +989,10 @@ function bindControls() {
       byId("search-all-dates").checked = false;
     }
     renderEdition(changed);
-    if (hash.view === "learn") {
-      if (hash.term) byId("glossary-search").value = "";
-      setView("learn", false);
-      if (hash.term) focusGlossaryTerm(hash.term);
-    } else {
-      setView("news", false);
-      if (hash.article) focusArticle(hash.article);
-    }
-    const view = byId(hash.view === "learn" ? "learn-view" : "news-view");
-    if (!hash.article && !hash.term && previousViewHadFocus && !view.contains(document.activeElement)) {
-      const heading = byId(hash.view === "learn" ? "learn-title" : "edition-title");
+    const destination = openHashView(hash);
+    const view = byId(`${hash.view}-view`);
+    if (!destination && previousViewHadFocus && !view.contains(document.activeElement)) {
+      const heading = byId(VIEWS[hash.view].heading);
       heading.setAttribute("tabindex", "-1");
       heading.focus({preventScroll: true});
     }
@@ -892,7 +1016,7 @@ async function initialize() {
     if (failures) showNotice(`有 ${failures} 期简报暂时无法载入，当前显示已成功读取的内容；可以稍后刷新重试。`);
     const hash = getHashState();
     state.date = resolveEditionDate(hash.date);
-    if (!window.location.hash) setHash(state.date);
+    if (!window.location.hash) setHash({date: state.date});
     buildGlossaryIndex();
     buildArchive();
     bindControls();
@@ -902,12 +1026,9 @@ async function initialize() {
       const updated = new Intl.DateTimeFormat("zh-CN", {timeZone: "Asia/Shanghai", month: "numeric", day: "numeric", hour: "2-digit", minute: "2-digit", hour12: false}).format(new Date(state.manifest.updatedAt));
       byId("updated-at").textContent = `最近整理：${updated} · 北京时间（UTC+8）`;
     }
-    if (hash.view === "learn") {
-      setView("learn", false);
-      if (hash.term) focusGlossaryTerm(hash.term);
-    }
-    if (hash.article) focusArticle(hash.article);
+    openHashView(hash);
     finishLoading();
+    void loadObservations(bundle);
   } catch (error) {
     cancelAnimationFrame(loadingFrame);
     byId("loading").hidden = true;

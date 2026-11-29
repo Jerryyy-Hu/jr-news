@@ -1,0 +1,38 @@
+{
+  "items": [
+    {
+      "id": "black-friday-online-sales-2026",
+      "title": "美国黑五网购的全天金额",
+      "original": {
+        "date": "2026-11-28",
+        "id": "20261128-us-black-friday-online"
+      },
+      "context": "当期已核实美东18:30前的网购额为97亿美元。Adobe当时预估全天网购额为130亿至134亿美元。",
+      "asOf": "2026-11-29",
+      "latest": {
+        "stage": "outcome",
+        "text": "Adobe后来公布全天网购额为131亿美元，同比增长11.1%。这是全天线上销售的实际统计。零售商利润率仍要等财报。",
+        "article": {
+          "date": "2026-11-29",
+          "id": "20261129-us-black-friday-online-final"
+        },
+        "sourceUrl": "https://business.adobe.com/resources/holiday-shopping-report.html"
+      }
+    },
+    {
+      "id": "loan-penalty-rule-2027",
+      "title": "贷款罚息新规实施后的实际收费",
+      "original": {
+        "date": "2026-11-27",
+        "id": "20261127-cn-deposit-loan-interest-rules"
+      },
+      "context": "央行已发布存贷款利率管理新规，规定自2027年3月21日起施行。",
+      "asOf": "2026-11-30",
+      "latest": {
+        "stage": "watch",
+        "text": "新规尚待施行。需要银行生效后采用的合同范本和实际收费数据，才能判断罚息如何变化。",
+        "sourceUrl": "https://news.bjd.com.cn/2026/11/27/12046299.shtml"
+      }
+    }
+  ]
+}

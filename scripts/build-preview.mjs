@@ -3,7 +3,8 @@ import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
-const dates = (await readdir(path.join(root, 'data'))).filter(name => /^\d{4}-\d{2}-\d{2}\.json$/.test(name)).map(name => name.slice(0, -5)).sort().reverse();
+const dataFiles = await readdir(path.join(root, 'data'));
+const dates = dataFiles.filter(name => /^\d{4}-\d{2}-\d{2}\.json$/.test(name)).map(name => name.slice(0, -5)).sort().reverse();
 if (!dates.length) throw new Error('No archived editions found.');
 const next = new Date(dates[0] + 'T12:00:00Z');
 next.setUTCDate(next.getUTCDate() + 1);
@@ -13,7 +14,10 @@ const editions = Object.fromEntries(await Promise.all(dates.map(async date => [d
 const html = await readFile(path.join(root, 'index.html'), 'utf8');
 const css = await readFile(path.join(root, 'styles.css'), 'utf8');
 const js = await readFile(path.join(root, 'app.js'), 'utf8');
-const bundle = JSON.stringify({manifest, editions}).replaceAll('<', '\\u003c');
+const observations = dataFiles.includes('observations.json')
+  ? JSON.parse(await readFile(path.join(root, 'data/observations.json'), 'utf8'))
+  : undefined;
+const bundle = JSON.stringify({manifest, editions, observations}).replaceAll('<', '\\u003c');
 const standalone = html.replace(/<link[^>]*href=["'](?:\.\/)?styles\.css["'][^>]*>/, () => `<style>${css}</style>`).replace(/<script[^>]*src=["'](?:\.\/)?app\.js["'][^>]*><\/script>/, '').replace('</body>', () => `<script>window.__JR_NEWS_BUNDLE__=${bundle};</script><script>${js.replaceAll('</script', '<\\/script')}</script></body>`);
 if (standalone === html || /src=["'](?:\.\/)?app\.js/.test(standalone)) throw new Error('Could not embed app assets.');
 const destination = path.resolve(root, '../JR-News-preview.html');

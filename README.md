@@ -20,6 +20,8 @@ Ambiguous bare labels such as `融资` link only when they belong to that articl
 
 The outlook lists up to three article headlines in edition order. An optional ordered `featuredArticleIds` array can select up to three articles from the same edition. These links use the existing article URL and clear filters when opened.
 
+The Follow-up view at `#view=watch` brings together curated observations from published editions. Each entry has its own `#view=watch&observation=ID` link, quotes the original article's observation, and displays what later evidence establishes or what still needs verification. Article links retain the ordinary date and article URL.
+
 ## Local preview
 
 No dependencies or build framework are required. From the project directory:
@@ -85,6 +87,8 @@ Optional editorial fields use the existing edition files and require no separate
 
 - `item.timeline` is a chronological array of `{date, stage, text, source, article?}`. Use `YYYY-MM-DD`, a source in the news source format, and an optional archive reference `{date, id}`. Stages are `background`, `proposal`, `announcement`, `scheduled`, `effective`, `outcome`, and `watch`. Mark future effective dates as `scheduled` and use an undated final `watch` step for evidence still needed. Date verified outcomes by when they occurred and keep them within the edition's historical record.
 - `weeklyReview` on the chosen edition takes `{periodStart, periodEnd, title, expected, observed, unresolved, articles, sources}`. Use calendar dates for the period, brief prose for each finding, `{date, id}` references to earlier editions, and verified source records. The review appears in a separate disclosure under the outlook and is excluded from daily article counts.
+
+Curate cross-edition observations in optional `data/observations.json`. Each item has a stable lowercase hyphenated `id`, `title`, an `original: {date, id}` reference, optional `context`, an `asOf` calendar date, and `latest: {stage, text, article?, sourceUrl?}`. The view reads the original wording from the referenced article's `watch` field. Use `watch` for evidence still needed and the existing timeline stages for dated progress. Progress requires a later edition reference and a full-text source already attached to that article. For an open item without a later edition, an optional source must come from the original article. Verify the evidence before assigning a stage and retain the original edition unchanged.
 
 ## Frontend interaction and accessibility
 
