@@ -1,0 +1,491 @@
+{
+  "date": "2026-11-30",
+  "windowStart": "2026-11-29T22:00:00+08:00",
+  "windowEnd": "2026-11-30T22:00:00+08:00",
+  "backfilled": false,
+  "outlook": "A股科技股领涨、美股期指盘前走高，风险偏好有所修复，但国内新订单仍偏弱，原油后续供给也有待确认。",
+  "coverageNote": "本期覆盖北京时间11月29日22:00后至11月30日22:00。截稿时为美东冬令时11月30日09:00，美股常规交易于北京时间22:30开盘，所以仅收录盘前期指；网络星期一全天销售数据尚未出炉。OPEC+后续产量目标、韩国稳市基金新增规模及实际入市金额待核实。",
+  "featuredArticleIds": [
+    "20261130-china-a-share-close",
+    "20261130-china-november-pmi",
+    "20261130-us-index-futures"
+  ],
+  "items": [
+    {
+      "id": "20261130-china-a-share-close",
+      "category": "positive",
+      "markets": [
+        "A股"
+      ],
+      "topic": "A股收盘",
+      "publishedAt": "2026-11-30T15:10:24+08:00",
+      "eventAt": "2026-11-30T15:00:00+08:00",
+      "timeLabel": "11/30 A股15:00收盘，15:10中新经纬刊发（北京时间）",
+      "title": "A股普涨，创业板指涨4.02%",
+      "summary": "上证指数上涨1.89%、创业板指上涨4.02%，半导体领涨且逾4900股收高，短线风险偏好有所修复。",
+      "highlights": [
+        "创业板指上涨4.02%",
+        "半导体领涨且逾4900股收高"
+      ],
+      "analysis": "深证成指上涨3.14%，科创综指上涨6.76%。看指数可以知道代表性股票的总体涨跌，数一数上涨家数还能看出反弹覆盖了多少公司。",
+      "knowledge": {
+        "term": "市场宽度",
+        "explanation": "市场宽度衡量一轮涨跌有多少股票参与。上涨家数、下跌家数和创新高家数都是常用指标。",
+        "example": "假设两个指数都涨1%，市场甲有80%的股票上涨，市场乙只有20%的股票上涨，甲这天的上涨参与面更宽。"
+      },
+      "watch": "看随后几日的上涨家数、成交额和行业轮动，观察反弹是否持续扩散。",
+      "caveat": "两市实际涨跌由多方因素共同决定，单日市场宽度只能说明当日参与度。",
+      "sources": [
+        {
+          "name": "中新经纬｜11月30日A股收盘报道",
+          "url": "https://www.jwview.com/jingwei/html/11-30/698891.shtml",
+          "verification": "full_text",
+          "publishedAt": "2026-11-30T15:10:24+08:00"
+        },
+        {
+          "name": "第一财经｜沪深主要指数收盘",
+          "url": "https://www.yicai.com/brief/103459198.html",
+          "verification": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "20261130-china-november-pmi",
+      "category": "neutral",
+      "markets": [
+        "A股"
+      ],
+      "topic": "中国经济",
+      "publishedAt": "2026-11-30T09:30:00+08:00",
+      "timeLabel": "11/30 09:30国家统计局发布（北京时间）",
+      "title": "11月官方制造业PMI小幅回升至49.4%",
+      "summary": "11月官方制造业PMI由49.3%升至49.4%，新订单仍低于50，需求改善的信号偏弱。",
+      "highlights": [
+        "由49.3%升至49.4%",
+        "新订单仍低于50"
+      ],
+      "analysis": "生产指数从49.8%升至50.5%，新订单指数维持49.4%，非制造业商务活动指数维持49.7%，综合PMI产出指数升至50.0%。企业生产活动有所回暖，需求端还需要订单和销售数据确认。",
+      "knowledge": {
+        "term": "采购经理指数",
+        "aliases": [
+          "制造业PMI",
+          "PMI"
+        ],
+        "explanation": "采购经理指数来自企业调查，反映本月活动比上月改善还是转弱。50是荣枯分界，指数低于50通常表示受调查活动整体偏收缩。",
+        "example": "假设同一项调查有40%的企业回答变好、30%回答持平、30%回答变差，按扩散指数的计算方法是40加上一半的30，得到55。"
+      },
+      "watch": "看后续制造业新订单能否回到50以上，并与工业增加值和企业销售数据交叉核对。",
+      "caveat": "PMI是调查指标，49.4%的读数不能直接换算成产量或GDP的降幅。",
+      "sources": [
+        {
+          "name": "国家统计局｜2026年11月中国采购经理指数",
+          "url": "https://www.stats.gov.cn/zwfwck/sjfb/202611/t20261130_1965955.html",
+          "verification": "full_text",
+          "publishedAt": "2026-11-30T09:30:00+08:00"
+        },
+        {
+          "name": "国家统计局｜首席统计师解读11月PMI",
+          "url": "https://www.stats.gov.cn/sj/sjjd/202611/t20261130_1965954.html",
+          "verification": "full_text",
+          "publishedAt": "2026-11-30T09:30:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "20261130-us-index-futures",
+      "category": "positive",
+      "markets": [
+        "美股"
+      ],
+      "topic": "美股盘前",
+      "publishedAt": null,
+      "eventAt": "2026-11-30T08:24:00-05:00",
+      "timeLabel": "11/30 08:24美东期指报价（北京时间21:24）",
+      "title": "美股三大期指盘前上涨，纳指100期货涨0.80%",
+      "summary": "美东8:24纳斯达克100期货涨0.80%，标普和道指期货同步走高，盘前情绪偏暖。",
+      "highlights": [
+        "纳斯达克100期货涨0.80%",
+        "标普和道指期货同步走高"
+      ],
+      "analysis": "同一时点标普500期货上涨0.41%，道指期货上涨0.21%。路透称部分科技股盘前回升，但英伟达盘前下跌，指数走高仍伴随个股分化。",
+      "knowledge": {
+        "term": "股指期货",
+        "aliases": [
+          "纳斯达克100期货",
+          "纳指100期货",
+          "标普500期货",
+          "道指期货",
+          "期指"
+        ],
+        "explanation": "股指期货是跟踪股票指数的合约，可以在股票正式交易时段之前交易。它随消息和买卖变化，提供当时的市场预期。",
+        "example": "假设标普500期货在开盘前涨1%，但开盘时投资者收到不利消息，现货指数随后仍可能下跌。"
+      },
+      "watch": "看常规时段开盘后的成交、上涨家数和领涨板块，检验盘前情绪能否延续。",
+      "caveat": "报价属于美东盘前时段。北京时间22:00截稿时，美股常规交易尚未开盘。",
+      "sources": [
+        {
+          "name": "路透／Investing.com｜美东08:24期货报价",
+          "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-rise-as-ai-trade-steadies-after-volatile-run-5055288",
+          "verification": "full_text"
+        },
+        {
+          "name": "纽交所｜美股常规交易时段与节假日",
+          "url": "https://www.nyse.com/trade/hours-calendars",
+          "verification": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "20261130-china-margin-floor-effective",
+      "category": "positive",
+      "markets": [
+        "A股"
+      ],
+      "topic": "A股交易规则",
+      "publishedAt": "2026-11-30T07:51:13+08:00",
+      "timeLabel": "11/30安排生效，07:51中新经纬刊发（北京时间）",
+      "title": "A股融资保证金比例下限降至80%，11月30日生效",
+      "summary": "沪深北交易所把融资保证金比例下限由100%降至80%，可能降低部分投资者借款买股占用的保证金。",
+      "highlights": [
+        "下限由100%降至80%",
+        "可能降低部分投资者借款买股占用的保证金"
+      ],
+      "analysis": "按交易所规则，券商可相应下调尚未了结的融资合约保证金比例，也可按客户、证券类别和风险设定更高要求。符合条件的投资者用同一笔保证金，可以获得更大的融资额度。",
+      "knowledge": {
+        "term": "融资保证金比例",
+        "aliases": [
+          "融资保证金比例下限",
+          "融资保证金"
+        ],
+        "explanation": "向券商借钱买股票时，融资保证金比例衡量保证金相对于融资买入金额的大小。比例越低，每笔买入所需占用的保证金越少。",
+        "example": "假设融资买入金额为100万元，且券商按下限执行、忽略折算和其他风控要求，所需保证金由100万元降至80万元。"
+      },
+      "watch": "看各券商具体执行标准以及首周融资余额、融资买入额和成交量的变化。",
+      "caveat": "规则影响可借额度，融资余额和成交还取决于投资者意愿、风险和券商执行方式。",
+      "sources": [
+        {
+          "name": "上交所｜融资保证金比例调整正式通知",
+          "url": "https://www.sse.com.cn/lawandrules/sselawsrules2025/trade/specific/margin/c/c_20261122_10838633.shtml",
+          "verification": "full_text"
+        },
+        {
+          "name": "证券日报／中新经纬｜沪深北下限调整生效",
+          "url": "https://www.jwview.com/jingwei/html/11-30/698839.shtml",
+          "verification": "full_text",
+          "publishedAt": "2026-11-30T07:51:13+08:00"
+        }
+      ],
+      "timeline": [
+        {
+          "stage": "announcement",
+          "date": "2026-11-22",
+          "text": "交易所公布下限为80%，并明确生效日期和存量合约的可调整范围。",
+          "source": {
+            "name": "上交所｜融资保证金比例调整正式通知",
+            "url": "https://www.sse.com.cn/lawandrules/sselawsrules2025/trade/specific/margin/c/c_20261122_10838633.shtml",
+            "verification": "full_text"
+          },
+          "article": {
+            "date": "2026-11-22",
+            "id": "20261122-china-financing-margin-rule"
+          }
+        },
+        {
+          "stage": "effective",
+          "date": "2026-11-30",
+          "text": "新规则按通知生效，券商根据风控要求确定实际执行比例。",
+          "source": {
+            "name": "证券日报／中新经纬｜沪深北下限调整生效",
+            "url": "https://www.jwview.com/jingwei/html/11-30/698839.shtml",
+            "verification": "full_text",
+            "publishedAt": "2026-11-30T07:51:13+08:00"
+          }
+        },
+        {
+          "stage": "watch",
+          "text": "对照券商标准和首周融资数据，观察借款买股需求是否增加。",
+          "source": {
+            "name": "上交所｜融资保证金比例调整正式通知",
+            "url": "https://www.sse.com.cn/lawandrules/sselawsrules2025/trade/specific/margin/c/c_20261122_10838633.shtml",
+            "verification": "full_text"
+          }
+        }
+      ]
+    },
+    {
+      "id": "20261130-opec-meeting-capacity-reference",
+      "category": "neutral",
+      "markets": [
+        "A股",
+        "美股"
+      ],
+      "topic": "全球原油供给",
+      "publishedAt": "2026-11-29T14:52:00-05:00",
+      "timeLabel": "11/29 14:52美东会后转载稿（北京时间11/30 03:52）",
+      "title": "OPEC+认可产能评估作为参考，后续产量目标仍待决定",
+      "summary": "OPEC+会后确认把产能评估用作2027年基准参考，尚待决定后续产量水平，油价仍对供应消息敏感。",
+      "highlights": [
+        "把产能评估用作2027年基准参考",
+        "尚待决定后续产量水平"
+      ],
+      "analysis": "完整联盟的公报说明部分成员仍希望与评估机构进一步讨论；七个成员另发声明，对能源设施与运输受扰表达担忧。参考产能和实际供应中间还有配额、成员执行和运输环节。",
+      "knowledge": {
+        "term": "产能基准",
+        "aliases": [
+          "产能评估"
+        ],
+        "explanation": "产能是理论上可持续生产的能力。谈配额时，联盟可以把各国产能评估用作分配参考，再讨论允许生产多少。",
+        "example": "假设某国产能被估为每日100万桶，联盟谈定的生产目标可以是每日90万桶，而实际生产量还会随设施和运输变化。"
+      },
+      "watch": "看OPEC+是否发布适用月份和分国生产目标，并跟踪原油出口和库存数据。",
+      "caveat": "部分媒体援引代表称目标可能延续至明年一季度，正式公报并未列出该期配额；会后报道用于标定时间。",
+      "sources": [
+        {
+          "name": "OPEC｜第42次OPEC与非OPEC部长级会议公报",
+          "url": "https://www.opec.org/pr-detail/2063628-29-november-2026.html",
+          "verification": "full_text"
+        },
+        {
+          "name": "美联社｜会后报道与七国安排",
+          "url": "https://apnews.com/article/opec-oil-production-iran-russia-2027-e5c80bd54ebd8c28e051ccdc209a0baa",
+          "verification": "full_text"
+        },
+        {
+          "name": "美联社／华盛顿邮报｜标注美东刊发时间的会后报道",
+          "url": "https://www.washingtonpost.com/business/2026/11/29/opec-oil-production-iran-russia-2027/7162da52-ec2e-11f1-9a60-dca748881cec_story.html",
+          "verification": "full_text",
+          "publishedAt": "2026-11-29T14:52:00-05:00"
+        }
+      ],
+      "timeline": [
+        {
+          "stage": "background",
+          "date": "2026-11-29",
+          "text": "会前报道披露部分成员对产能估算有异议。",
+          "source": {
+            "name": "路透／The Edge Malaysia｜产能争议的滚动报道",
+            "url": "https://theedgemalaysia.com/node/827791",
+            "verification": "full_text"
+          },
+          "article": {
+            "date": "2026-11-29",
+            "id": "20261129-opec-capacity-disagreement"
+          }
+        },
+        {
+          "stage": "announcement",
+          "date": "2026-11-30",
+          "text": "以北京时间计，会后报道确认会议认可评估作参考，后续产量水平继续磋商。",
+          "source": {
+            "name": "OPEC｜第42次OPEC与非OPEC部长级会议公报",
+            "url": "https://www.opec.org/pr-detail/2063628-29-november-2026.html",
+            "verification": "full_text"
+          }
+        },
+        {
+          "stage": "watch",
+          "text": "等待可核对的分国目标及生效月份。",
+          "source": {
+            "name": "OPEC｜第42次OPEC与非OPEC部长级会议公报",
+            "url": "https://www.opec.org/pr-detail/2063628-29-november-2026.html",
+            "verification": "full_text"
+          }
+        }
+      ]
+    },
+    {
+      "id": "20261130-korea-stabilization-fund-update",
+      "category": "positive",
+      "markets": [
+        "A股",
+        "美股"
+      ],
+      "topic": "亚洲市场与政策",
+      "publishedAt": "2026-11-30T16:44:00+09:00",
+      "timeLabel": "11/30 16:44韩联社刊发收盘报道（北京时间15:44）",
+      "title": "韩国KOSPI涨6.21%，金融业同意扩大稳市基金",
+      "summary": "韩国KOSPI收涨6.21%，金融业同意扩大稳市基金，可能缓解亚洲科技股的避险情绪。",
+      "highlights": [
+        "KOSPI收涨6.21%",
+        "同意扩大稳市基金"
+      ],
+      "analysis": "韩国金融委员会称，出资机构已收到原基金缴款通知，按安排从11月30日开始缴款，原有承诺规模为10.76万亿韩元。会议形成扩容共识，新增规模和方式仍待细化。韩股科技板块和海外风险偏好也会彼此影响。",
+      "knowledge": {
+        "term": "稳市基金",
+        "aliases": [
+          "股票市场稳定基金"
+        ],
+        "explanation": "稳市基金是为应对异常市场波动准备的资金。承诺出资、实际缴款和入市买入是不同阶段，每个阶段都有各自的证据。",
+        "example": "假设十家机构承诺各出10亿元，基金承诺规模为100亿元；实际缴款40亿元时，可用现金为40亿元，已买入股票金额还要看交易披露。"
+      },
+      "watch": "等出资到账、扩容规模与实际交易披露，观察后续上涨是否超出少数科技龙头。",
+      "caveat": "扩容规模和买入金额尚未核实，指数收涨涉及多个因素，无法据此分离基金的作用。",
+      "sources": [
+        {
+          "name": "韩国金融委员会｜金融市场紧急稳定会议",
+          "url": "https://www.fsc.go.kr/no010101/88266?curPage=1&srchBeginDt=&srchCtgry=&srchEndDt=&srchKey=&srchText=",
+          "verification": "full_text"
+        },
+        {
+          "name": "韩联社｜11月30日韩股收盘及稳市基金",
+          "url": "https://en.yna.co.kr/view/AEN20261130008252320",
+          "verification": "full_text",
+          "publishedAt": "2026-11-30T16:44:00+09:00"
+        }
+      ]
+    },
+    {
+      "id": "20261130-congo-cobalt-export-suspension",
+      "category": "negative",
+      "markets": [
+        "A股",
+        "美股"
+      ],
+      "topic": "电池原材料",
+      "publishedAt": "2026-11-30T06:18:00-05:00",
+      "timeLabel": "11/30暂停措施生效；06:18美东美联社转载稿（北京时间19:18）",
+      "title": "刚果（金）暂停钴出口的措施开始实施",
+      "summary": "刚果（金）暂时停止钴出口的措施从11月30日生效，若可用供应收紧，部分电池企业可能面临更高采购成本。",
+      "highlights": [
+        "从11月30日生效",
+        "若可用供应收紧"
+      ],
+      "analysis": "监管机构此前已宣布暂停，措施覆盖不同规模的矿业生产，持续至另行通知。用钴的电池供应链对出口变化更敏感，已有库存、供应合同和其他产地可以在一段时间内缓冲冲击。",
+      "knowledge": {
+        "term": "供应集中度",
+        "explanation": "供应集中度反映一种材料的产量集中在多大程度上由少数地区或公司提供。集中度越高，一个主要供应方停供时越难迅速找到替代。",
+        "example": "假设全球80单位原料来自同一国、其他地区只产20单位，前者出口暂停时，其他地区即使把产量提升一成，也只补上2单位。"
+      },
+      "watch": "跟踪恢复出口通知、港口发运、海外库存与钴价格，观察电池厂的采购和材料选择。",
+      "caveat": "截至截稿，暂停期限和实际发运变化尚不明确。不同电池配方对钴的需求不同，矿商与下游的成本或收入影响也不同。",
+      "sources": [
+        {
+          "name": "美联社｜刚果（金）钴出口暂停措施",
+          "url": "https://apnews.com/article/congo-minerals-cobalt-exports-8940b18155b090c03e74aefe30f0ecb5",
+          "verification": "full_text"
+        },
+        {
+          "name": "美联社／华盛顿邮报｜标注美东刊发时间的报道",
+          "url": "https://www.washingtonpost.com/business/2026/11/30/congo-minerals-cobalt-exports/aca20752-eca9-11f1-9a60-dca748881cec_story.html",
+          "verification": "full_text",
+          "publishedAt": "2026-11-30T06:18:00-05:00"
+        }
+      ]
+    },
+    {
+      "id": "20261130-microchip-dcs-revenue-guidance",
+      "category": "positive",
+      "markets": [
+        "美股"
+      ],
+      "topic": "美股芯片公司",
+      "publishedAt": "2026-11-29T16:15:00-05:00",
+      "timeLabel": "11/29 16:15美东公司新闻稿（北京时间11/30 05:15）",
+      "title": "Microchip拟拆分数据中心业务，并上调营收指引",
+      "summary": "Microchip拟拆分数据中心业务并上调12月结束季度的营收指引，可能改善市场对其近期收入的预期。",
+      "highlights": [
+        "拟拆分数据中心业务",
+        "上调12月结束季度的营收指引"
+      ],
+      "analysis": "公司将该财季净销售额预期上调至上一轮指引区间的上半部，预计较上季度下降1%至上涨1%。公司预计拆分后的业务于2027年4月开始独立运营，并计划视市场情况在12至18个月内推进上市。",
+      "knowledge": {
+        "term": "营收指引",
+        "aliases": [
+          "销售额预期"
+        ],
+        "explanation": "营收指引是公司管理层对未来销售额给出的区间或预测。投资者可用它与上一轮指引比较，也可等财报公布后核对兑现程度。",
+        "example": "假设公司把预期销售额区间从90至110亿元改为100至110亿元，说明预期下限提高；实际销售额仍要等财报。"
+      },
+      "watch": "核对财季实际收入、拆分业务的独立披露和后续上市文件。",
+      "caveat": "拆分安排与上市仍处计划阶段，收入指引也可能随经营和市场情况调整。",
+      "sources": [
+        {
+          "name": "Microchip／GlobeNewswire｜含美东发布时间的公司稿",
+          "url": "https://www.globenewswire.com/news-release/2026/11/29/3411593/0/en/microchip-announces-intention-to-separate-its-data-center-solutions-business-unit-dcs-into-a-standalone-business-and-raises-revenue-guidance-for-december-2026-quarter.html",
+          "verification": "full_text",
+          "publishedAt": "2026-11-29T16:15:00-05:00"
+        },
+        {
+          "name": "Microchip｜公司新闻稿",
+          "url": "https://www.microchip.com/en-us/about/news-releases/corporate/microchip-announces-intention-to-separate-its-data-center-solutions-business-unit-into-standalone-business-raises-revenue-guidance",
+          "verification": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "20261130-china-interbank-demand-deposits",
+      "category": "neutral",
+      "markets": [
+        "A股"
+      ],
+      "topic": "中国短端利率",
+      "publishedAt": "2026-11-30T12:39:00+08:00",
+      "timeLabel": "11/30 12:39界面新闻转载（北京时间）；所报调整日为12/1",
+      "title": "多家媒体称同业活期存款利率将降至约1.25%",
+      "summary": "据媒体向银行人士核实，同业活期存款利率拟由约1.40%降至1.25%，可能降低银行付息成本并改变机构资金去向。",
+      "highlights": [
+        "据媒体向银行人士核实",
+        "拟由约1.40%降至1.25%"
+      ],
+      "analysis": "受访人士称调整计划从12月1日执行。证券、基金等机构若获得更少的存款利息，会重新比较存款、同业存单和回购的收益与流动性；各银行的吸存成本和资金流动方向可能不同。",
+      "knowledge": {
+        "term": "同业活期存款",
+        "aliases": [
+          "同业活期存款利率"
+        ],
+        "explanation": "金融机构把可随时支取的钱存入银行，形成同业活期存款。银行付给这些机构的利率关系到存款收益与银行负债成本。",
+        "example": "假设一家机构存款1亿元并持有整年，年化利率从1.40%降到1.25%，不计其他条件，年利息少15万元。"
+      },
+      "watch": "查看12月1日后所涉银行的实际报价、同业存单收益率及非银机构存款变化。",
+      "caveat": "截至截稿，信息来自媒体采访，执行细节仍待银行确认。上述报价适用同业资金，居民个人存款另有定价。",
+      "sources": [
+        {
+          "name": "界面新闻／新浪财经｜多位银行人士采访",
+          "url": "https://finance.sina.com.cn/jjxw/2026-11-30/doc-inkanstk3644935.shtml",
+          "verification": "full_text",
+          "publishedAt": "2026-11-30T12:39:00+08:00"
+        },
+        {
+          "name": "上海证券报／新华财经｜银行反馈与资金去向",
+          "url": "https://www.cnfin.com/hb-lb/detail/20261130/4502291_1.html",
+          "verification": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "20261130-germany-november-cpi-flash",
+      "category": "neutral",
+      "markets": [
+        "A股",
+        "美股"
+      ],
+      "topic": "欧洲通胀",
+      "publishedAt": "2026-11-30T14:00:00+01:00",
+      "timeLabel": "11/30 14:00德国联邦统计局初值（北京时间21:00）",
+      "title": "德国11月通胀初值从2.8%降至2.6%",
+      "summary": "德国11月CPI同比初值从2.8%降至2.6%，可能减轻市场对欧洲物价再加速的担忧。",
+      "highlights": [
+        "CPI同比初值从2.8%降至2.6%"
+      ],
+      "analysis": "德国联邦统计局估计，物价较10月下降0.5%，剔除食品和能源后同比上涨2.2%；能源同比涨幅从12.7%降至9.6%。欧洲利率预期可经由欧元、美元和全球债券收益率传导至两市。",
+      "knowledge": {
+        "term": "消费者价格指数",
+        "aliases": [
+          "CPI"
+        ],
+        "explanation": "消费者价格指数跟踪一篮子商品和服务的价格。同比把本月价格和一年前比较，环比则与上个月比较。",
+        "example": "假设这篮子物品一年前花100元，上月花103元，本月花102.6元，那么同比涨2.6%，环比则小幅下降。"
+      },
+      "watch": "核对德国终值、欧元区整体通胀和欧洲央行对物价的判断。",
+      "caveat": "这是一国初值，可能修订。欧洲央行制定政策时还会看欧元区整体数据及其他经济指标。",
+      "sources": [
+        {
+          "name": "德国联邦统计局｜第417号通胀初值公报",
+          "url": "https://www.destatis.de/EN/Press/2026/11/PE26_417_611.html",
+          "verification": "full_text",
+          "publishedAt": "2026-11-30T14:00:00+01:00"
+        }
+      ]
+    }
+  ]
+}
