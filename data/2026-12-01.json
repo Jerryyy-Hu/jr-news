@@ -1,0 +1,477 @@
+{
+  "date": "2026-12-01",
+  "windowStart": "2026-11-30T22:00:00+08:00",
+  "windowEnd": "2026-12-01T22:00:00+08:00",
+  "outlook": "A股成长板块回落，隔夜美股及次日期指偏强，两市风险偏好分化，国内新订单放缓和跨境合规风险仍值得关注。",
+  "coverageNote": "本期覆盖北京时间11月30日22:00后至12月1日22:00。美股现金盘收盘对应美东11月30日，12月1日22:00为美东09:00，晚间常规开盘和美国ISM制造业数据尚未到发布时点。网络星期一全天网购金额待核实，美的回购股份注销尚待登记披露。",
+  "backfilled": false,
+  "featuredArticleIds": [
+    "20261201-china-a-shares-close",
+    "20261201-wall-street-close-and-futures",
+    "20261201-china-margin-first-session-balance"
+  ],
+  "items": [
+    {
+      "id": "20261201-china-a-shares-close",
+      "category": "negative",
+      "markets": [
+        "A股"
+      ],
+      "topic": "A股收盘",
+      "publishedAt": "2026-12-01T15:08:00+08:00",
+      "eventAt": "2026-12-01T15:00:00+08:00",
+      "timeLabel": "12/1 A股15:00收盘，15:08每经刊发（北京时间）",
+      "title": "A股三大指数回落，创业板指跌2.88%",
+      "summary": "上证指数下跌0.58%、创业板指下跌2.88%，逾3900只个股收低，短线买盘情绪转弱。",
+      "highlights": [
+        "创业板指下跌2.88%",
+        "逾3900只个股收低"
+      ],
+      "analysis": "深证成指下跌1.37%，沪深两市成交额合计约1.90万亿元，较上一日减少。成长股调整较明显，稀土永磁等板块逆势上涨。",
+      "knowledge": {
+        "term": "成交额",
+        "aliases": [
+          "两市成交额"
+        ],
+        "explanation": "成交额是一定时间内股票成交金额的总和，同一笔股票成交中买卖双方对应的是同一笔金额。",
+        "example": "假设一天内某股票以10元成交100股，再以12元成交200股，两笔成交额合计3400元。"
+      },
+      "watch": "看随后几天上涨家数和成交额能否回升，并核对领跌行业有没有缩小跌幅。",
+      "caveat": "成交额反映买卖的规模。把成交额变化用作资金净流入或市场见底的证据，容易误判。",
+      "sources": [
+        {
+          "name": "每日经济新闻／新浪财经｜12月1日A股收盘",
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-01/doc-inkarhhe3044443.shtml",
+          "verification": "full_text",
+          "publishedAt": "2026-12-01T15:08:00+08:00"
+        },
+        {
+          "name": "新华财经／新浪财经｜沪深成交额与板块收盘",
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-01/doc-inkarhhe7503081.shtml",
+          "verification": "full_text",
+          "publishedAt": "2026-12-01T15:25:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "20261201-wall-street-close-and-futures",
+      "category": "positive",
+      "markets": [
+        "美股"
+      ],
+      "topic": "美股收盘与盘前",
+      "publishedAt": null,
+      "eventAt": "2026-11-30T16:00:00-05:00",
+      "timeLabel": "11/30 16:00美东常规交易收盘（北京时间12/1 05:00）；12/1盘前另列",
+      "title": "隔夜美股科技股领涨，次日盘前期指走高",
+      "summary": "美东11月30日纳指收涨约1.45%，12月1日盘前主要股指期货继续走高，科技股交易情绪有所回暖。",
+      "highlights": [
+        "纳指收涨约1.45%",
+        "主要股指期货继续走高"
+      ],
+      "analysis": "11月30日标普500收涨约0.65%，道指收涨约0.10%。随后，12月1日美东08:28，标普500期货涨0.49%，纳斯达克100期货涨0.58%，道指期货涨0.13%。收盘与盘前是两个时段，纳斯达克综合指数和纳斯达克100也使用不同成分。",
+      "knowledge": {
+        "term": "股指期货",
+        "aliases": [
+          "纳斯达克100期货",
+          "纳指100期货",
+          "标普500期货",
+          "道指期货"
+        ],
+        "explanation": "股指期货是跟踪特定股票指数表现的合约，可在股票常规开市前交易。合约价格会随交易和消息变化。",
+        "example": "假设标普500期货盘前涨0.5%，开盘前又出现重大意外消息，随后现货指数可以走出不同方向。"
+      },
+      "watch": "观察美东12月1日正常开盘后，科技股涨势能否延续并扩展到其他板块。",
+      "caveat": "收盘数据属于美东11月30日。北京时间12月1日22:00截稿时，美东12月1日现货尚未开盘。",
+      "sources": [
+        {
+          "name": "美联社｜美东11月30日三大股指收盘",
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-01d37d1c7da807972b4c6e288369340b",
+          "verification": "full_text"
+        },
+        {
+          "name": "路透／StreetInsider｜美东12月1日08:28期货报价",
+          "url": "https://www.streetinsider.com/Reuters/Wall%2BSt%2Bfutures%2Bgain%2Bas%2BAI%2Bstocks%2Bextend%2Brecovery/27416694.html",
+          "verification": "full_text"
+        },
+        {
+          "name": "纽交所｜常规交易时间",
+          "url": "https://www.nyse.com/trade/hours-calendars",
+          "verification": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "20261201-china-margin-first-session-balance",
+      "category": "neutral",
+      "markets": [
+        "A股"
+      ],
+      "topic": "A股融资交易",
+      "publishedAt": "2026-12-01T09:54:00+08:00",
+      "timeLabel": "12/1 09:54北京日报客户端发布11/30数据（北京时间）",
+      "title": "A股融资新规生效首日，融资余额增加约573亿元",
+      "summary": "12月1日披露数据显示，新规生效首日沪深北三所融资余额增加约573亿元，有望支持成交活跃度，也须留意杠杆波动。",
+      "highlights": [
+        "融资余额增加约573亿元",
+        "也须留意杠杆波动"
+      ],
+      "analysis": "新规在11月30日把融资保证金比例下限由100%调到80%。当天沪深北三所融资余额合计约2.17万亿元，较上一交易日增加约573亿元。余额记录期末融资借款，受新增融资及偿还等变化共同影响。",
+      "knowledge": {
+        "term": "融资余额",
+        "explanation": "融资余额是投资者向券商借钱买证券后，统计时仍未偿还的融资金额。余额增长通常反映未偿还的借款增加。",
+        "example": "假设期初余额100亿元，一天内新增融资20亿元、归还12亿元，忽略其他调整，期末余额为108亿元。"
+      },
+      "watch": "看接下来连续交易日的融资买入额、偿还额和余额，判断这次增加能否持续。",
+      "caveat": "单日变化无法测量政策单独贡献，也无法判断券商和不同客户的实际执行比例。",
+      "sources": [
+        {
+          "name": "北京日报客户端｜沪深北三所融资余额及分所增量",
+          "url": "https://xinwen.bjd.com.cn/content/s6b0e28bde4b0e42f8f038fe4.html",
+          "verification": "full_text",
+          "publishedAt": "2026-12-01T09:54:00+08:00"
+        },
+        {
+          "name": "上交所｜融资保证金比例调整通知",
+          "url": "https://www.sse.com.cn/lawandrules/sselawsrules2025/trade/specific/margin/c/c_20261122_10838633.shtml",
+          "verification": "full_text"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-22",
+          "stage": "announcement",
+          "text": "沪深北交易所宣布下调融资保证金比例下限。",
+          "source": {
+            "name": "上交所｜融资保证金比例调整通知",
+            "url": "https://www.sse.com.cn/lawandrules/sselawsrules2025/trade/specific/margin/c/c_20261122_10838633.shtml",
+            "verification": "full_text"
+          },
+          "article": {
+            "date": "2026-11-22",
+            "id": "20261122-china-financing-margin-rule"
+          }
+        },
+        {
+          "date": "2026-11-30",
+          "stage": "effective",
+          "text": "新规生效，券商按自身风控和客户条件执行。",
+          "source": {
+            "name": "上交所｜融资保证金比例调整通知",
+            "url": "https://www.sse.com.cn/lawandrules/sselawsrules2025/trade/specific/margin/c/c_20261122_10838633.shtml",
+            "verification": "full_text"
+          },
+          "article": {
+            "date": "2026-11-30",
+            "id": "20261130-china-margin-floor-effective"
+          }
+        },
+        {
+          "date": "2026-11-30",
+          "stage": "outcome",
+          "text": "首个交易日融资余额增加约573亿元，统计结果于12月1日披露。",
+          "source": {
+            "name": "北京日报客户端｜沪深北三所融资余额及分所增量",
+            "url": "https://xinwen.bjd.com.cn/content/s6b0e28bde4b0e42f8f038fe4.html",
+            "verification": "full_text",
+            "publishedAt": "2026-12-01T09:54:00+08:00"
+          }
+        },
+        {
+          "stage": "watch",
+          "text": "继续核对首周余额变化与每日偿还数据。",
+          "source": {
+            "name": "北京日报客户端｜沪深北三所融资余额及分所增量",
+            "url": "https://xinwen.bjd.com.cn/content/s6b0e28bde4b0e42f8f038fe4.html",
+            "verification": "full_text",
+            "publishedAt": "2026-12-01T09:54:00+08:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "20261201-china-ratingdog-november-pmi",
+      "category": "neutral",
+      "markets": [
+        "A股"
+      ],
+      "topic": "中国制造业",
+      "publishedAt": "2026-12-01T01:48:00Z",
+      "timeLabel": "12/1 09:48路透稿经AOL发布（北京时间）",
+      "title": "11月RatingDog制造业PMI回落至51.6",
+      "summary": "11月RatingDog制造业PMI从52.0降至51.6，企业仍报告扩张，新订单增速放缓使需求支撑较弱。",
+      "highlights": [
+        "从52.0降至51.6",
+        "新订单增速放缓"
+      ],
+      "analysis": "标普全球编制的民间调查显示，生产仍增长，新订单和新出口订单的增长都放缓。前一期报道的官方制造业PMI为49.4，两份调查用不同样本衡量景气，适合结合订单和生产的官方数据一起看。",
+      "knowledge": {
+        "term": "采购经理指数",
+        "aliases": [
+          "RatingDog制造业PMI",
+          "制造业PMI",
+          "PMI"
+        ],
+        "explanation": "采购经理指数汇总企业对生产、订单等环节比上月改善或转弱的回答。一般以50为分界，指数回落但仍高于50，说明调查里的扩张程度减弱。",
+        "example": "假设一项调查有40%的企业报告改善、30%持平、30%转弱，按扩散指数算法得到55。如果下月读数降到52，仍高于50，但扩张程度较弱。"
+      },
+      "watch": "跟踪未来新订单、工业增加值和出口数据，判断放缓是否持续。",
+      "caveat": "两份PMI的样本和方法不同，51.6无法直接换算成产量或利润增幅。",
+      "sources": [
+        {
+          "name": "路透／AOL｜11月RatingDog制造业调查",
+          "url": "https://www.aol.com/articles/china-factory-activity-expands-slowest-014858000.html",
+          "verification": "full_text",
+          "publishedAt": "2026-12-01T01:48:00Z"
+        },
+        {
+          "name": "格隆汇｜调查分项与新订单走势",
+          "url": "https://www.gelonghui.com/live/2787254",
+          "verification": "full_text"
+        },
+        {
+          "name": "中国国家统计局｜上一日公布的11月官方PMI",
+          "url": "https://www.stats.gov.cn/zwfwck/sjfb/202611/t20261130_1965955.html",
+          "verification": "full_text",
+          "publishedAt": "2026-11-30T09:30:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "20261201-us-china-business-advisory",
+      "category": "negative",
+      "markets": [
+        "A股",
+        "美股"
+      ],
+      "topic": "中美经贸",
+      "publishedAt": "2026-11-30T20:03:05Z",
+      "timeLabel": "11/30 15:03美东美联社报道（北京时间12/1 04:03）",
+      "title": "美国三部门向涉华企业发布经营风险提示",
+      "summary": "美国国务院、国土安全部和贸易代表办公室发布涉华经营风险提示，企业可能重新评估合规成本和投资安排。",
+      "highlights": [
+        "发布涉华经营风险提示",
+        "可能重新评估合规成本和投资安排"
+      ],
+      "analysis": "这份提示陈述美方对数项中国法规的看法，建议在华经营或与中国开展交易的美国企业评估法律风险。后续若企业加强审查或调整供应链，两地相关公司的项目进度和经营成本可能受影响。",
+      "knowledge": {
+        "term": "合规成本",
+        "explanation": "合规成本是企业为了遵守适用法律、审查要求或行业规则而支付的费用和时间。跨境经营往往涉及多地规则。",
+        "example": "假设一家企业每年在合同和供应商审查上花500万元，新增审查要求又带来100万元开支，合规成本会升到600万元。"
+      },
+      "watch": "跟进相关部门后续措施、企业披露的供应链调整，以及监管沟通。",
+      "caveat": "已核实的是美方发布提示及声明内容。实际执法变化和任何企业受到的具体影响仍待核实。",
+      "sources": [
+        {
+          "name": "美国国务院联合提示全文／Publicnow转载",
+          "url": "https://www.pubt.io/view/095C7C8641E73C39BA46DA7471FB17EA16DDB944",
+          "verification": "full_text"
+        },
+        {
+          "name": "美联社｜11月30日联合风险提示报道",
+          "url": "https://apnews.com/article/us-china-nvidia-huang-15c8a251dd64e1de31eb6e3f72e9b8a0",
+          "verification": "full_text",
+          "publishedAt": "2026-11-30T20:03:05Z"
+        }
+      ]
+    },
+    {
+      "id": "20261201-korea-november-chip-exports",
+      "category": "positive",
+      "markets": [
+        "A股",
+        "美股"
+      ],
+      "topic": "亚洲半导体",
+      "publishedAt": null,
+      "eventAt": "2026-12-01T11:00:00+09:00",
+      "timeLabel": "12/1 韩国进出口公报标示当地11:00发布（北京时间10:00）",
+      "title": "韩国11月出口创新高，半导体出货额大增",
+      "summary": "韩国11月出口同比增100.2%至1216.4亿美元，半导体出口大增，为两市芯片产业链的需求预期提供支撑。",
+      "highlights": [
+        "同比增100.2%至1216.4亿美元",
+        "半导体出口大增"
+      ],
+      "analysis": "韩国主管部门披露，半导体出口金额同比增长约265%，非半导体商品出口也增长约35%。韩国是主要的存储芯片出口国，其出货金额可用来观察上游周期，但变化同时受价格、数量和产品组合影响。",
+      "knowledge": {
+        "term": "出口额",
+        "explanation": "出口额是一定期间出口商品的金额合计。即使出口数量不变，单价上涨或高价产品占比上升也能推高出口额。",
+        "example": "假设去年出口100件芯片，每件10美元，今年数量仍是100件，每件涨到12美元，出口额也会增长20%。"
+      },
+      "watch": "跟踪存储报价、海外客户库存和后续出口数量，判断增长主要来自价格还是终端需求。",
+      "caveat": "这是韩国货物出口统计。韩国同比增长无法直接转化成A股或美股单家公司的销售增幅。",
+      "sources": [
+        {
+          "name": "韩国主管部门｜2026年11月进出口公告",
+          "url": "https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/1c518cc2b46be58447d92230951193ec/778bdbf5db9ced7c8fd52756c00bf0cd#page=1",
+          "verification": "full_text"
+        },
+        {
+          "name": "韩联社｜韩国11月进出口报道",
+          "url": "https://m-en.yna.co.kr/view/AEN20261201002852320?section=economy-finance/economy",
+          "verification": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "20261201-nio-q3-revenue-and-loss",
+      "category": "positive",
+      "markets": [
+        "美股"
+      ],
+      "topic": "新能源汽车业绩",
+      "publishedAt": "2026-12-01T05:15:00-05:00",
+      "timeLabel": "12/1 05:15美东蔚来发布未审计业绩（北京时间18:15）",
+      "title": "蔚来三季度营收同比增55.8%，净亏损收窄",
+      "summary": "蔚来三季度营收同比增长55.8%且净亏损收窄，可能改善市场对公司盈利的预期。",
+      "highlights": [
+        "营收同比增长55.8%且净亏损收窄"
+      ],
+      "analysis": "蔚来披露三季度营收约339.55亿元，净亏损3280万元。总毛利率由上年同期13.9%升至17.2%，低于上季度18.4%。经营亏损同比收窄，较上季度扩大，营收改善与持续盈利仍需分别观察。",
+      "knowledge": {
+        "term": "毛利率",
+        "aliases": [
+          "总毛利率"
+        ],
+        "explanation": "毛利率是营业收入扣除商品或服务的直接成本后，剩余金额占收入的比例。还要进一步扣除研发、销售等费用才能判断盈利。",
+        "example": "假设一家车企收入100亿元，车辆和服务的直接成本83亿元，毛利率就是17%。若其他费用超过17亿元，公司仍可能亏损。"
+      },
+      "watch": "核对四季度汽车交付、毛利率、经营现金流和实际利润。",
+      "caveat": "财报为未经审计结果，调整后口径与财报净亏损的计算不同，持续盈利要等后续季度确认。",
+      "sources": [
+        {
+          "name": "蔚来／GlobeNewswire｜2026年第三季度业绩",
+          "url": "https://www.globenewswire.com/news-release/2026/12/01/3412686/0/en/nio-inc-reports-unaudited-third-quarter-2026-financial-results.html",
+          "verification": "full_text",
+          "publishedAt": "2026-12-01T05:15:00-05:00"
+        }
+      ]
+    },
+    {
+      "id": "20261201-eurozone-november-hicp-flash",
+      "category": "neutral",
+      "markets": [
+        "A股",
+        "美股"
+      ],
+      "topic": "欧洲通胀与利率",
+      "publishedAt": "2026-12-01T10:18:00Z",
+      "timeLabel": "12/1 欧盟统计局发布初值，18:18带明确时区的报道（北京时间）",
+      "title": "欧元区11月通胀初值由4.0%降至3.7%",
+      "summary": "欧元区11月通胀初值从4.0%降到3.7%，物价压力有所缓解，欧洲利率和汇率仍可能随预期变化。",
+      "highlights": [
+        "通胀初值从4.0%降到3.7%"
+      ],
+      "analysis": "欧盟统计局估计，能源价格同比涨幅由21.0%回落到18.1%，剔除能源、食品、烟酒后的核心通胀从2.6%降至2.4%。债券收益率与欧元变化可以把欧洲政策预期传导到全球市场。",
+      "knowledge": {
+        "term": "核心通胀",
+        "explanation": "核心通胀是剔除部分涨跌较大的项目后计算的物价涨幅，用来观察价格压力是否广泛和持续。各地统计口径略有不同。",
+        "example": "假设油价猛涨推动总体物价同比上涨4%，但主要服务和其他商品只涨2%，核心指标可能更接近2%。"
+      },
+      "watch": "看欧元区完整通胀数据、能源价格和欧洲央行议息结果。",
+      "caveat": "初值可能修订，3.7%仍高于欧洲央行2%的中期目标，单月指标无法确定下次决定。",
+      "sources": [
+        {
+          "name": "欧盟统计局｜11月欧元区通胀初值",
+          "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
+          "verification": "full_text"
+        },
+        {
+          "name": "The Edge｜带有GMT时间的欧元区通胀报道",
+          "url": "https://edgeconsultancykw.com/euro-area-flash-inflation-november-2026/",
+          "verification": "full_text",
+          "publishedAt": "2026-12-01T10:18:00Z",
+          "updatedAt": "2026-12-01T10:41:00Z"
+        },
+        {
+          "name": "路透／Investing.com｜欧元区通胀及利率背景",
+          "url": "https://www.investing.com/news/economy-news/euro-zone-inflation-eases-but-december-rate-hike-still-likely-5057846",
+          "verification": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "20261201-us-cyber-monday-spend-partial",
+      "category": "positive",
+      "markets": [
+        "美股"
+      ],
+      "topic": "美国消费",
+      "publishedAt": null,
+      "eventAt": "2026-11-30T17:00:00-05:00",
+      "timeLabel": "美东11/30 17:00统计截点，19:19路透稿更新（北京时间12/1 06:00、08:19）",
+      "title": "网络星期一美国网购截至美东17:00达到87亿美元",
+      "summary": "Adobe统计截至美东17:00网络星期一美国网购支出为87亿美元、同比增8.7%，零售需求初步表现较强。",
+      "highlights": [
+        "截至美东17:00",
+        "87亿美元、同比增8.7%"
+      ],
+      "analysis": "Adobe在活动进行中估计全天金额为152亿至156亿美元。限时折扣可能把原本打算之后买的商品提前到促销当天成交，盘中销售可以观察需求力度，利润还取决于折扣和成本。",
+      "knowledge": {
+        "term": "同比",
+        "aliases": [
+          "同比增长",
+          "同比增"
+        ],
+        "explanation": "同比把数据与上年相同期间相比，以减轻季节错位的干扰。盘中同比通常应使用上年同一时段的数据作对照。",
+        "example": "假设去年截至同一观察时点消费80亿美元，今年是84亿美元，同比增长5%。全天同比需要等待两年的全天口径。"
+      },
+      "watch": "等Adobe公布全天实际金额，结合零售商毛利及假日季整段销售观察。",
+      "caveat": "87亿美元是盘中统计，152亿至156亿美元是预估。本期截稿前未核实全天统计，单日网购也无法代表全部消费。",
+      "sources": [
+        {
+          "name": "路透／MarketScreener｜Adobe盘中统计和更新后的预估",
+          "url": "https://ca.marketscreener.com/news/cyber-monday-online-spend-set-to-hit-over-15-billion-adobe-analytics-forecasts-ce7851dedf8df72c",
+          "verification": "full_text",
+          "publishedAt": "2026-11-30T08:16:00-05:00",
+          "updatedAt": "2026-11-30T19:19:00-05:00"
+        },
+        {
+          "name": "美联社／Greenwich Time｜盘中统计与全天预估",
+          "url": "https://www.greenwichtime.com/business/article/cyber-monday-could-set-a-daily-online-spending-22555933.php",
+          "verification": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "20261201-midea-buyback-completion",
+      "category": "neutral",
+      "markets": [
+        "A股"
+      ],
+      "topic": "A股股东回报",
+      "publishedAt": "2026-12-01T17:59:40+08:00",
+      "timeLabel": "12/1 17:59财联社刊发回购结果报道（北京时间）",
+      "title": "美的提前结束A股回购，本轮累计121.06亿元",
+      "summary": "美的集团提前结束本轮A股回购，累计支出121.06亿元并拟注销股份，未来每股指标会随实际股本变化。",
+      "highlights": [
+        "累计支出121.06亿元",
+        "拟注销股份"
+      ],
+      "analysis": "公告报道显示，回购约1.485亿股，约占总股本1.95%。金额是整个方案累计，本次披露明确回购已结束及股份后续拟注销。若最终注销，公司流通在外的股数会减少，已使用现金也有机会成本。",
+      "knowledge": {
+        "term": "股份注销",
+        "aliases": [
+          "注销股份"
+        ],
+        "explanation": "上市公司依法注销已回购的股份后，总股本会减少。利润在相同条件下分摊到更少股份，每股盈利可能增加。",
+        "example": "假设公司一年赚1亿元，加权平均普通股由1亿股减少到9500万股，其他条件相同，每股收益约由1元升到1.05元。"
+      },
+      "watch": "核实股份注销的登记完成公告，以及后续财报的股本、现金和每股收益数据。",
+      "caveat": "累计金额对应整个回购期。截止本期，已确认回购结束，股份注销和股本登记仍待后续公告。",
+      "sources": [
+        {
+          "name": "财联社｜美的集团回购结果公告报道",
+          "url": "https://api3.cls.cn/share/article/2549747?app=&os=ios&sv=839",
+          "verification": "full_text",
+          "publishedAt": "2026-12-01T17:59:40+08:00"
+        },
+        {
+          "name": "老虎证券｜董事会终止方案与拟注销披露",
+          "url": "https://www.itiger.com/hans/news/1105174318",
+          "verification": "full_text"
+        }
+      ]
+    }
+  ]
+}
