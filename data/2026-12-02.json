@@ -1,0 +1,407 @@
+{
+  "date": "2026-12-02",
+  "windowStart": "2026-12-01T22:00:00+08:00",
+  "windowEnd": "2026-12-02T22:00:00+08:00",
+  "outlook": "A股缩量反弹，隔夜美股收涨后科技股盘前承压，油价与美债收益率走高使风险偏好仍有反复。",
+  "coverageNote": "本期覆盖北京时间12月1日22:00后至12月2日22:00。美股常规收盘数据对应美东12月1日；截稿时美东12月2日为冬令时09:00，常规开盘仍在之后。油价和人民币使用明确标时的盘中报价。美国11月官方非农就业尚待公布。",
+  "backfilled": false,
+  "featuredArticleIds": [
+    "20261202-china-a-shares-close",
+    "20261202-us-adp-november-private-payrolls",
+    "20261202-us-cyber-monday-actual-spending"
+  ],
+  "items": [
+    {
+      "id": "20261202-china-a-shares-close",
+      "category": "positive",
+      "markets": [
+        "A股"
+      ],
+      "topic": "A股收盘",
+      "publishedAt": "2026-12-02T15:02:00+08:00",
+      "eventAt": "2026-12-02T15:00:00+08:00",
+      "timeLabel": "12/2 A股15:00收盘，15:02第一财经报道（北京时间）",
+      "title": "A股主要指数反弹，沪深成交额降至1.82万亿元",
+      "summary": "沪指涨0.40%、创业板指涨0.62%，科技板块回暖，成交额继续减少使反弹的持续性有待观察。",
+      "highlights": [
+        "沪指涨0.40%、创业板指涨0.62%",
+        "成交额继续减少"
+      ],
+      "analysis": "深证成指涨0.55%，科创综指涨2.14%。沪深两市成交18182亿元，较前一日减少814亿元，电子和部分算力相关股票走强。指数反弹与成交放大是两种不同信号，本轮尚未同时出现。",
+      "knowledge": {
+        "term": "缩量上涨",
+        "explanation": "缩量上涨指价格或指数上涨，同时成交额或成交量比对照期减少。市场可以在交易更少的一天反弹，判断时应说明使用哪种成交指标。",
+        "example": "假设指数昨天收在1000点、全天成交110亿元，今天涨到1005点、成交减至95亿元，当天就是按成交额口径的缩量上涨。"
+      },
+      "watch": "看上涨行业是否扩大，成交额是否回升，以及前一日领跌的成长股能否延续反弹。",
+      "caveat": "当日成交数据只反映买卖发生的金额。缩量既可能来自追涨意愿有限，也可能来自抛售减少。",
+      "sources": [
+        {
+          "name": "第一财经／东方财富｜12月2日A股收盘",
+          "url": "https://finance.eastmoney.com/a/202612023945313581.html",
+          "verification": "full_text",
+          "publishedAt": "2026-12-02T15:02:00+08:00"
+        },
+        {
+          "name": "澎湃新闻／东方财富｜成交额和行业走势",
+          "url": "https://finance.eastmoney.com/a/202612023945319284.html",
+          "verification": "full_text",
+          "publishedAt": "2026-12-02T15:14:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "20261202-us-equities-cash-close-and-early-futures",
+      "category": "neutral",
+      "markets": [
+        "美股"
+      ],
+      "topic": "美股收盘与盘前",
+      "publishedAt": null,
+      "eventAt": "2026-12-01T16:00:00-05:00",
+      "timeLabel": "美东12/1 16:00常规交易收盘（北京时间12/2 05:00）；12/2盘前另列",
+      "title": "隔夜美股科技股领涨，次日盘前期指转弱",
+      "summary": "美东12月1日纳斯达克综合指数收涨约1.3%，12月2日早段纳指100期货回落，科技股反弹面临检验。",
+      "highlights": [
+        "纳斯达克综合指数收涨约1.3%",
+        "早段纳指100期货回落"
+      ],
+      "analysis": "美东12月1日标普500收涨约0.8%，道指收涨约0.2%。12月2日凌晨美东01:06的盘前报道则显示，标普和纳指100期货走低。一个交易日的正式结果与下一时段的期货报价应分别理解。",
+      "knowledge": {
+        "term": "股指期货",
+        "aliases": [
+          "纳指100期货"
+        ],
+        "explanation": "股指期货是对某个股票指数未来价格进行交易的合约，在股票常规时段之外也能波动。纳斯达克综合指数与纳斯达克100成分和权重不同。",
+        "example": "假设周二纳斯达克综合指数收涨1%，周三凌晨纳指100期货跌0.5%，两条数据来自不同指数、不同时间，可以同时成立。"
+      },
+      "watch": "看美东12月2日开盘后科技股、等权指数和主要行业成交，判断隔夜反弹能否延续。",
+      "caveat": "12月2日的期货方向取自一则盘前时点报道，美东当天现金市场的实际收盘发生在本期截稿之后。",
+      "sources": [
+        {
+          "name": "美联社｜美东12月1日主要股指收盘",
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-75aba9fb5759b3e8046092cf4f69f3f3",
+          "verification": "full_text",
+          "publishedAt": "2026-12-01T21:21:13Z"
+        },
+        {
+          "name": "Benzinga｜美东12月2日早段期指报道",
+          "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63779227/stock-market-will-sp-500-open-up-or-down-today-86",
+          "verification": "full_text",
+          "publishedAt": "2026-12-02T01:06:00-05:00"
+        },
+        {
+          "name": "纽交所｜常规交易时段",
+          "url": "https://www.nyse.com/trade/hours-calendars",
+          "verification": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "20261202-us-adp-november-private-payrolls",
+      "category": "neutral",
+      "markets": [
+        "美股"
+      ],
+      "topic": "美国私营就业",
+      "publishedAt": "2026-12-02T08:15:00-05:00",
+      "timeLabel": "美东12/2 08:15 ADP发布（北京时间21:15）",
+      "title": "美国11月ADP私营就业增加7.6万，前值下修",
+      "summary": "ADP估计美国11月私营就业增加7.6万，较修订后的10月略回升，美股仍需等待官方就业数据验证。",
+      "highlights": [
+        "私营就业增加7.6万",
+        "较修订后的10月略回升"
+      ],
+      "analysis": "ADP同时把10月新增岗位从8.6万下修至6.7万，按同一次报告的口径，11月比10月多增0.9万。教育和卫生服务贡献约4万，说明净增量并非平均分布。",
+      "knowledge": {
+        "term": "数据修订",
+        "aliases": [
+          "前值下修"
+        ],
+        "explanation": "统计机构收到更多样本或重算季节因素后，会更新已公布的历史数值。判断本月是否提速，通常用修订后的上一期数据比较。",
+        "example": "假设本月新增8万人，上月初报10万人、后修订为7万人，按最新版数据本月比上月多增1万人。"
+      },
+      "watch": "等美国劳工统计局公布11月非农就业、失业率和工资数据，并留意是否再修订前值。",
+      "caveat": "ADP基于私营企业的薪资记录样本。官方非农就业覆盖更广，估计方法也不同，两个数字可能有差异。",
+      "sources": [
+        {
+          "name": "ADP｜11月私营部门就业报告",
+          "url": "https://mediacenter.adp.com/2026-12-02-ADP-National-Employment-Report-Private-Sector-Employment-Increased-by-76%2C000-Jobs-in-November",
+          "verification": "full_text",
+          "publishedAt": "2026-12-02T08:15:00-05:00"
+        }
+      ]
+    },
+    {
+      "id": "20261202-us-ism-jolts-and-yields",
+      "category": "neutral",
+      "markets": [
+        "A股",
+        "美股"
+      ],
+      "topic": "美国制造业与利率",
+      "publishedAt": "2026-12-01T10:00:00-05:00",
+      "timeLabel": "美东12/1 10:00 ISM和劳工统计局发布（北京时间23:00）",
+      "title": "美国制造业仍扩张，职位空缺略高，美债收益率走升",
+      "summary": "美国11月制造业PMI报55.4、10月职位空缺约774万，经济仍有韧性，收益率上行可能给成长股估值带来压力。",
+      "highlights": [
+        "制造业PMI报55.4、10月职位空缺约774万",
+        "可能给成长股估值带来压力"
+      ],
+      "analysis": "ISM制造业PMI略低于10月的55.5，仍在50以上，新订单指数由55.5升至56.9。10月职位空缺从修订后的752.5万增至773.9万，劳工统计局将变化描述为不大。美债收益率当天走高，投资者也在关注油价抬升带来的通胀风险。",
+      "knowledge": {
+        "term": "国债收益率",
+        "aliases": [
+          "美债收益率"
+        ],
+        "explanation": "国债收益率是按当前债券价格和未来现金流衡量的回报率。通常债券价格下跌、收益率上升，投资者也会要求其他资产提供更高回报。",
+        "example": "假设可比国债收益率从4%升到5%，在公司未来利润不变的情况下，市场可能用更高的折现率计算这些利润的现值。"
+      },
+      "watch": "跟踪下一批就业数据、油价以及美联储利率会议后10年期美债收益率的反应。",
+      "caveat": "制造业问卷与职位空缺统计覆盖的时期不同。单日收益率不能单独确定美联储下一步决定。",
+      "sources": [
+        {
+          "name": "美国供应管理协会／PR Newswire｜11月制造业PMI",
+          "url": "https://www.prnewswire.com/news-releases/manufacturing-pmi-at-55-4-november-2026-ism-manufacturing-pmi-report-302952974.html",
+          "verification": "full_text",
+          "publishedAt": "2026-12-01T10:00:00-05:00"
+        },
+        {
+          "name": "美国劳工统计局｜10月职位空缺与劳动力流动调查",
+          "url": "https://www.bls.gov/news.release/archives/jolts_12012026.htm",
+          "verification": "full_text",
+          "publishedAt": "2026-12-01T10:00:00-05:00"
+        },
+        {
+          "name": "美联社｜美东12月1日主要股指收盘",
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-75aba9fb5759b3e8046092cf4f69f3f3",
+          "verification": "full_text",
+          "publishedAt": "2026-12-01T21:21:13Z"
+        }
+      ]
+    },
+    {
+      "id": "20261202-us-cyber-monday-actual-spending",
+      "category": "positive",
+      "markets": [
+        "美股"
+      ],
+      "topic": "美国消费",
+      "publishedAt": "2026-12-01T10:16:00-05:00",
+      "timeLabel": "Adobe于美东12/1公布，CBS 10:16报道（北京时间12/1 23:16）",
+      "title": "Adobe公布网络星期一全天网购额156亿美元",
+      "summary": "Adobe确认美国网络星期一全天网购支出达156亿美元、同比增长9.5%，支持对节日线上消费需求的判断。",
+      "highlights": [
+        "全天网购支出达156亿美元、同比增长9.5%"
+      ],
+      "analysis": "上一期记录的是截至美东11月30日17:00的87亿美元和全天预测区间。本次是结束后的全天统计，达到更新预估的上限。感恩节至网络星期一五天合计486亿美元，同比增长9.9%，其中还包含单日数据。",
+      "knowledge": {
+        "term": "统计口径",
+        "explanation": "统计口径指计算时选用的时间范围、对象和方法。盘中、全天及多日累计是不同的时间范围，只宜在相同口径下比较增速。",
+        "example": "假设电商当天17:00累计消费8亿元，全天达到14亿元，正确计算全天的同比还需要上一年全天金额。"
+      },
+      "watch": "关注假日季全期销售、退货和零售商毛利率，观察促销能否带来利润改善。",
+      "caveat": "Adobe统计的是美国线上消费。线下门店销售和零售商利润需要使用各自的数据。",
+      "sources": [
+        {
+          "name": "Adobe｜网络星期一及五天网购实际数据",
+          "url": "https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record",
+          "verification": "full_text"
+        },
+        {
+          "name": "CBS News｜带有美东时间的全天统计报道",
+          "url": "https://www.cbsnews.com/news/cyber-monday-online-spending-record-adobe-electronics-ai/",
+          "verification": "full_text",
+          "publishedAt": "2026-12-01T10:16:00-05:00"
+        }
+      ],
+      "timeline": [
+        {
+          "stage": "background",
+          "date": "2026-12-01",
+          "text": "上一期采用美东17:00的盘中统计，全天仍为预估。",
+          "source": {
+            "name": "路透／MarketScreener｜Adobe盘中统计和更新后的预估",
+            "url": "https://ca.marketscreener.com/news/cyber-monday-online-spend-set-to-hit-over-15-billion-adobe-analytics-forecasts-ce7851dedf8df72c",
+            "verification": "full_text",
+            "publishedAt": "2026-11-30T08:16:00-05:00",
+            "updatedAt": "2026-11-30T19:19:00-05:00"
+          },
+          "article": {
+            "date": "2026-12-01",
+            "id": "20261201-us-cyber-monday-spend-partial"
+          }
+        },
+        {
+          "stage": "outcome",
+          "date": "2026-12-01",
+          "text": "Adobe确认全日为156亿美元，带有时区的报道在北京时间23:16刊发。",
+          "source": {
+            "name": "CBS News｜带有美东时间的全天统计报道",
+            "url": "https://www.cbsnews.com/news/cyber-monday-online-spending-record-adobe-electronics-ai/",
+            "verification": "full_text",
+            "publishedAt": "2026-12-01T10:16:00-05:00"
+          }
+        },
+        {
+          "stage": "watch",
+          "text": "观察整段假日购物季销售与利润率。",
+          "source": {
+            "name": "Adobe｜网络星期一及五天网购实际数据",
+            "url": "https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record",
+            "verification": "full_text"
+          }
+        }
+      ]
+    },
+    {
+      "id": "20261202-china-specialty-chemicals-central-group",
+      "category": "neutral",
+      "markets": [
+        "A股"
+      ],
+      "topic": "央企产业整合",
+      "publishedAt": "2026-12-02T15:08:00+08:00",
+      "timeLabel": "12/2 国资委发布公告，15:08新华社刊发（北京时间）",
+      "title": "国务院国资委公告组建中国特种化工集团",
+      "summary": "中国特种化工集团获批组建并列入国资委出资人职责企业名单，相关A股公司的实际影响取决于后续安排。",
+      "highlights": [
+        "获批组建并列入国资委出资人职责企业名单",
+        "取决于后续安排"
+      ],
+      "analysis": "国资委确认代表国务院履行出资人职责。新集团设立意味着组织层面的变化，上市公司是否涉及重组、股权划转和业务变化，需要逐家公司查公告。",
+      "knowledge": {
+        "term": "专业化整合",
+        "explanation": "专业化整合通常指把分散在不同机构的同类业务或资产集中到专门的平台管理，可能涉及股权或管理职责调整。",
+        "example": "假设两家集团把相关材料研发统一给一家平台管理，上市公司是否取得新增资产或收益，仍要看交易文件写明的资产范围和条件。"
+      },
+      "watch": "关注有关上市企业的股权和重大事项公告、已签协议与完成登记的进度。",
+      "caveat": "新集团公告本身未给出各上市公司的后续经营和盈利数据。",
+      "sources": [
+        {
+          "name": "新华社｜国资委组建中国特种化工集团公告",
+          "url": "https://www3.xinhuanet.com/politics/20261202/21b53d48a84d4e9c91aea27ca69427e0/c.html",
+          "verification": "full_text",
+          "publishedAt": "2026-12-02T15:08:00+08:00"
+        },
+        {
+          "name": "北京日报｜公告与央企整合背景",
+          "url": "https://news.bjd.com.cn/2026/12/02/12051786.shtml",
+          "verification": "full_text",
+          "publishedAt": "2026-12-02T15:52:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "20261202-nvidia-congress-export-oversight",
+      "category": "negative",
+      "markets": [
+        "A股",
+        "美股"
+      ],
+      "topic": "芯片与跨境监管",
+      "publishedAt": "2026-12-02T01:12:26Z",
+      "timeLabel": "美东12/1国会询问，报道于北京时间12/2 09:12刊发",
+      "title": "美国国会询问英伟达，芯片出口审查受关注",
+      "summary": "英伟达高管就出口合规接受美国众议院询问，后续审查增加了中美相关芯片供应链的不确定性。",
+      "highlights": [
+        "就出口合规接受美国众议院询问",
+        "增加了中美相关芯片供应链的不确定性"
+      ],
+      "analysis": "众议院委员会披露已就相关事项询问英伟达首席执行官。美联社报道，白宫称商务部长将出席后续参议院听证。若监管审查趋严，部分跨境订单的审批、交付和收入确认时间可能变化。",
+      "knowledge": {
+        "term": "出口许可",
+        "explanation": "出口许可是有关主管部门允许特定货物或技术出口的授权。受管制范围、许可条件和实际完成审批是不同环节。",
+        "example": "假设一家芯片企业签下订单，但货物出口需要审批，客户下单后能否提货仍取决于能否取得许可。"
+      },
+      "watch": "关注主管部门正式发布的规则和生效日期，以及公司对产量、交货和收入的后续披露。",
+      "caveat": "国会询问和白宫表态反映监管进度。此次资料没有确认一项新出口禁令已经生效。",
+      "sources": [
+        {
+          "name": "美国众议院外交委员会｜12月1日询问情况",
+          "url": "https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee",
+          "verification": "full_text"
+        },
+        {
+          "name": "美联社｜白宫回应及国会询问进展",
+          "url": "https://apnews.com/article/nvidia-lutnick-jensen-huang-congress-subpoena-b198d4b37821cf50c874e6e0cdc87da9",
+          "verification": "full_text",
+          "publishedAt": "2026-12-02T01:12:26Z"
+        }
+      ]
+    },
+    {
+      "id": "20261202-crude-oil-shipping-risk",
+      "category": "negative",
+      "markets": [
+        "A股",
+        "美股"
+      ],
+      "topic": "原油与通胀",
+      "publishedAt": null,
+      "eventAt": "2026-12-02T07:56:00Z",
+      "timeLabel": "12/2 07:56 GMT期货报价（北京时间15:56）",
+      "title": "航运不确定性升温，布伦特原油期货盘中走高",
+      "summary": "路透报道，航运风险升温后布伦特期货盘中涨约1%至每桶95.69美元，可能加重航空和部分制造企业的成本压力。",
+      "highlights": [
+        "布伦特期货盘中涨约1%至每桶95.69美元",
+        "可能加重航空和部分制造企业的成本压力"
+      ],
+      "analysis": "同一时点美国WTI原油期货报每桶87.45美元、涨约1.2%。航运受扰可能增加保险、运费和运输延迟的成本，投资者也会为潜在供应受损支付更高溢价。",
+      "knowledge": {
+        "term": "风险溢价",
+        "aliases": [
+          "供应风险溢价"
+        ],
+        "explanation": "风险溢价是市场为承担某项不确定性要求的额外补偿。原油期货价格可以因供应风险预期抬升，即使实际短缺量还未知。",
+        "example": "假设正常运输时原油期货约90美元；避险和补库存需求使投资者愿出93美元，其中的涨幅可能部分反映对中断的担忧。"
+      },
+      "watch": "跟踪运输恢复、实际出口和库存，以及用油行业的燃料采购价格。",
+      "caveat": "这是交易时点的期货报价，实际供应变化和企业成本传导仍需数据核实。产油商与用油企业受到的影响可能不同。",
+      "sources": [
+        {
+          "name": "路透／StreetInsider｜布伦特和WTI期货报价及运输风险",
+          "url": "https://www.streetinsider.com/Reuters/Oil%2Bprices%2Bextend%2Bgains%2Bon%2Bshipping%2Battacks%2Bin%2BStrait%2Bof%2BHormuz/27423304.html",
+          "verification": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "20261202-china-yuan-dollar-and-yield-gap",
+      "category": "neutral",
+      "markets": [
+        "A股",
+        "美股"
+      ],
+      "topic": "人民币与汇率",
+      "publishedAt": null,
+      "eventAt": "2026-12-02T02:45:00Z",
+      "timeLabel": "12/2 02:45 GMT在岸及离岸报价（北京时间10:45）",
+      "title": "人民币兑美元盘中微跌，报道指中美利差扩大",
+      "summary": "在岸人民币盘中报每美元6.6641元，兑美元略走弱，汇率变化可能影响进口成本与出口商的换汇收入。",
+      "highlights": [
+        "报每美元6.6641元",
+        "可能影响进口成本与出口商的换汇收入"
+      ],
+      "analysis": "报道在同一时点给出的离岸报价为每美元6.6659元，两者较前一日均变动约0.03%。报道指出美债收益率上升使与中国国债的利差拉大，但单看对美元的报价无法判断人民币对所有货币的方向。",
+      "knowledge": {
+        "term": "利差",
+        "aliases": [
+          "中美利差"
+        ],
+        "explanation": "利差指两个利率或收益率的差。市场常比较剩余期限接近的债券收益率，考虑到汇率、对冲成本和风险后再比较回报。",
+        "example": "假设美国10年期国债收益率为5%，同期限中国国债为1.5%，名义利差是3.5个百分点，即350个基点。"
+      },
+      "watch": "查看后续人民币中间价、即期成交以及两国国债收益率的变化。",
+      "caveat": "报道中的汇率是盘中价，变动很小，企业的实际影响还取决于定价币种、套期保值和结算时点。",
+      "sources": [
+        {
+          "name": "The Economic Times｜在岸、离岸人民币报价及利差背景",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/yuan-slips-against-dollar-as-us-china-bond-yield-gap-widens-hits-4-year-high-against-currency-basket/articleshow/136360965.cms",
+          "verification": "full_text",
+          "updatedAt": "2026-12-02T11:20:00+05:30"
+        }
+      ]
+    }
+  ]
+}
