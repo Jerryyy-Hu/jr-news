@@ -1,0 +1,375 @@
+{
+  "date": "2026-12-03",
+  "windowStart": "2026-12-02T22:00:00+08:00",
+  "windowEnd": "2026-12-03T22:00:00+08:00",
+  "outlook": "A股主要股指缩量回落，隔夜美股分化且早间期指偏弱，美元走强和芯片监管不确定性使市场风险偏好整体偏谨慎。",
+  "coverageNote": "本期统计北京时间12月2日22:00之后至12月3日22:00已公开的重要消息。美东为冬令时，12月2日常规收盘对应北京时间12月3日05:00，12月3日常规开盘对应北京时间22:30，本期美股部分分别标注隔夜收盘与早间盘前。美国本期非农就业和英伟达后续公开听证进展仍待核实。",
+  "backfilled": false,
+  "featuredArticleIds": [
+    "20261203-china-a-shares-close",
+    "20261203-china-services-pmi",
+    "20261203-us-claims-and-job-cuts"
+  ],
+  "items": [
+    {
+      "id": "20261203-china-a-shares-close",
+      "category": "negative",
+      "markets": [
+        "A股"
+      ],
+      "topic": "A股收盘",
+      "publishedAt": "2026-12-03T15:24:36+08:00",
+      "eventAt": "2026-12-03T15:00:00+08:00",
+      "timeLabel": "12/3 A股15:00收盘，15:24第一财经报道（北京时间）",
+      "title": "A股主要股指集体回落，沪深成交额降至1.63万亿元",
+      "summary": "沪指跌0.10%、创业板指跌0.80%，沪深成交额降至约1.63万亿元，主要股指回落使短线市场情绪偏谨慎。",
+      "highlights": [
+        "沪指跌0.10%、创业板指跌0.80%",
+        "沪深成交额降至约1.63万亿元"
+      ],
+      "analysis": "深证成指跌0.25%，科创综指跌0.67%。沪深两市前一交易日成交约1.82万亿元，当天减少约1900亿元。化工板块走强，全市场仍有逾3500只个股上涨，主要指数回落与个股涨多跌少同时出现。",
+      "knowledge": {
+        "term": "缩量下跌",
+        "explanation": "缩量下跌指股价或指数走低，同时成交额或成交量较对照期减少。它描述价格和交易活跃度的组合，观察时要说明用的是成交额还是成交量。",
+        "example": "假设指数从1000点跌到992点，全天成交额从110亿元降到95亿元，就属于按成交额口径的缩量下跌。"
+      },
+      "watch": "看成交额会否回升，以及创业板和科创相关指数能否与沪指一同企稳。",
+      "caveat": "成交额下降不能单独确认资金净流出，也不能判断市场是否见底。指数涨跌还取决于成分股权重。",
+      "sources": [
+        {
+          "name": "第一财经｜12月3日A股收盘",
+          "url": "https://www.yicai.com/news/103466365.html",
+          "verification": "full_text",
+          "publishedAt": "2026-12-03T15:24:36+08:00"
+        }
+      ]
+    },
+    {
+      "id": "20261203-us-cash-and-premarket",
+      "category": "neutral",
+      "markets": [
+        "美股"
+      ],
+      "topic": "美股收盘与盘前",
+      "publishedAt": null,
+      "eventAt": "2026-12-02T16:00:00-05:00",
+      "timeLabel": "12/2 美股16:00收盘（美东），12/3 美股盘前另列",
+      "title": "隔夜美股收盘分化，美联社早间盘前报道显示期指回落",
+      "summary": "美东12月2日标普500小幅收跌、纳指跌约0.45%、道指涨约0.6%，次日早间期指回落显示大盘上涨动能仍不均衡。",
+      "highlights": [
+        "标普500小幅收跌、纳指跌约0.45%、道指涨约0.6%",
+        "次日早间期指回落"
+      ],
+      "analysis": "标普500收在7401.26点，跌约0.04%，纳斯达克综合指数收在24689.01点，小盘股罗素2000指数则涨约0.5%。美联社12月3日08:12美东时间的盘前报道显示，标普500和道指期货分别跌约0.3%和0.5%。隔夜现货和次日盘前期货是不同时间点、不同交易工具。",
+      "knowledge": {
+        "term": "股指期货",
+        "explanation": "股指期货是以股票指数为标的的合约，可以在现货市场开盘前交易。它常被用来观察短线情绪或对冲风险。",
+        "example": "假设标普500上一日收在7400点，次日盘前对应的期货下跌0.3%，这说明期货在当时偏弱。正式开盘后，指数还会受新消息和交易影响。"
+      },
+      "watch": "观察正式开盘后标普500与纳指能否企稳，以及小盘股是否延续此前相对强势。",
+      "caveat": "截至北京时间22:00，美东12月3日常规交易尚未开盘。盘前期货涨跌会变化。",
+      "sources": [
+        {
+          "name": "美联社｜美东12月2日各主要指数收盘",
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-c1173ba9d2de1ad739902e9b68c62b5e",
+          "verification": "full_text",
+          "eventAt": "2026-12-02T16:00:00-05:00"
+        },
+        {
+          "name": "美联社｜12月3日早间美股盘前行情",
+          "url": "https://apnews.com/article/da122cf25a7d0532bc2c5c2cf8b04634",
+          "verification": "full_text",
+          "publishedAt": "2026-12-03T13:12:05Z"
+        }
+      ]
+    },
+    {
+      "id": "20261203-china-services-pmi",
+      "category": "positive",
+      "markets": [
+        "A股"
+      ],
+      "topic": "中国宏观",
+      "publishedAt": "2026-12-03T09:45:00+08:00",
+      "timeLabel": "12/3 09:45 华尔街见闻报道（北京时间）",
+      "title": "中国11月服务业PMI升至51.4",
+      "summary": "RatingDog中国服务业PMI从50.8升至51.4，服务业扩张加快给国内需求带来局部积极信号。",
+      "highlights": [
+        "从50.8升至51.4",
+        "服务业扩张加快"
+      ],
+      "analysis": "经季节调整的综合PMI从52.0升至52.3。调查显示服务业新业务和新出口订单仍增长，但增速放缓，服务业就业自4月以来首次下降。企业近期活动改善，招聘和订单仍需要更多数据印证。",
+      "knowledge": {
+        "term": "服务业采购经理指数",
+        "aliases": [
+          "服务业PMI"
+        ],
+        "explanation": "服务业采购经理指数是企业调查指标。50表示相对上月总体变化不大，超过50表示活动总体扩张，低于50表示总体收缩。",
+        "example": "假设两个月的调查读数分别是50.8和51.4，可读作后一月的整体扩张信号更强，不能把差值0.6直接换算成营收增速。"
+      },
+      "watch": "看后续服务业新订单和就业分项是否回暖，并对照零售、交通等实际经营数据。",
+      "caveat": "企业样本和行业权重会影响读数。这套调查无法代表所有企业的销售和利润。",
+      "sources": [
+        {
+          "name": "华尔街见闻／搜狐｜RatingDog与标普全球服务业调查",
+          "url": "https://www.sohu.com/a/1109704829_130887",
+          "verification": "full_text",
+          "publishedAt": "2026-12-03T09:45:00+08:00"
+        },
+        {
+          "name": "路透社／AOL｜服务业就业和订单分项",
+          "url": "https://www.aol.com/articles/chinas-services-activity-growth-quickens-015005000.html",
+          "verification": "full_text",
+          "updatedAt": "2026-12-03T01:51:00Z"
+        }
+      ]
+    },
+    {
+      "id": "20261203-us-claims-and-job-cuts",
+      "category": "neutral",
+      "markets": [
+        "美股",
+        "A股"
+      ],
+      "topic": "美国就业",
+      "publishedAt": "2026-12-03T13:31:34Z",
+      "timeLabel": "12/3 21:31 美联社报道周度初请，北京时间",
+      "title": "美国初请失业金降至18.1万，11月宣布裁员人数回升",
+      "summary": "美国上周初请失业金降至18.1万，而11月企业宣布裁员人数升至约7.5万，就业和利率预期仍需后续数据确认。",
+      "highlights": [
+        "初请失业金降至18.1万",
+        "11月企业宣布裁员人数升至约7.5万"
+      ],
+      "analysis": "截至11月28日的一周，初请较修订后的18.9万减少8000，四周均值为19.4万。Challenger追踪的美国雇主11月宣布裁员为75,321人，环比增约71%，同比增约6%。周度申领反映当周已提出的部分失业救济申请，月度公告反映雇主宣布的裁员计划，两项同时出现并不矛盾。",
+      "knowledge": {
+        "term": "初请失业金人数",
+        "aliases": [
+          "初请失业金"
+        ],
+        "explanation": "初请失业金人数统计一周内首次申请失业救济的人数。它可较快反映近期裁员情况，也会受资格、申领意愿和节假日统计波动影响。",
+        "example": "假设一家企业本月宣布明年裁员1000人，这1000人的公告可能进入本月的企业裁员统计，相关员工通常要等实际失业后才可能进入某一周初请统计。"
+      },
+      "watch": "看后续官方非农就业、失业率和初请四周均值能否给出一致方向。",
+      "caveat": "申请减少不能直接说明招聘增加，宣布的裁员规模也可能随执行安排变化。",
+      "sources": [
+        {
+          "name": "美联社｜美国劳工部周度初请数据",
+          "url": "https://apnews.com/article/jobs-layoffs-economy-consumers-e4f86442b550736793527887f84f4cbb",
+          "verification": "full_text",
+          "publishedAt": "2026-12-03T13:31:34Z"
+        },
+        {
+          "name": "Challenger, Gray & Christmas｜11月雇主宣布裁员报告",
+          "url": "https://www.challengergray.com/wp-content/uploads/2026/12/Challenger-Report-November-2026.pdf#page=1",
+          "verification": "full_text",
+          "publishedAt": "2026-12-03T05:30:00-05:00"
+        }
+      ]
+    },
+    {
+      "id": "20261203-salesforce-fy27-q3",
+      "category": "positive",
+      "markets": [
+        "美股"
+      ],
+      "topic": "云软件财报",
+      "publishedAt": null,
+      "eventAt": "2026-12-02T16:06:00-05:00",
+      "timeLabel": "12/2 16:06 美东时间提交8-K，约合12/3 05:06北京时间",
+      "title": "Salesforce季度营收增13%，上调全年营收指引中点",
+      "summary": "Salesforce季度营收达到116亿美元并将全年营收指引中点提高7500万美元，为云软件需求提供一定支撑。",
+      "highlights": [
+        "营收达到116亿美元",
+        "全年营收指引中点提高7500万美元"
+      ],
+      "analysis": "截至10月31日的财季营收同比增长13%，当前剩余履约义务为336亿美元，同比增长14%。全年营收指引更新为462.5亿至464亿美元。该季自由现金流为15亿美元，同比下降33%，同时本季度营收包含收购的Informatica贡献，因此评估经营质量还要看现金和原有业务。",
+      "knowledge": {
+        "term": "当前剩余履约义务",
+        "aliases": [
+          "cRPO"
+        ],
+        "explanation": "当前剩余履约义务是已经签约、预计在未来12个月内确认为收入的金额，用来观察近期收入可见度。确认收入随履约推进，收款另有安排。",
+        "example": "假设一家软件公司签了三年期每年100万元的合同，公司预计接下来一年确认100万元收入，这部分会进入当前剩余履约义务。"
+      },
+      "watch": "看下份财报能否兑现全年指引，原有业务增长是否延续，以及自由现金流是否改善。",
+      "caveat": "公司指引属于管理层预测。收购贡献和研发、交付成本会让营收与现金流的变化不同步。",
+      "sources": [
+        {
+          "name": "美国证交会EDGAR｜Salesforce财报原始附件",
+          "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm",
+          "verification": "full_text",
+          "eventAt": "2026-12-02T16:06:00-05:00"
+        },
+        {
+          "name": "SEC Info｜同一8-K申报编号与时间",
+          "url": "https://www.secinfo.com/d11qH3.N8d.htm",
+          "verification": "search_excerpt",
+          "eventAt": "2026-12-02T16:06:00-05:00"
+        },
+        {
+          "name": "Salesforce投资者关系｜第三财季业绩及指引",
+          "url": "https://investor.salesforce.com/news/news-details/2026/Salesforce-Delivers-Record-Third-Quarter-Fiscal-2027-Results/default.aspx",
+          "verification": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "20261203-pboc-ai-financing",
+      "category": "neutral",
+      "markets": [
+        "A股"
+      ],
+      "topic": "中国金融政策",
+      "publishedAt": "2026-12-03T12:23:00+08:00",
+      "timeLabel": "12/3 12:23 央视财经转载报道（北京时间）",
+      "title": "央行提及完善人工智能企业融资服务",
+      "summary": "央行行长表示将研究完善人工智能企业的融资支持体系，为相关产业提供政策观察点，实际影响取决于后续工具和落地范围。",
+      "highlights": [
+        "研究完善人工智能企业的融资支持体系",
+        "后续工具和落地范围"
+      ],
+      "analysis": "潘功胜在中国人民银行与国际货币基金组织相关会议上谈到，央行会持续分析人工智能对经济增长和金融稳定的影响，并推动完善适合人工智能企业的金融支持。本期可核实材料是会议表态，尚无配套方案的额度、适用条件或实施日期。",
+      "knowledge": {
+        "term": "融资渠道",
+        "aliases": [
+          "融资支持体系"
+        ],
+        "explanation": "企业可以用银行贷款、债券或引入股东等方式筹集经营资金。债务融资一般要还本付息，股权融资通常会让出部分股权。",
+        "example": "假设一家软件公司需要500万元做研发，它可以借款并按期付息，也可以让投资者出资入股，分担早期投入的风险。"
+      },
+      "watch": "等待正式文件，重点看使用贷款、股权还是其他工具，覆盖哪些企业，以及资金何时可以申请。",
+      "caveat": "讲话没有提供已批准的专项额度或具体受益名单，股价也可能已反映部分政策预期。",
+      "sources": [
+        {
+          "name": "央视财经／东方财富｜潘功胜会议讲话",
+          "url": "https://finance.eastmoney.com/a/202612033946401463.html",
+          "verification": "full_text",
+          "publishedAt": "2026-12-03T12:23:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "20261203-nvidia-export-scrutiny",
+      "category": "negative",
+      "markets": [
+        "美股",
+        "A股"
+      ],
+      "topic": "芯片出口监管",
+      "publishedAt": "2026-12-02T18:19:53Z",
+      "timeLabel": "12/2 13:19 美联社报道（美东），约合12/3 02:19北京时间",
+      "title": "英伟达管理层接受国会问询，芯片出口合规继续受关注",
+      "summary": "美联社报道英伟达高管参加众议院闭门问询，后续监管口径的不确定性可能影响芯片公司订单和估值预期。",
+      "highlights": [
+        "英伟达高管参加众议院闭门问询",
+        "监管口径的不确定性"
+      ],
+      "analysis": "美联社报道，英伟达总法律顾问于美东12月2日参加众议院闭门问询。ABC引述知情人士称，美国司法部在一项调查中要求英伟达以证人身份提供资料，公司表示会配合政府要求。这两条报道涉及不同程序。",
+      "knowledge": {
+        "term": "出口管制",
+        "aliases": [
+          "出口合规"
+        ],
+        "explanation": "出口管制规定某些产品或技术能否出口、是否需要许可，以及哪些交易对象受到限制。企业会按照产品、客户与用途评估合规风险。",
+        "example": "假设一宗海外芯片订单需要事先取得许可，企业会等批准再交付，订单收入可能延后确认。"
+      },
+      "watch": "看公开听证、监管部门公告和公司披露是否出现新政策、许可变化或可核实的收入影响。",
+      "caveat": "截至本期，问询和媒体报道均未给出针对公司的定责结论或新出口规则，具体订单影响仍待核实。",
+      "sources": [
+        {
+          "name": "美联社｜众议院闭门问询进展",
+          "url": "https://apnews.com/article/jensen-huang-nvidia-trump-lutnick-chinese-spy-8772e75cc4e79ade3701c82ce4a9f697",
+          "verification": "full_text",
+          "publishedAt": "2026-12-02T18:19:53Z"
+        },
+        {
+          "name": "ABC News｜司法部调查相关报道",
+          "url": "https://abc-news.co.uk/Politics/nvidia-subpoenaed-justice-department-part-investigation-alleged-china/story?id=138602407",
+          "verification": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "20261203-oil-inventory-and-shipping",
+      "category": "neutral",
+      "markets": [
+        "A股",
+        "美股"
+      ],
+      "topic": "能源与航运",
+      "publishedAt": null,
+      "eventAt": "2026-12-02T10:37:00-05:00",
+      "timeLabel": "12/2 10:37 美东时间，路透社记录库存数据公布后的油价",
+      "title": "美国商业原油库存增加，布伦特油价仍受航运风险牵动",
+      "summary": "美国上周商业原油库存增加330万桶，叠加中东航运风险，油价短线受两股相反力量影响。",
+      "highlights": [
+        "商业原油库存增加330万桶",
+        "中东航运风险"
+      ],
+      "analysis": "美国能源信息署数据显示，截至11月27日的一周，商业原油库存增加约330万桶至4.222亿桶。路透社报道，12月3日02:05 UTC布伦特期货报每桶约95.53美元。商业库存增加通常有助于缓冲短期供给压力，运输受扰引发的担忧又可能推高买方愿付的价格。",
+      "knowledge": {
+        "term": "商业原油库存",
+        "explanation": "商业原油库存是炼厂、储运企业等持有的商业原油，通常与国家战略储备分开统计。库存变化同时受产量、进出口和炼厂消耗影响。",
+        "example": "假设一周内进口比平时多300万桶，炼厂开工与出口都不变，账面库存可能增加，不能据此推定终端燃油消费下降。"
+      },
+      "watch": "看航运中断是否真正扩大、下周库存是否延续增加，以及原油价格能否稳定。",
+      "caveat": "库存数据和油价对应不同时间与范围。盘中报价不能当作全天结算，单周库存也无法确认供需趋势。",
+      "sources": [
+        {
+          "name": "美国能源信息署｜周度原油库存报告入口（每周更新）",
+          "url": "https://ir.eia.gov/wpsr/overview.pdf",
+          "verification": "full_text"
+        },
+        {
+          "name": "路透社／BOE Report｜库存公布后的市场反应",
+          "url": "https://boereport.com/2026/12/02/us-crude-stocks-gasoline-and-distillate-inventories-rise-eia-4/amp/",
+          "verification": "full_text",
+          "eventAt": "2026-12-02T10:37:00-05:00"
+        },
+        {
+          "name": "路透社／The Business Times｜布伦特盘中报价与航运担忧",
+          "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/oil-rises-third-day-gulf-shipping-attacks-increase-supply-worries/",
+          "verification": "full_text",
+          "eventAt": "2026-12-03T02:05:00Z"
+        }
+      ]
+    },
+    {
+      "id": "20261203-dollar-index-21-month-high",
+      "category": "neutral",
+      "markets": [
+        "A股",
+        "美股"
+      ],
+      "topic": "汇率与利率预期",
+      "publishedAt": "2026-12-03T00:39:00Z",
+      "timeLabel": "12/3 08:39 路透稿刊出，14:32更新（北京时间）",
+      "title": "美元指数盘中触及105.09，为21个月高位",
+      "summary": "美元指数盘中升至105.09，美元偏强可能增加部分企业的进口和偿债成本，也会影响美企海外收入折算。",
+      "highlights": [
+        "美元指数盘中升至105.09",
+        "进口和偿债成本"
+      ],
+      "analysis": "路透社将美元走强与投资者对美国增长、通胀和利率路径的预期联系起来。对以美元结算的进口企业，若其本币同时走弱，换汇成本可能上升。以美元报表披露海外业务的美国公司，也可能因换算得到较少的美元收入。",
+      "knowledge": {
+        "term": "美元指数",
+        "aliases": [
+          "DXY"
+        ],
+        "explanation": "美元指数跟踪美元对一篮子主要货币的合成走势，其中包括欧元和日元。人民币不在这个篮子里，判断人民币方向时还要单独看美元兑人民币。",
+        "example": "假设一笔欧元收入为100万欧元，欧元兑美元从1.10降至1.05，折算后的美元收入会从110万美元变为105万美元，实收欧元仍为100万。"
+      },
+      "watch": "看美国就业数据公布后美元与美债收益率是否同向变化，并单独跟踪美元兑人民币。",
+      "caveat": "105.09是盘中点位。投资者对利率路径的定价可以变化，本期没有据此确认新的美联储决定。",
+      "sources": [
+        {
+          "name": "路透社／MarketScreener｜美元指数盘中点位及市场预期",
+          "url": "https://uk.marketscreener.com/news/dollar-climbs-as-traders-bet-on-us-growth-interest-rate-hikes-ce7851dcd081f720",
+          "verification": "full_text",
+          "publishedAt": "2026-12-03T00:39:00Z",
+          "updatedAt": "2026-12-03T06:32:00Z"
+        }
+      ]
+    }
+  ]
+}
