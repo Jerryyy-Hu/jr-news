@@ -1,0 +1,346 @@
+{
+  "date": "2026-12-05",
+  "windowStart": "2026-12-04T22:00:00+08:00",
+  "windowEnd": "2026-12-05T22:00:00+08:00",
+  "outlook": "美股科技股领跌、资金情绪偏谨慎，A股周末休市，国内商品价格回落与跨境物流合作提供了分行业的观察线索。",
+  "coverageNote": "本期覆盖北京时间12月4日22:00之后至12月5日22:00。12月5日为周六，A股休市，美股引用美东12月4日常规收盘，约合北京时间12月5日05:00。美国11月就业报告在窗口前公布，只作市场背景。周末外交消息与周五原油结算按各自时间标注。",
+  "backfilled": false,
+  "featuredArticleIds": [
+    "20261205-us-friday-close",
+    "20261205-nvidia-late-quarterly-report",
+    "20261205-china-bulk-commodity-index"
+  ],
+  "items": [
+    {
+      "id": "20261205-us-friday-close",
+      "category": "negative",
+      "markets": [
+        "美股",
+        "A股"
+      ],
+      "topic": "美股周五收盘",
+      "publishedAt": null,
+      "eventAt": "2026-12-04T16:00:00-05:00",
+      "timeLabel": "美东12/4 16:00常规收盘，合北京时间12/5 05:00",
+      "title": "美股周五普跌，纳指下跌约2.37%",
+      "summary": "标普500下跌约1.47%、纳指下跌约2.37%，科技股领跌使两市后续交易的风险偏好可能承压。",
+      "highlights": [
+        "标普500下跌约1.47%、纳指下跌约2.37%",
+        "科技股领跌"
+      ],
+      "analysis": "标普500收于7297.07点，纳斯达克综合指数收于24186.78点，道指下跌约0.77%。路透社盘中报道，市场同时消化了英伟达季报可能推迟的消息，以及《华尔街日报》有关OpenAI季度营收落后于内部目标的报道。美联社收盘综述还记录了10年期美债收益率从就业报告公布前的5.07%降至5.01%。北京时间12月4日21:30发布的美国就业报告早于本期窗口，这里用来解释随后交易的背景。",
+      "knowledge": {
+        "term": "市值加权指数",
+        "aliases": [
+          "市值加权"
+        ],
+        "explanation": "许多股票指数按公司在股市上的价值分配权重。权重越大的公司，同样幅度的涨跌对指数影响越大。标普500还按可供市场交易的股份调整权重。",
+        "example": "假设某公司占一个指数的权重为7%，它的股价下跌8%，且其他股票价格不变，指数大约会下跌0.56个百分点。"
+      },
+      "watch": "看下个交易日下跌是否扩散到更多行业，以及科技股和美债收益率如何消化新的企业披露。",
+      "caveat": "股指跌幅是美东周五已完成的行情。A股周六休市，外盘下跌对下一交易日的影响仍是推断。OpenAI数据为媒体引述的内部目标差距，未据此确认公司财务结果。",
+      "sources": [
+        {
+          "name": "美联社｜12月4日美股收盘指数",
+          "url": "https://apnews.com/article/stocks-dow-nasdaq-wall-street-3bc4ddd96bd53fd0f3b81dafae86ad06",
+          "verification": "full_text",
+          "eventAt": "2026-12-04T16:00:00-05:00"
+        },
+        {
+          "name": "美联社｜股市与美债收益率收盘综述",
+          "url": "https://apnews.com/article/stocks-markets-bitcoin-rates-oil-241e864d287230b0b68d809d508db46d",
+          "verification": "full_text"
+        },
+        {
+          "name": "路透社／MarketScreener｜美股盘中科技板块与媒体报道",
+          "url": "https://www.marketscreener.com/news/nasdaq-set-for-lower-open-as-nvidia-falls-on-report-of-delayed-quarterly-filing-ce7851d2dd8dff20",
+          "verification": "full_text",
+          "publishedAt": "2026-12-04T09:16:00-05:00",
+          "updatedAt": "2026-12-04T10:31:00-05:00"
+        },
+        {
+          "name": "美国劳工统计局｜11月就业报告（本期窗口前背景）",
+          "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+          "verification": "full_text",
+          "publishedAt": "2026-12-04T08:30:00-05:00"
+        }
+      ]
+    },
+    {
+      "id": "20261205-nvidia-late-quarterly-report",
+      "category": "negative",
+      "markets": [
+        "美股",
+        "A股"
+      ],
+      "topic": "科技公司财务披露",
+      "publishedAt": null,
+      "eventAt": "2026-12-04T16:45:13-05:00",
+      "timeLabel": "SEC于美东12/4 16:45接收公告，合北京时间12/5 05:45",
+      "title": "英伟达推迟提交季报，披露财务报告内控存在重大缺陷",
+      "summary": "英伟达确认推迟提交10-Q季报并披露财务报告内控存在重大缺陷，信息不确定性可能压低投资者对公司及相关芯片股的风险偏好。",
+      "highlights": [
+        "推迟提交10-Q季报",
+        "财务报告内控存在重大缺陷"
+      ],
+      "analysis": "英伟达在美股收盘后提交迟交通知，表示需要更多时间完成截至10月25日的财季报告，并计划在延长期内提交。公司称发现的缺陷未导致此前已发布的历史合并财务报表出现错报，同时撤回对部分历史披露控制有效性结论的信赖，并在复核相关披露及部分发货合规事项。",
+      "knowledge": {
+        "term": "财务报告内控重大缺陷",
+        "aliases": [
+          "财务报告内控存在重大缺陷"
+        ],
+        "explanation": "企业会用审批、记录和复核等内控流程来确保财务数字可靠。重大缺陷指控制流程有严重不足，以致重大错报存在无法被及时预防或发现的合理可能性。",
+        "example": "假设一家公司确认大额销售时缺少交付记录，也没有独立复核，错误确认收入可能长期未被发现，企业就需要评估这是否构成重大缺陷。"
+      },
+      "watch": "看正式10-Q是否提交，是否披露整改安排，以及合规复核有没有可核实的收入或财务影响。",
+      "caveat": "内控缺陷是公司披露的事实。延长期内提交属于公司计划，当前通知本身没有确认新的财务重列、监管定责或出口规则。",
+      "sources": [
+        {
+          "name": "美国SEC EDGAR｜接受申报的时间和文档目录",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/0001045810-26-000095-index.htm",
+          "verification": "full_text",
+          "eventAt": "2026-12-04T16:45:13-05:00"
+        },
+        {
+          "name": "英伟达／SEC EDGAR｜正式迟交通知及内控说明",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+          "verification": "full_text",
+          "eventAt": "2026-12-04T16:45:13-05:00"
+        },
+        {
+          "name": "美联社｜迟交季报与披露背景",
+          "url": "https://apnews.com/article/nvidia-jensen-huang-sec-deadline-missed-0c915a08f80750566fd90d8086f9e270",
+          "verification": "full_text",
+          "publishedAt": "2026-12-04T23:19:50Z"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-03",
+          "stage": "background",
+          "text": "英伟达总法律顾问美东12月2日参加众议院闭门问询，原报道关注是否会出现新的合规披露。",
+          "source": {
+            "name": "美联社｜众议院问询",
+            "url": "https://apnews.com/article/jensen-huang-nvidia-trump-lutnick-chinese-spy-8772e75cc4e79ade3701c82ce4a9f697",
+            "verification": "full_text"
+          },
+          "article": {
+            "date": "2026-12-03",
+            "id": "20261203-nvidia-export-scrutiny"
+          }
+        },
+        {
+          "date": "2026-12-05",
+          "stage": "announcement",
+          "text": "北京时间12月5日，SEC接收公司的迟交通知，内控重大缺陷与仍在进行的复核已公开。",
+          "source": {
+            "name": "英伟达／SEC EDGAR｜迟交通知",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+            "verification": "full_text",
+            "eventAt": "2026-12-04T16:45:13-05:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "20261205-china-bulk-commodity-index",
+      "category": "neutral",
+      "markets": [
+        "A股"
+      ],
+      "topic": "中国原材料价格",
+      "publishedAt": "2026-12-05T09:11:00+08:00",
+      "timeLabel": "12/5 09:11新华财经报道（北京时间）",
+      "title": "中国11月大宗商品价格指数环比回落，同比仍上涨",
+      "summary": "中国11月大宗商品价格指数环比下降3.7%、同比上涨15.5%，原料价格回落可能缓解部分下游成本，同时压缩部分上游企业的售价。",
+      "highlights": [
+        "环比下降3.7%、同比上涨15.5%",
+        "可能缓解部分下游成本"
+      ],
+      "analysis": "中国物流与采购联合会公布的指数为131.9点。重点跟踪的50种大宗商品中，15种价格环比上涨，能源、化工和有色分类价格指数均下行。同一价格变化对原材料卖方和买方的影响方向往往不同，具体还要看用量、库存和售价。",
+      "knowledge": {
+        "term": "大宗商品价格指数",
+        "aliases": [
+          "CBPI"
+        ],
+        "explanation": "这类指数把多种标准化原材料的价格按一定方法汇总，用来观察整体价格水平。环比是与上月比，同比是与上年同月比。",
+        "example": "假设一组原料价格指数上月为104、今年本月为100、去年同月为90，那么本月环比下降，价格水平仍高于去年同期。"
+      },
+      "watch": "跟踪能源、金属和化工价格是否延续走势，并观察下游企业的采购成本是否反映到毛利率。",
+      "caveat": "指数描述一篮子商品的价格变化。个别原料还会上涨，实际采购成本取决于公司合同、库存以及具体使用的原料。",
+      "sources": [
+        {
+          "name": "新华财经｜11月大宗商品价格指数及分类变化",
+          "url": "https://m.cnfin.com/yw-lb/zixun/20261205/4504916_1.html",
+          "verification": "full_text",
+          "publishedAt": "2026-12-05T09:11:00+08:00"
+        },
+        {
+          "name": "中新社｜中物联发布的数据与价格解读",
+          "url": "https://www.chinanews.com/cj/2026/12-05/10743212.shtml",
+          "verification": "full_text",
+          "publishedAt": "2026-12-05T11:43:19+08:00"
+        }
+      ]
+    },
+    {
+      "id": "20261205-us-consumer-sentiment",
+      "category": "positive",
+      "markets": [
+        "美股"
+      ],
+      "topic": "美国消费与通胀预期",
+      "publishedAt": "2026-12-04T10:50:00-05:00",
+      "timeLabel": "美东12/4 10:50路透社报道，10:56更新",
+      "title": "美国12月消费者信心初值升至55.7",
+      "summary": "密歇根大学调查显示美国消费者信心初值升至55.7，一年期通胀预期降至3.5%，给消费板块带来温和的积极信号。",
+      "highlights": [
+        "消费者信心初值升至55.7",
+        "一年期通胀预期降至3.5%"
+      ],
+      "analysis": "11月终值为51.5，12月初值录得连续第二个月改善。一年期通胀预期从3.7%降至3.5%，五年期从3.3%降至3.2%。调查也显示消费者仍对生活成本不满，信心指数低于年初水平。",
+      "knowledge": {
+        "term": "消费者信心指数",
+        "explanation": "消费者信心指数通过问卷衡量家庭对当前经济、个人财务和未来前景的看法。家庭预期改善时，部分人可能更愿意消费，实际消费还取决于收入、储蓄和信贷。",
+        "example": "假设一家人更看好明年的收入，可能决定更早换家电。如果贷款变贵或者收入没有增加，最终仍可能推迟购买。"
+      },
+      "watch": "留意12月终值、美国家庭的实际零售支出，以及后续通胀与美联储议息结果。",
+      "caveat": "这是初步调查，之后可能修订。家庭预期通胀3.5%是受访者的预期，也需分别观察官方物价和消费数据。",
+      "sources": [
+        {
+          "name": "密歇根大学｜12月消费者信心初值图表",
+          "url": "https://data.sca.isr.umich.edu/get-special-chart.php?f=pdf&k=c73f3766e9dc6ab96ef1047cefe4d585a6a3de1d8f0f9a06703df792b06f16af&n=82708#page=1",
+          "verification": "full_text"
+        },
+        {
+          "name": "路透社／MarketScreener｜调查初值、上一期和通胀预期",
+          "url": "https://ca.marketscreener.com/news/us-consumer-sentiment-improves-further-in-early-december-ce7851d2dc89f320",
+          "verification": "full_text",
+          "publishedAt": "2026-12-04T10:50:00-05:00",
+          "updatedAt": "2026-12-04T10:56:00-05:00"
+        }
+      ]
+    },
+    {
+      "id": "20261205-oil-and-doha-talks",
+      "category": "neutral",
+      "markets": [
+        "A股",
+        "美股"
+      ],
+      "topic": "原油与中东外交",
+      "publishedAt": "2026-12-05T12:59:00+01:00",
+      "timeLabel": "12/5 19:59欧洲新闻网报道多哈论坛，20:22更新（北京时间）",
+      "title": "国际油价周五收跌，多哈论坛仍在推动外交斡旋",
+      "summary": "布伦特和WTI原油期货周五均收跌约1.4%，周末外交斡旋仍待结果，能源和运输板块仍需关注供应风险。",
+      "highlights": [
+        "原油期货周五均收跌约1.4%",
+        "周末外交斡旋仍待结果"
+      ],
+      "analysis": "布伦特2月合约结算于每桶91.63美元，WTI次年1月合约结算于83.15美元。库存增加和需求顾虑与油价走弱同时出现。多哈论坛上，卡塔尔首相介绍了继续推动对话的努力，航运能否进一步恢复仍待核实。",
+      "knowledge": {
+        "term": "原油期货结算价",
+        "aliases": [
+          "期货结算价"
+        ],
+        "explanation": "交易所按规定的计算方式确定结算价，用于每日计算合约盈亏和保证金。不同原油基准、交割月份和盘中报价应分别比较。",
+        "example": "假设同一份布伦特2月合约周四结算价为92.94美元、周五为91.63美元，结算价下跌1.31美元，跌幅约1.4%。"
+      },
+      "watch": "看后续是否公布可核实的协调安排，以及航运、保险和实际原油供应数据是否改善。",
+      "caveat": "油价是周五合约结算价，论坛表态发生在周末。报道未确认新协议生效，也未给出可量化的新增供给。",
+      "sources": [
+        {
+          "name": "路透社／Investing.com｜周五原油期货结算与供需背景",
+          "url": "https://ca.investing.com/news/commodities-news/oil-inches-up-after-more-than-2-drop-investors-eye-middle-east-disruptions-4994718",
+          "verification": "full_text"
+        },
+        {
+          "name": "欧洲新闻网｜多哈论坛与外交斡旋",
+          "url": "https://www.euronews.com/2026/12/05/qatar-and-partners-are-doing-everything-we-can-to-push-peace-process-as-doha-forum-opens",
+          "verification": "full_text",
+          "publishedAt": "2026-12-05T12:59:00+01:00",
+          "updatedAt": "2026-12-05T13:22:00+01:00"
+        },
+        {
+          "name": "美联社｜多哈论坛与地区局势",
+          "url": "https://apnews.com/article/doha-forum-gaza-israel-iran-us-war-1923daae07f4336cf22c9d811961d856",
+          "verification": "full_text",
+          "publishedAt": "2026-12-05T10:30:29Z"
+        }
+      ]
+    },
+    {
+      "id": "20261205-zhengzhou-luxembourg-cargo",
+      "category": "positive",
+      "markets": [
+        "A股"
+      ],
+      "topic": "跨境物流",
+      "publishedAt": "2026-12-05T12:49:00+08:00",
+      "timeLabel": "12/5 12:49大河财立方报道（北京时间）",
+      "title": "郑州至卢森堡空运合作公布货运联盟和通关安排",
+      "summary": "郑州与卢森堡的空运合作论坛公布货运联盟发起成立和通关示范点，对跨境物流协作有望形成局部支撑。",
+      "highlights": [
+        "货运联盟发起成立和通关示范点",
+        "有望形成局部支撑"
+      ],
+      "analysis": "论坛还公布了郑州—卢森堡双枢纽合作办公室揭牌等成果。合作涉及航运、地面服务和通关协调。相关企业能否获得增量业务，要看运营方是否落实协作安排，以及能否吸引稳定货量。",
+      "knowledge": {
+        "term": "航空货运枢纽",
+        "aliases": [
+          "空运枢纽"
+        ],
+        "explanation": "航空货运枢纽集中处理来自不同城市的货物，再通过长途航线转运。货运联盟可以协调航班、货站和地面配送，枢纽的成本优势需要足够的货量才能发挥。",
+        "example": "假设三座城市分别只有少量货物，可以把货物送到一个枢纽拼成一班长途航班。集中运输能提高装载率，但也要计算转运时间和地面费用。"
+      },
+      "watch": "看合作是否带来新增班次、货运量和通关时间的可比数据，以及上市公司是否披露明确业务。",
+      "caveat": "本期能核实的是论坛发布事项和揭牌安排，暂时没有足够证据判断上市公司的新增订单和利润。",
+      "sources": [
+        {
+          "name": "大河财立方／东方财富｜论坛发布事项与细节",
+          "url": "https://finance.eastmoney.com/a/202612053948405712.html",
+          "verification": "full_text",
+          "publishedAt": "2026-12-05T12:49:00+08:00"
+        },
+        {
+          "name": "中新网｜论坛开幕和公开成果",
+          "url": "https://www.chinanews.com/cj/2026/12-05/10743355.shtml",
+          "verification": "full_text",
+          "publishedAt": "2026-12-05T17:14:37+08:00"
+        }
+      ]
+    },
+    {
+      "id": "20261205-bitcoin-risk-selloff",
+      "category": "negative",
+      "markets": [
+        "美股"
+      ],
+      "topic": "数字资产与风险偏好",
+      "publishedAt": "2026-12-04T20:58:56Z",
+      "timeLabel": "美联社美东12/4 15:58报道的盘中行情",
+      "title": "比特币盘中跌破5万美元，加密资产波动扩大",
+      "summary": "美联社报道比特币周五盘中跌破5万美元，波动放大可能压低加密资产相关美股的风险偏好。",
+      "highlights": [
+        "比特币周五盘中跌破5万美元",
+        "可能压低加密资产相关美股的风险偏好"
+      ],
+      "analysis": "美联社盘中报道的价格约为48260美元，跌约8.1%。报道提及市场对数字资产长期安全性的担忧，实际价格还会受到仓位、流动性和整体风险偏好影响。加密交易平台、持币公司和加密资产基金承受的影响也不同。",
+      "knowledge": {
+        "term": "风险敞口",
+        "explanation": "风险敞口衡量资产价格变化会对一家企业或一个组合产生多大影响。持有资产会带来直接敞口，交易手续费等收入随市场活动变化会带来间接敞口。",
+        "example": "假设一家公司的总资产有20%是某种数字资产，该资产价格下跌10%，其他因素不变时，总资产账面价值约下降2%。"
+      },
+      "watch": "看价格及成交是否趋稳，并观察相关上市公司披露的业务敞口和基金资金流。",
+      "caveat": "比特币全天交易，这里采用有时间边界的盘中快照。价格变化不能单独确认安全事件已发生，也无法解释个股的全部波动。",
+      "sources": [
+        {
+          "name": "美联社｜比特币周五盘中报价与市场背景",
+          "url": "https://apnews.com/article/bitcoin-cryptocurrencies-cryptography-anthropic-nsa-openai-1e6abba3256a98cad39f81ef2f42677d",
+          "verification": "full_text",
+          "publishedAt": "2026-12-04T20:58:56Z"
+        }
+      ]
+    }
+  ]
+}
