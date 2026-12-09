@@ -1,0 +1,413 @@
+{
+  "date": "2026-12-09",
+  "windowStart": "2026-12-08T22:00:00+08:00",
+  "windowEnd": "2026-12-09T22:00:00+08:00",
+  "outlook": "A股缩量回落，国内消费价格涨幅仍温和，美股隔夜反弹后盘前走弱，市场在美联储决议前偏谨慎。",
+  "coverageNote": "本期为北京时间12月9日22:00的定时档，任务于12月10日凌晨延迟触发。新闻窗口仍为12月8日22:00之后至12月9日22:00。美股采用美东12月8日常规收盘及美东12月9日盘前期货，后者对应的常规开盘在北京时间22:30。截稿时仍待美联储公布利率决定和英伟达提交正式季报，新增制裁对实际石油供应的影响也有待数据确认。",
+  "backfilled": false,
+  "featuredArticleIds": [
+    "20261209-china-cpi-ppi",
+    "20261209-china-a-shares-close",
+    "20261209-us-stocks-close-fed"
+  ],
+  "items": [
+    {
+      "id": "20261209-china-cpi-ppi",
+      "category": "neutral",
+      "markets": [
+        "A股"
+      ],
+      "topic": "中国物价与企业成本",
+      "publishedAt": "2026-12-09T09:30:00+08:00",
+      "timeLabel": "12/9 09:30国家统计局发布（北京时间）",
+      "title": "中国11月CPI同比涨0.6%，PPI同比涨5.3%",
+      "summary": "中国11月居民消费价格同比上涨0.6%，工业生产者出厂价格同比上涨5.3%，两组数据提示部分工业链仍有成本压力，居民端整体涨价较温和。",
+      "highlights": [
+        "居民消费价格同比上涨0.6%",
+        "工业生产者出厂价格同比上涨5.3%"
+      ],
+      "analysis": "扣除食品和能源后的核心CPI同比上涨0.8%，与上月相同。工业生产者出厂价格指数的同比涨幅较上月回落0.4个百分点，环比下降0.3%。上游产品涨价可能支撑生产商的收入，也可能增加下游采购成本。下游企业能否通过售价消化涨价，要看需求和竞争。",
+      "knowledge": {
+        "term": "工业生产者出厂价格指数",
+        "aliases": [
+          "PPI"
+        ],
+        "explanation": "工业生产者出厂价格指数跟踪工厂把产品卖给采购方时的价格。居民消费价格指数CPI跟踪家庭买到的商品和服务价格，两者覆盖的商品、服务和交易环节不同。",
+        "example": "假设钢材出厂价涨10%，但家电厂面临竞争，没提高冰箱零售价。钢材涨价会先反映在相关工业品价格中，消费者未必立即看到冰箱变贵。"
+      },
+      "watch": "关注下月核心CPI、工业品环比及制造企业毛利率，观察成本上涨是否传到最终售价。",
+      "caveat": "CPI和PPI这里的两个主要数字都是同比。PPI环比已经下降，单月数据也不足以判断所有行业的终端需求或政策方向。",
+      "sources": [
+        {
+          "name": "国家统计局｜11月物价数据解读",
+          "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966047.html",
+          "verification": "full_text",
+          "publishedAt": "2026-12-09T09:30:00+08:00"
+        },
+        {
+          "name": "国家统计局｜11月居民消费价格数据",
+          "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966050.html",
+          "verification": "full_text",
+          "publishedAt": "2026-12-09T09:30:00+08:00"
+        },
+        {
+          "name": "国家统计局｜11月工业生产者价格数据",
+          "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966049.html",
+          "verification": "full_text",
+          "publishedAt": "2026-12-09T09:30:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "20261209-china-a-shares-close",
+      "category": "negative",
+      "markets": [
+        "A股"
+      ],
+      "topic": "A股收盘",
+      "publishedAt": "2026-12-09T15:17:00+08:00",
+      "eventAt": "2026-12-09T15:00:00+08:00",
+      "timeLabel": "12/9 15:00 A股收盘（北京时间）",
+      "title": "沪深三大指数缩量回落，创业板指跌1.35%",
+      "summary": "沪指、深成指和创业板指分别收跌0.12%、0.94%和1.35%，沪深成交额也下降，当日交投转淡，短线情绪偏弱。",
+      "highlights": [
+        "分别收跌0.12%、0.94%和1.35%",
+        "沪深成交额也下降"
+      ],
+      "analysis": "沪深两市成交约1.42万亿元，较前一交易日少1359亿元。第一财经报道全市场超过4400只个股下跌。科创综指仍涨0.63%，说明部分板块和个股的表现与大盘不同。",
+      "knowledge": {
+        "term": "缩量下跌",
+        "explanation": "缩量下跌是指价格或指数下降的同时，成交量或成交额比对比时段减少。这里比较的是两天的成交额。",
+        "example": "假设指数昨天平收、市场成交1.6万亿元，今天跌1%、成交1.4万亿元，这就是以成交额衡量的缩量下跌。需要观察后续交易才能判断买卖意愿是否继续变化。"
+      },
+      "watch": "关注后续上涨家数能否回升、成交额是否恢复，以及科创板局部走强能否延伸到更多板块。",
+      "caveat": "成交额减少说明成交规模缩小，无法直接说明净流入或净流出多少，也不能据此确定调整会延续。",
+      "sources": [
+        {
+          "name": "第一财经｜A股收盘，东方财富转载",
+          "url": "https://finance.eastmoney.com/a/202612093951098675.html",
+          "verification": "full_text",
+          "publishedAt": "2026-12-09T15:17:00+08:00"
+        },
+        {
+          "name": "21世纪经济报道｜沪深成交及板块表现，新浪转载",
+          "url": "https://finance.sina.com.cn/roll/2026-12-09/doc-inkcppmf6314061.shtml",
+          "verification": "full_text",
+          "publishedAt": "2026-12-09T15:34:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "20261209-us-stocks-close-fed",
+      "category": "neutral",
+      "markets": [
+        "美股",
+        "A股"
+      ],
+      "topic": "美股交易时段与利率",
+      "publishedAt": null,
+      "eventAt": "2026-12-08T16:00:00-05:00",
+      "timeLabel": "美东12/8 16:00常规收盘（北京12/9 05:00）",
+      "title": "美股隔夜收涨，议息决议前期货走弱",
+      "summary": "标普500和纳指在美东12月8日分别收涨约0.5%和0.8%，次日早间股指期货走弱，反映部分投资者在美联储议息结果公布前仍偏谨慎。",
+      "highlights": [
+        "分别收涨约0.5%和0.8%",
+        "次日早间股指期货走弱"
+      ],
+      "analysis": "道指当日也上涨约0.6%，美联社报道微软和苹果等权重股支撑了主要指数。美东次日08:30版盘前报道显示，主要股指期货报价仍低于各自的参考水平。美联储会议预定于美东12月9日结束，市场需要等待声明再确认政策变化。",
+      "knowledge": {
+        "term": "股指期货",
+        "explanation": "股指期货是以某个股票指数为参照、按约定规则结算的合约，交易时段可以覆盖股票常规交易开盘前。",
+        "example": "假设标普500前一晚收在7200点，次日开盘前相关期货下跌。期货先反映了新信息，但股票开盘价还取决于开盘时实际成交的买卖订单。"
+      },
+      "watch": "关注美联储利率决定与经济预测，以及美股常规开盘后科技股能否延续前一交易日的反弹。",
+      "caveat": "三大指数涨幅是美东12月8日常规收盘。次日早间数据是延迟的盘前期货报价。美东12月9日开盘在北京时间22:30，超出本期窗口。",
+      "sources": [
+        {
+          "name": "美联社｜美东12月8日三大股指收盘",
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-6070d27fec8b7d8d78c399395771e57e",
+          "verification": "full_text"
+        },
+        {
+          "name": "STL.News｜美东12月9日08:30版盘前报价",
+          "url": "https://www.stl.news/stock-market-today-update-december-9-2026-830-am-et/",
+          "verification": "full_text"
+        },
+        {
+          "name": "美联储｜FOMC官方会议日历",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+          "verification": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "20261209-synopsys-earnings",
+      "category": "positive",
+      "markets": [
+        "美股",
+        "A股"
+      ],
+      "topic": "芯片设计软件与财报",
+      "publishedAt": "2026-12-08T16:05:00-05:00",
+      "timeLabel": "美东12/8 16:05公司发布（北京12/9 05:05）",
+      "title": "新思科技季度营收26.12亿美元，公布下季指引",
+      "summary": "新思科技披露季度营收26.12亿美元，并给出下一季度28.50亿美元的营收指引中点，为市场评估芯片设计工具的需求提供了积极信号。",
+      "highlights": [
+        "季度营收26.12亿美元",
+        "下一季度28.50亿美元的营收指引中点"
+      ],
+      "analysis": "公司披露财年营收97.74亿美元，其中Ansys贡献30.30亿美元，比较同比时要考虑并购改变了合并口径。该季度按美国通用会计准则计算的净利润由4.487亿美元降至1.620亿美元，因此收入的好转也需要结合利润和费用看。",
+      "knowledge": {
+        "term": "营收指引",
+        "explanation": "营收指引是管理层根据已经拿到的订单和经营假设，对未来收入给出的估计，常以区间表达。区间中点是上下限的平均值。",
+        "example": "假设公司预计下季营收在28亿到29亿美元，指引中点就是28.5亿美元。实际营收要等财报公布，可能高于或低于这个数。"
+      },
+      "watch": "关注下一季度实际营收、分业务表现，以及剔除收购影响后原有芯片设计业务的增速。",
+      "caveat": "26.12亿美元是已报告的季度营收，28.50亿美元是公司对下一财季的指引中点。并购贡献与单季业绩无法直接推算整个半导体行业的增速。",
+      "sources": [
+        {
+          "name": "新思科技｜第四财季及全年财报",
+          "url": "https://news.synopsys.com/2026-12-08-Synopsys-Posts-Financial-Results-for-Fourth-Quarter-and-Fiscal-Year-2026",
+          "verification": "full_text"
+        },
+        {
+          "name": "PR Newswire｜公司新闻稿及发布时间",
+          "url": "https://www.prnewswire.com/news-releases/synopsys-posts-financial-results-for-fourth-quarter-and-fiscal-year-2026-302960900.html",
+          "verification": "full_text",
+          "publishedAt": "2026-12-08T16:05:00-05:00"
+        }
+      ]
+    },
+    {
+      "id": "20261209-korea-gdp-revision",
+      "category": "positive",
+      "markets": [
+        "A股",
+        "美股"
+      ],
+      "topic": "韩国增长与亚洲供应链",
+      "publishedAt": "2026-12-09T08:00:00+09:00",
+      "timeLabel": "韩联社首尔12/9 08:00发布（北京12/9 07:00）",
+      "title": "韩国第三季度实际GDP环比增速上修至1.1%",
+      "summary": "韩国第三季度实际GDP环比增速由初估1.0%上修至1.1%，出口和设备投资增长为部分亚洲制造供应链的需求预期提供支撑。",
+      "highlights": [
+        "由初估1.0%上修至1.1%",
+        "出口和设备投资增长"
+      ],
+      "analysis": "分项数据显示，韩国第三季度出口较前一季增长2.9%，设备投资增长4.6%，私人消费却下降0.2%。外向型行业和设备投资相对活跃，与韩国家庭支出仍有压力可以同时出现。",
+      "knowledge": {
+        "term": "实际GDP",
+        "explanation": "实际GDP是在剔除价格变化后衡量一个经济体生产了多少最终商品和服务的指标。环比增速比较本季度与上季度。",
+        "example": "假设一个简化经济体的名义产值增长5%，同时整体价格也涨约5%，实际生产量就可能几乎没有增长。"
+      },
+      "watch": "留意韩国后续出口、制造设备订单和消费数据，观察依赖出口的增长能否扩展到国内需求。",
+      "caveat": "这是韩国央行公布的第三季度初步修订值，仍可能调整。出口改善是部分亚洲供应链的需求线索，不能直接推出A股或美股相关公司的营收增速。",
+      "sources": [
+        {
+          "name": "韩国银行｜第三季度国民收入与实际GDP初步值",
+          "url": "https://www.bok.or.kr/eng/bbs/E0000634/view.do?menuNo=400069&nttId=11067595",
+          "verification": "full_text"
+        },
+        {
+          "name": "韩联社｜修订前后数字、分项与首发时间",
+          "url": "https://m-en.yna.co.kr/view/AEN20261209001100320?section=economy-finance/economy",
+          "verification": "full_text",
+          "publishedAt": "2026-12-09T08:00:00+09:00"
+        }
+      ]
+    },
+    {
+      "id": "20261209-hk-rmb-sovereign-tender",
+      "category": "neutral",
+      "markets": [
+        "A股"
+      ],
+      "topic": "离岸人民币与国债",
+      "publishedAt": "2026-12-09T13:30:00+08:00",
+      "timeLabel": "12/9 13:30第一财经报道（北京时间）",
+      "title": "财政部在香港招标90亿元人民币国债，认购3.59倍",
+      "summary": "财政部在香港完成90亿元人民币国债招标，认购倍数为3.59倍，新增的不同期限债券为离岸人民币市场补充了定价参照。",
+      "highlights": [
+        "90亿元人民币国债招标",
+        "认购倍数为3.59倍"
+      ],
+      "analysis": "本次包括2年、3年、5年和15年期国债，财政部公布的发行利率为1.18%至1.83%。不同期限的国债利率可以帮助投资者评价类似期限的其他人民币债券，例如估算企业债需要额外给出多少收益率。",
+      "knowledge": {
+        "term": "认购倍数",
+        "explanation": "债券招标的认购倍数是投资者申请购买金额与实际发行金额的比值。倍数越高，表示申请相对发行规模越多。",
+        "example": "假设计划发行10亿元债券，收到35亿元认购申请，认购倍数就是3.5倍。最后仍只会按10亿元规模分配债券。"
+      },
+      "watch": "关注香港金管局标注的12月11日发行交收，以及后续同期限国债的二级市场交易收益率。",
+      "caveat": "3.59倍反映这次机构招标的认购情况，不能单凭一次招标推算人民币汇率或全市场资金流向。",
+      "sources": [
+        {
+          "name": "财政部｜人民币国债各期限招标结果",
+          "url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202612/t20261209_4006166.htm",
+          "verification": "full_text"
+        },
+        {
+          "name": "香港金融管理局｜投标与发行交收安排",
+          "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261209-4/",
+          "verification": "full_text"
+        },
+        {
+          "name": "第一财经｜13:30发布的招标结果报道",
+          "url": "https://www.yicai.com/brief/103474593.html",
+          "verification": "full_text",
+          "publishedAt": "2026-12-09T13:30:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "20261209-rbnz-rate-hike",
+      "category": "neutral",
+      "markets": [
+        "A股",
+        "美股"
+      ],
+      "topic": "新西兰利率与汇率",
+      "publishedAt": null,
+      "eventAt": "2026-12-09T14:00:00+13:00",
+      "timeLabel": "新西兰12/9 14:00央行利率页面更新（北京12/9 09:00）",
+      "title": "新西兰央行加息25个基点至3.00%",
+      "summary": "新西兰央行把官方现金利率由2.75%调高至3.00%，短期利率上行可能为新西兰元提供支撑，并增加部分借款人的利息负担。",
+      "highlights": [
+        "由2.75%调高至3.00%",
+        "可能为新西兰元提供支撑"
+      ],
+      "analysis": "新西兰央行指出，第三季度年通胀率为3.7%，仍高于1%至3%的目标区间。较高的政策利率可能影响存贷款定价。对A股和美股主要是间接信号，可与其他央行的决策一起观察全球融资环境。",
+      "knowledge": {
+        "term": "基点",
+        "explanation": "基点用于描述利率等百分比的改变量。1个基点等于0.01个百分点，25个基点就是0.25个百分点。",
+        "example": "假设政策利率从2.75%变到3.00%，就是增加25个基点。银行实际给客户的贷款利率仍会按自身资金成本和借款风险报价。"
+      },
+      "watch": "关注新西兰下一期通胀、新西兰元以及央行对未来利率的措辞。",
+      "caveat": "本次加息是已公布的决定。今后是否再加息取决于通胀等数据，新西兰的利率变化也不等于中国或美国的政策变化。",
+      "sources": [
+        {
+          "name": "新西兰央行｜货币政策委员会决议",
+          "url": "https://www.rbnz.govt.nz/news-and-events/news/2026/12/ocr-increased-by-25-basis-points-to-3-percent",
+          "verification": "full_text"
+        },
+        {
+          "name": "新西兰央行｜官方现金利率及更新时间",
+          "url": "https://www.rbnz.govt.nz/en/monetary-policy/about-monetary-policy/the-official-cash-rate",
+          "verification": "full_text",
+          "updatedAt": "2026-12-09T14:00:00+13:00"
+        }
+      ]
+    },
+    {
+      "id": "20261209-vietnam-us-trade-talks",
+      "category": "neutral",
+      "markets": [
+        "A股",
+        "美股"
+      ],
+      "topic": "美国与越南贸易",
+      "publishedAt": "2026-12-09T14:43:00+07:00",
+      "timeLabel": "越南政府新闻网12/9 14:43发布（北京12/9 15:43）",
+      "title": "越南宣布与美国结束贸易谈判，具体条款待公布",
+      "summary": "越南总理表示与美国的互惠贸易谈判已结束，具体条款仍待公布，企业暂时还无法判断实际关税与供应链成本如何变化。",
+      "highlights": [
+        "互惠贸易谈判已结束",
+        "具体条款仍待公布"
+      ],
+      "analysis": "越南政府新闻网报道，两国将公布谈判结果。对于在越南生产并向美国出口的企业，实际成本还取决于最终税率、产品豁免和原产地规则，以及措施何时执行。",
+      "knowledge": {
+        "term": "原产地规则",
+        "explanation": "原产地规则用来确定商品在贸易统计和关税待遇上归属哪里。判断可能涉及使用了哪些原料、在哪完成主要加工，以及具体协定的要求。",
+        "example": "假设电视含有来自多个国家的部件，并在越南生产。是否能按某项协定享受税率，要依据该协定对这种商品的规则判断。"
+      },
+      "watch": "等待双方公开协议文本或税率表，关注适用产品、原产地条款和生效日期。",
+      "caveat": "已核实的是越南方面宣布谈判结束。本期未核实协议已签署、生效或有任何新税率。",
+      "sources": [
+        {
+          "name": "越南政府新闻网｜总理在河内商业论坛的表述",
+          "url": "https://en.baochinhphu.vn/viet-nam-us-complete-talks-on-reciprocal-trade-deal-111261209144330163.htm",
+          "verification": "full_text",
+          "publishedAt": "2026-12-09T14:43:00+07:00"
+        },
+        {
+          "name": "路透社｜谈判进展，MarketScreener转载",
+          "url": "https://www.marketscreener.com/news/vietnam-says-talks-on-trade-deal-with-us-are-completed-ce7850dade8fff2c",
+          "verification": "full_text",
+          "publishedAt": "2026-12-09T01:57:00-05:00",
+          "updatedAt": "2026-12-09T02:02:00-05:00"
+        }
+      ]
+    },
+    {
+      "id": "20261209-us-iran-oil-shipping-sanctions",
+      "category": "negative",
+      "markets": [
+        "A股",
+        "美股"
+      ],
+      "topic": "油运制裁与成本",
+      "publishedAt": "2026-12-08T14:43:47Z",
+      "timeLabel": "12/8 22:43美联社报道（北京时间）",
+      "title": "美国制裁涉伊朗石油运输网络",
+      "summary": "美国财政部宣布制裁一个涉伊朗石油运输网络，若实际运输受阻，部分进口商和依赖燃料的行业可能面临更高成本。",
+      "highlights": [
+        "制裁一个涉伊朗石油运输网络",
+        "若实际运输受阻"
+      ],
+      "analysis": "美国财政部把其指称参与伊朗石油交易和运输的相关方列入制裁范围。进口商可能需要调整采购，运费和保险报价也可能变化。如果其他地区的原油能补上缺口，对油价和下游成本的影响可能较小。",
+      "knowledge": {
+        "term": "供给冲击",
+        "explanation": "供给冲击是指可供应的商品数量或交付成本因外部事件突然变化。供给收紧时，在需求保持稳定的情况下，价格更容易上涨。",
+        "example": "假设市场原有100单位可交付原油，运输受扰后只有95单位。如果买家需求未变且缺少替代货源，交付价格可能提高。"
+      },
+      "watch": "观察实际原油出口和到货、商业库存，以及保险费率是否出现持续变化。",
+      "caveat": "制裁公告已核实。实际有多少原油因此退出市场、是否出现持续运费或油价变化，仍需独立数据确认。",
+      "sources": [
+        {
+          "name": "美国财政部｜涉伊朗石油运输制裁公告",
+          "url": "https://home.treasury.gov/news/press-releases/sb0706",
+          "verification": "full_text"
+        },
+        {
+          "name": "美联社｜新增制裁及报道时间",
+          "url": "https://apnews.com/article/iran-oil-russia-treasury-bessent-4320ba3cca0e468421aa5a514b46f512",
+          "verification": "full_text",
+          "publishedAt": "2026-12-08T14:43:47Z"
+        }
+      ]
+    },
+    {
+      "id": "20261209-eu-critical-supply-preview",
+      "category": "neutral",
+      "markets": [
+        "A股",
+        "美股"
+      ],
+      "topic": "欧洲产业与供应链政策",
+      "publishedAt": "2026-12-09T06:03:00Z",
+      "timeLabel": "路透社12/9 06:03 GMT报道（北京12/9 14:03）",
+      "title": "路透社报道欧盟拟推出关键品供应多元化措施",
+      "summary": "路透社报道欧盟委员会拟推出分散关键产品供应来源的措施，如果方案落实，在欧销售或采购关键材料的企业可能需要重新评估供应商和成本。",
+      "highlights": [
+        "拟推出分散关键产品供应来源的措施",
+        "如果方案落实"
+      ],
+      "analysis": "报道提到的选项包括支持企业切换供应商、组织联合采购和扩大回收。对企业来说，多一个可用的供应来源能减少停供风险，但开发合格供应商和更改合同也会增加短期成本。",
+      "knowledge": {
+        "term": "供应链集中度",
+        "explanation": "供应链集中度衡量一家企业或一个市场有多依赖单一供应商、地区或运输渠道。通常会参考最大来源所占的采购份额。",
+        "example": "假设市场90%的某种关键材料来自同一地区，一旦当地交付中断，短期缺口可能较大。如果同类材料能分别从几个地区稳定采购，单一冲击的影响可能较小。"
+      },
+      "watch": "关注欧盟正式文件列出的首批产品、支持资金、采购规则以及适用时间。",
+      "caveat": "本条记录截稿前已核实的路透报道，涉及的是政策措施与可选工具。企业是否获得资助、关税是否变化以及执行日期都需要再核实。",
+      "sources": [
+        {
+          "name": "路透社｜拟议的欧盟关键供应措施，MarketScreener英国版转载",
+          "url": "https://uk.marketscreener.com/news/eu-to-propose-diversification-trade-strike-back-tools-to-protect-critical-supplies-ce7850dade8af021",
+          "verification": "full_text",
+          "publishedAt": "2026-12-09T06:03:00Z",
+          "updatedAt": "2026-12-09T06:15:00Z"
+        }
+      ]
+    }
+  ]
+}
