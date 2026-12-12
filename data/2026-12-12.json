@@ -1,0 +1,332 @@
+{
+  "date": "2026-12-12",
+  "windowStart": "2026-12-11T22:00:00+08:00",
+  "windowEnd": "2026-12-12T22:00:00+08:00",
+  "outlook": "周六A股休市，隔夜美股科技股反弹、油价结算明显回落，但美联储官员仍担忧通胀，市场情绪有所缓和。",
+  "coverageNote": "本期覆盖北京时间12月11日22:00之后至12月12日22:00。12月12日是周六，A股休市。美国实行冬令时，本期美股收盘为美东12月11日周五16:00，对应北京时间周六05:00。油价采用周五相应合约结算值。美国临时拨款法案在截稿前已由国会通过，签署和随后拨款衔接尚待核实。",
+  "backfilled": false,
+  "featuredArticleIds": [
+    "20261212-us-stocks-dec11-close",
+    "20261212-crude-dec11-settlement",
+    "20261212-fed-officials-inflation"
+  ],
+  "items": [
+    {
+      "id": "20261212-us-stocks-dec11-close",
+      "category": "positive",
+      "markets": [
+        "美股",
+        "A股"
+      ],
+      "topic": "美股周五收盘",
+      "publishedAt": "2026-12-11T21:25:29Z",
+      "eventAt": "2026-12-11T16:00:00-05:00",
+      "timeLabel": "美东12/11 16:00常规收盘（北京12/12 05:00）",
+      "title": "纳指反弹1.09%，标普500小涨，道指收跌",
+      "summary": "周五美股纳指上涨1.09%、标普500涨0.28%、道指跌0.31%，芯片和部分中概股回升，前一日抛售后的情绪有所缓和。",
+      "highlights": [
+        "纳指上涨1.09%、标普500涨0.28%、道指跌0.31%",
+        "前一日抛售后的情绪有所缓和"
+      ],
+      "analysis": "纳指收于23587.96点，标普500报7066.17点，道指报48993.88点。油价走低后航空股表现较强，芯片板块也出现反弹。纳斯达克中国金龙指数收涨2.89%，显示部分在美上市的中国企业股价走强。标普500全周仍约跌3.2%，单日回升只修复了部分跌幅。",
+      "knowledge": {
+        "term": "指数权重",
+        "explanation": "指数权重表示一只股票的价格变化对指数有多大影响。各指数选入的公司和计算权重的规则不同，因此同一交易日可能涨跌不一。",
+        "example": "假设甲指数中科技股权重合计为40%，乙指数为10%，其余股票都不动，科技股平均涨1%时，甲指数约涨0.4%，乙指数约涨0.1%。"
+      },
+      "watch": "观察下周上涨是否扩展至更多行业，以及科技股和中概股能否维持周五的相对强势。",
+      "caveat": "这些是美东周五常规交易的收盘数据。中概股在美交易，和A股的成分、交易时段及驱动因素都有差异。",
+      "sources": [
+        {
+          "name": "美联社｜12月11日美股主要指数收盘",
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-33be69a04075b597a0b49321d8698ea1",
+          "verification": "full_text",
+          "publishedAt": "2026-12-11T21:25:29Z"
+        },
+        {
+          "name": "中国证券报｜美股和中概股表现，东方财富转载",
+          "url": "https://qhweb.eastmoney.com/news/202612123954140743.html",
+          "verification": "full_text",
+          "publishedAt": "2026-12-12T08:09:00+08:00"
+        },
+        {
+          "name": "财闻｜纳斯达克中国金龙指数收盘，东方财富转载",
+          "url": "https://finance.eastmoney.com/a/202612123954147664.html",
+          "verification": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "20261212-crude-dec11-settlement",
+      "category": "neutral",
+      "markets": [
+        "A股",
+        "美股"
+      ],
+      "topic": "国际原油结算与能源成本",
+      "publishedAt": "2026-12-12T06:49:00+08:00",
+      "timeLabel": "美东12/11合约结算，北京12/12 06:49媒体报道",
+      "title": "布伦特原油结算跌6%，WTI结算报77.20美元",
+      "summary": "周五布伦特和WTI原油期货结算价分别下跌6.0%和约5.8%，油价走低有望缓解航空等用油行业的成本压力，同时可能压低油气生产商收入预期。",
+      "highlights": [
+        "期货结算价分别下跌6.0%和约5.8%",
+        "有望缓解航空等用油行业的成本压力",
+        "可能压低油气生产商收入预期"
+      ],
+      "analysis": "布伦特2027年2月合约结算为每桶84.77美元，WTI 2027年1月合约结算为每桶77.20美元。这给上一期记录的盘中下跌补上了结算结果。市场报道将部分变化归因于供应受扰的担忧缓和，企业实际成本还取决于成品油价格、燃油对冲和采购周期。",
+      "knowledge": {
+        "term": "期货结算价",
+        "explanation": "交易所按规定为每个期货合约计算当天的结算价，常用于核算账户盈亏和保证金。它与交易盘中某一刻显示的价格可以不同。",
+        "example": "假设同一原油合约盘中报85美元，交易所最后公布84.77美元为结算价，核对日结算变化时应使用84.77美元。"
+      },
+      "watch": "关注后续油价结算、供给与库存、航空燃油价格及企业对冲披露。",
+      "caveat": "两个报价对应不同交割月份的期货合约。原油结算下跌只能给出价格变化，后续供应、运费和企业利润仍需各自的数据。",
+      "sources": [
+        {
+          "name": "环球市场播报｜两项原油期货结算价",
+          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcvikr3126009.shtml",
+          "verification": "full_text",
+          "publishedAt": "2026-12-12T06:49:00+08:00"
+        },
+        {
+          "name": "美联社｜布伦特下跌与美股航空板块表现",
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-33be69a04075b597a0b49321d8698ea1",
+          "verification": "full_text",
+          "publishedAt": "2026-12-11T21:25:29Z"
+        }
+      ]
+    },
+    {
+      "id": "20261212-fed-officials-inflation",
+      "category": "negative",
+      "markets": [
+        "美股",
+        "A股"
+      ],
+      "topic": "美国通胀与利率预期",
+      "publishedAt": "2026-12-11T12:54:00-05:00",
+      "timeLabel": "美东12/11 12:54路透报道，15:42更新（北京12/12）",
+      "title": "多位美联储官员仍关注通胀，后续加息幅度看数据",
+      "summary": "古尔斯比和沃勒等美联储官员周五仍强调通胀风险，市场若因此提高利率预期，企业借款成本和高估值股票可能承压。",
+      "highlights": [
+        "仍强调通胀风险",
+        "市场若因此提高利率预期",
+        "企业借款成本和高估值股票可能承压"
+      ],
+      "analysis": "芝加哥联储主席古尔斯比表示，若通胀继续令人担忧，可能需要更积极的应对。理事沃勒说，他支持本周已经决定的25个基点加息，并认为新的利率预测已传递较强的抗通胀信号。里士满联储主席巴尔金则强调调整节奏宜循序渐进。",
+      "knowledge": {
+        "term": "利率预期",
+        "explanation": "利率预期是投资者对未来借贷利率水平的估计。它随通胀、就业等信息变化，并能在央行实际调整利率之前影响债券和股票价格。",
+        "example": "假设企业明年要重新借款，投资者原先估计成本为4%，后上调到5%，即使今天的贷款利率未动，投资者也可能先下调它的未来利润估计。"
+      },
+      "watch": "留意后续美国通胀和就业数据、利率期货定价以及下一次美联储声明。",
+      "caveat": "官员讲话代表其当前判断。下次是否加息、加多少和何时调整，取决于委员会决策和之后公布的数据。",
+      "sources": [
+        {
+          "name": "路透社｜美联储多位决策者通胀表态，MarketScreener转载",
+          "url": "https://www.marketscreener.com/news/fed-policymakers-express-concerns-about-inflation-path-ce7850d9d98ff720",
+          "verification": "full_text",
+          "publishedAt": "2026-12-11T12:54:00-05:00",
+          "updatedAt": "2026-12-11T15:42:00-05:00"
+        },
+        {
+          "name": "中国基金报｜古尔斯比等官员表态，东方财富转载",
+          "url": "https://finance.eastmoney.com/a/202612123954233134.html",
+          "verification": "full_text",
+          "publishedAt": "2026-12-12T18:44:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "20261212-ny-fed-reserve-purchases",
+      "category": "neutral",
+      "markets": [
+        "美股",
+        "A股"
+      ],
+      "topic": "美元短期资金与央行购债",
+      "publishedAt": "2026-12-11T15:14:00-05:00",
+      "timeLabel": "美东12/11 15:14路透报道，15:50更新（北京12/12）",
+      "title": "纽约联储计划恢复约100亿美元的准备金管理购债",
+      "summary": "纽约联储公布约100亿美元准备金管理购买和约124亿美元再投资购买的计划，目的是让银行体系的美元短期资金更充足。",
+      "highlights": [
+        "约100亿美元准备金管理购买和约124亿美元再投资购买的计划",
+        "让银行体系的美元短期资金更充足"
+      ],
+      "analysis": "操作期为12月14日至次年1月14日。准备金管理购买是额外购入短期美债，再投资购买则主要用收回的本金补上到期持有资产。两类买入都会出现在操作日程，只有额外购买部分能在其他条件不变时让证券持有量较到期前增加。",
+      "knowledge": {
+        "term": "准备金管理购买",
+        "explanation": "准备金是银行在央行账户里的钱，用于付款和结算。央行购买短期证券时可向银行体系补充准备金，帮助短期融资市场平稳运作。",
+        "example": "假设央行有100元证券到期，把收回的100元再买入证券属于再投资，若额外购买20元，证券持有量就比到期前多20元。"
+      },
+      "watch": "查看纽约联储后续公布的成交结果及美国隔夜融资利率，观察跨年资金是否充足。",
+      "caveat": "约100亿和124亿美元是不同目的的计划买入金额。实际操作量和银行体系准备金净变化还会受其他资金流影响，这次公告没有调整政策利率。",
+      "sources": [
+        {
+          "name": "纽约联储｜国债操作计划与金额",
+          "url": "https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details",
+          "verification": "full_text"
+        },
+        {
+          "name": "路透社｜准备金管理购债计划，MarketScreener转载",
+          "url": "https://www.marketscreener.com/news/ny-fed-to-restart-reserve-management-purchases-ce7850d9d889f125",
+          "verification": "full_text",
+          "publishedAt": "2026-12-11T15:14:00-05:00",
+          "updatedAt": "2026-12-11T15:50:00-05:00"
+        }
+      ]
+    },
+    {
+      "id": "20261212-us-senate-stopgap-vote",
+      "category": "neutral",
+      "markets": [
+        "美股",
+        "A股"
+      ],
+      "topic": "美国临时拨款与联邦政府运作",
+      "publishedAt": null,
+      "eventAt": "2026-12-11T20:55:00-05:00",
+      "timeLabel": "美东12/11 20:55参议院最终表决（北京12/12 09:55）",
+      "title": "美国参议院通过临时拨款法案，待总统签署确认",
+      "summary": "美国参议院以82票对14票通过临时拨款法案，若完成签署并生效，大部分联邦机构的资金将延续至2027年3月19日。",
+      "highlights": [
+        "以82票对14票通过临时拨款法案",
+        "若完成签署并生效",
+        "资金将延续至2027年3月19日"
+      ],
+      "analysis": "众议院此前已经通过相关文本。参议院周五先以85票对14票结束对动议的辩论，晚间再进行最终表决。若拨款顺利衔接，政府服务、按计划拨款及部分经济数据发布面临的中断风险可能降低。",
+      "knowledge": {
+        "term": "临时拨款法案",
+        "explanation": "美国年度拨款尚未全部完成时，国会可通过临时拨款法案，让有关机构在一段时间内继续获得资金，法案需要走完法定程序才生效。",
+        "example": "假设一个机构的拨款周五到期，临时法案生效后把期限延至三月，该机构便能按新法延续相应活动，三月之后的资金还要看后续拨款。"
+      },
+      "watch": "关注白宫签署公告、正式法律记录，以及有关联邦机构的运作与数据发布通知。",
+      "caveat": "截至本期截稿，已核实国会通过和法案拟覆盖的日期。总统签署和拨款是否无缝衔接仍需官方确认。",
+      "sources": [
+        {
+          "name": "美国参议院新闻记录｜程序性表决与最终表决",
+          "url": "https://www.dailypress.senate.gov/?gsid=9905b13d-f328-4765-9d65-1f4eb9ee0d6c",
+          "verification": "full_text"
+        },
+        {
+          "name": "美国众议院拨款委员会｜拨款条款说明（背景）",
+          "url": "https://appropriations.house.gov/news/press-releases/house-passes-bill-keep-government-open-enact-milcon-va-and-leg-branch",
+          "verification": "full_text"
+        },
+        {
+          "name": "美联社｜参议院通过法案及签署状态，WBUR转载",
+          "url": "https://www.wbur.org/news/2026/12/12/senate-passes-stopgap-bill-to-keep-government-open-sends-to-trumps-desk-for-signature",
+          "verification": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "20261212-nasdaq-100-reconstitution",
+      "category": "neutral",
+      "markets": [
+        "美股"
+      ],
+      "topic": "纳斯达克100成分股调整",
+      "publishedAt": "2026-12-11T20:00:00-05:00",
+      "timeLabel": "美东12/11 20:00纳斯达克发布（北京12/12 09:00）",
+      "title": "纳斯达克100公布年度调整名单，CoreWeave将移出",
+      "summary": "纳斯达克公布纳斯达克100指数的完整年度换样名单，计划纳入与移出各5家公司，跟踪该指数的基金可能在生效前后集中调仓。",
+      "highlights": [
+        "计划纳入与移出各5家公司",
+        "跟踪该指数的基金可能在生效前后集中调仓"
+      ],
+      "analysis": "新增名单包括通用汽车、希尔顿、金佰利和Medline，以及12月3日已预告纳入的Anthropic。移出名单包括CoreWeave、Alnylam、DexCom、Microchip Technology和Old Dominion Freight Line。名单计划在美东12月21日常规开盘前生效。",
+      "knowledge": {
+        "term": "指数换样",
+        "explanation": "指数换样是指数提供方调整一篮子股票的名单。跟踪指数的基金通常会调整持仓，以尽量接近指数修改后的表现。",
+        "example": "假设基金完全跟踪某指数，一家公司被调出且其权重归零，基金通常会减持该股，并按新权重配置纳入的公司。"
+      },
+      "watch": "关注生效前后的成交量和跟踪基金的持仓变化，并与各公司财报等独立信息一并观察。",
+      "caveat": "完整名单已公告，实际调整按公告安排在未来生效。资金成交时点、金额和股价方向仍会受基金操作、市场交易和企业基本面影响。",
+      "sources": [
+        {
+          "name": "纳斯达克｜纳斯达克100年度成分股调整公告",
+          "url": "https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12",
+          "verification": "full_text",
+          "publishedAt": "2026-12-11T20:00:00-05:00"
+        },
+        {
+          "name": "财联社｜年度调整名单，东方财富转载",
+          "url": "https://finance.eastmoney.com/a/202612123954147162.html",
+          "verification": "full_text",
+          "publishedAt": "2026-12-12T09:08:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "20261212-sasac-economic-work-brief",
+      "category": "positive",
+      "markets": [
+        "A股"
+      ],
+      "topic": "央企投资与国企改革",
+      "publishedAt": "2026-12-12T09:49:46+08:00",
+      "timeLabel": "12/12 09:49 中新经纬报道（北京时间）",
+      "title": "国资委提出推进新一轮国企改革，围绕重点工程扩大有效投资",
+      "summary": "国务院国资委公布落实经济工作部署的会议内容，提出推进国企改革、围绕重点工程扩大有效投资，实际落地后可能为相关央企和供应商带来订单。",
+      "highlights": [
+        "推进国企改革、围绕重点工程扩大有效投资",
+        "实际落地后可能为相关央企和供应商带来订单"
+      ],
+      "analysis": "披露内容来自12月11日召开的国资委党委扩大会议，涉及国有经济布局调整、科技创新和重点领域投资。基建、装备和相关原材料供应链的订单，要在项目获批和招标后才能逐步兑现。",
+      "knowledge": {
+        "term": "有效投资",
+        "explanation": "有效投资侧重把资源投入能带来实际需求、产出或公共服务改善的项目。判断时会看项目有没有使用需求、资金从哪里来，以及后续如何运营。",
+        "example": "假设一个物流枢纽能缩短货车运输时间且有稳定货源，投资形成的实际使用价值会比建成后长期闲置的同类项目更清楚。"
+      },
+      "watch": "关注央企项目清单、资金安排、招标合同与执行进度。",
+      "caveat": "本期新增的是国资委公开的落实部署。项目金额、受益公司与订单时点仍需逐项披露。",
+      "sources": [
+        {
+          "name": "中新经纬｜国资委会议披露",
+          "url": "https://www.jwview.com/jingwei/html/12-12/700373.shtml",
+          "verification": "full_text",
+          "publishedAt": "2026-12-12T09:49:46+08:00"
+        }
+      ]
+    },
+    {
+      "id": "20261212-malaysia-ecrl-first-section",
+      "category": "positive",
+      "markets": [
+        "A股"
+      ],
+      "topic": "海外基建与物流",
+      "publishedAt": "2026-12-12T14:13:12+08:00",
+      "timeLabel": "12/12 14:13 新华社报道（北京时间）",
+      "title": "马来西亚东海岸铁路首段开通，后续关注运营和物流量",
+      "summary": "中企承建的马来西亚东海岸铁路首段正式开通，运行稳定后有望改善沿线人员和货物运输，并为观察中国铁路企业海外项目落地提供案例。",
+      "highlights": [
+        "马来西亚东海岸铁路首段正式开通",
+        "运行稳定后有望改善沿线人员和货物运输"
+      ],
+      "analysis": "已开通的是哥打巴鲁至鹅唛段，新华报道项目首段约520公里、16座车站。马来西亚国家通讯社报道了首段商业运营启动仪式。运输时间、货运客户和班次安排决定了线路开通能否成为可持续的物流能力。",
+      "knowledge": {
+        "term": "多式联运",
+        "explanation": "多式联运是把铁路、海运、公路等运输方式安排在同一条物流链上。货物能否快速换装、各段时刻能否接上，会影响整体的成本。",
+        "example": "假设工厂先用卡车把集装箱送到铁路站点，再经火车运往近港站并转装上船，这一趟货物就用了公路、铁路和海运三种方式。"
+      },
+      "watch": "关注客货运班次、货量、后续通往巴生港的线路进度，以及承建或运营相关公司的公开披露。",
+      "caveat": "首段开通已核实，其余路段进度、实际货量、收费和对各企业盈利的影响还需后续数据。",
+      "sources": [
+        {
+          "name": "新华社｜东海岸铁路首段开通",
+          "url": "https://www3.xinhuanet.com/world/20261212/d9d8060277c645109e81bd3bcc5bce2b/c.html",
+          "verification": "full_text",
+          "publishedAt": "2026-12-12T14:13:12+08:00"
+        },
+        {
+          "name": "马来西亚国家通讯社｜首段商业运营启动仪式",
+          "url": "https://www.bernama.com/en/general/news.php?id=2647189",
+          "verification": "full_text",
+          "publishedAt": "2026-12-12T15:39:00+08:00"
+        }
+      ]
+    }
+  ]
+}
