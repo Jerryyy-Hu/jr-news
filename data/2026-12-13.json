@@ -1,0 +1,366 @@
+{
+  "date": "2026-12-13",
+  "windowStart": "2026-12-12T22:00:00+08:00",
+  "windowEnd": "2026-12-13T22:00:00+08:00",
+  "backfilled": false,
+  "outlook": "周日A股和美股休市，美国临时拨款落地缓和短期政策风险，消息面仍聚焦G20的贸易信号和上市公司各自的进展。",
+  "coverageNote": "本期覆盖北京时间12月12日22:00之后至12月13日22:00，期间A股和美股均无常规交易收盘。美国临时拨款法案已签署。G20双边活动仍属会前安排。涉及阿斯利康收购和百事公司接班安排的消息来自媒体报道，截稿前未见公司正式公告。",
+  "featuredArticleIds": [
+    "20261213-us-stopgap-signed",
+    "20261213-g20-bilateral-agenda",
+    "20261213-jizhong-energy-disclosure-probe"
+  ],
+  "items": [
+    {
+      "id": "20261213-us-stopgap-signed",
+      "category": "positive",
+      "markets": [
+        "美股",
+        "A股"
+      ],
+      "topic": "美国财政拨款",
+      "publishedAt": "2026-12-12T17:59:34Z",
+      "timeLabel": "美东12/12签署获确认（北京12/13 01:59美联社报道）",
+      "title": "美国总统签署临时拨款法案，多数机构资金续至3月19日",
+      "summary": "美国总统签署H.R. 1520，大部分联邦机构资金延续至2027年3月19日，政府运作和部分数据发布的短期中断风险下降。",
+      "highlights": [
+        "美国总统签署H.R. 1520",
+        "大部分联邦机构资金延续至2027年3月19日",
+        "短期中断风险下降"
+      ],
+      "analysis": "上一期确认了国会通过。白宫现已确认法案由总统签署，立法部门、军事建设和退伍军人事务获全年拨款，其他受临时条款覆盖的机构获得资金至3月19日。企业和投资者可以继续关注各机构公布的服务、统计与审批日程。",
+      "knowledge": {
+        "term": "拨款期限",
+        "explanation": "拨款期限是政府机构可以依据一项拨款安排使用相关资金的时间范围。临时延期能提供一定时间，全年经费通常还需通过常规拨款法案。",
+        "example": "假设某机构的经费通过临时法案延长到3月19日，它可按该安排维持运作，更晚的开支要等新的拨款安排。"
+      },
+      "watch": "关注各统计机构的发布日历，以及下一轮拨款谈判是否在3月19日前完成。",
+      "caveat": "白宫公告确认签署日期为美东12月12日，美联社于北京时间12月13日01:59报道。不同机构的资金期限按各自条款执行。",
+      "sources": [
+        {
+          "name": "美国白宫｜H.R. 1520签署公告",
+          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/",
+          "verification": "full_text"
+        },
+        {
+          "name": "美联社｜总统签署及拨款期限报道",
+          "url": "https://apnews.com/article/f13c82f6a5b1f25e14dc8a0cf4792a03",
+          "verification": "full_text",
+          "publishedAt": "2026-12-12T17:59:34Z"
+        },
+        {
+          "name": "Washington Examiner｜签署的同期报道",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4832564/trump-sign-funding-bill-prevent-government-shutdown/",
+          "verification": "full_text",
+          "publishedAt": "2026-12-12T14:01:00-05:00"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-12",
+          "stage": "announcement",
+          "text": "美国参议院以82票对14票完成最终表决，法案送交总统。日期按北京时间简报记录。",
+          "source": {
+            "name": "美国参议院新闻记录｜前一阶段的最终表决",
+            "url": "https://www.dailypress.senate.gov/?gsid=9905b13d-f328-4765-9d65-1f4eb9ee0d6c",
+            "verification": "full_text"
+          },
+          "article": {
+            "date": "2026-12-12",
+            "id": "20261212-us-senate-stopgap-vote"
+          }
+        },
+        {
+          "date": "2026-12-13",
+          "stage": "outcome",
+          "text": "白宫确认总统已于美东12月12日签署，临时拨款条款覆盖大部分联邦机构至2027年3月19日。",
+          "source": {
+            "name": "美国白宫｜H.R. 1520签署公告",
+            "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/",
+            "verification": "full_text"
+          }
+        },
+        {
+          "stage": "watch",
+          "text": "查看各机构调整后的数据发布日期，以及3月19日前的后续拨款进展。",
+          "source": {
+            "name": "美国白宫｜H.R. 1520签署公告",
+            "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/",
+            "verification": "full_text"
+          }
+        }
+      ]
+    },
+    {
+      "id": "20261213-g20-bilateral-agenda",
+      "category": "neutral",
+      "markets": [
+        "A股",
+        "美股"
+      ],
+      "topic": "G20与中美贸易预期",
+      "publishedAt": "2026-12-13T10:42:00+08:00",
+      "timeLabel": "12/13 10:42 中国外交部发布离京消息（北京时间）",
+      "title": "中方确认已启程赴G20，美方公布拟举行双边晚餐",
+      "summary": "中方确认已启程赴迈阿密G20峰会，白宫说明拟安排中美元首双边晚餐，跨境业务较多的企业仍需等待正式贸易政策信号。",
+      "highlights": [
+        "已启程赴迈阿密G20峰会",
+        "拟安排中美元首双边晚餐",
+        "等待正式贸易政策信号"
+      ],
+      "analysis": "中国外交部确认了12月13日上午出发。美联社援引白宫发言人称，美方安排在当地周二晚间举行双边晚餐。《南华早报》报道，白宫发言人预期这场活动不会有重大公告。出口商和进口商仍会关注会后正式文本是否改变关税、产品适用范围或执行期限。",
+      "knowledge": {
+        "term": "贸易政策不确定性",
+        "explanation": "当企业还不知道关税、配额或出口规则会怎样调整时，未来成本和收入的估计范围会变大。企业可能因此延后订单或备货。",
+        "example": "假设一家企业预计某零部件的关税可能维持5%，也可能升到15%，它可能先保留两种报价方案，等正式文件公布再签长期订单。"
+      },
+      "watch": "关注双方会后通报，核对是否有经双方确认的具体措施、适用商品和生效日期。",
+      "caveat": "启程已获官方确认，双边晚餐属于美方公布的会前安排。截至截稿，中美新的贸易条款、延长期限和生效时间仍待核实。",
+      "sources": [
+        {
+          "name": "中国外交部｜赴迈阿密出席G20峰会离京消息",
+          "url": "https://www.fmprc.gov.cn/zyxw/202612/t20261213_12078825.shtml",
+          "verification": "full_text",
+          "publishedAt": "2026-12-13T10:42:00+08:00"
+        },
+        {
+          "name": "美联社｜白宫发言人说明峰会议程",
+          "url": "https://apnews.com/article/c69daa5a7724b84904df5d577ee09a58",
+          "verification": "full_text",
+          "publishedAt": "2026-12-12T17:29:40Z"
+        },
+        {
+          "name": "南华早报｜美方对双边晚餐的预期",
+          "url": "https://www.scmp.com/news/us/diplomacy/article/3377852/no-announcements-expected-trump-xi-miami-meeting-g20-white-house-says",
+          "verification": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "20261213-jizhong-energy-disclosure-probe",
+      "category": "negative",
+      "markets": [
+        "A股"
+      ],
+      "topic": "上市公司信息披露",
+      "publishedAt": "2026-12-13T16:56:31+08:00",
+      "timeLabel": "12/13 16:56 中财网转载公司公告（北京时间）",
+      "title": "冀中能源及关联方因涉嫌信披违规被证监会立案",
+      "summary": "冀中能源及其关联方峰峰集团因涉嫌未按规定披露关联交易被证监会立案，调查进展可能影响投资者对公司治理的判断。",
+      "highlights": [
+        "涉嫌未按规定披露关联交易",
+        "被证监会立案",
+        "影响投资者对公司治理的判断"
+      ],
+      "analysis": "公司公告称，12月12日收到立案告知书，并自查发现全资子公司与峰峰集团在2025年度发生了未按要求披露的交易。公司称披露时经营活动正常。投资者接下来需要辨别交易金额、定价和财务影响能否由追加披露说明。",
+      "knowledge": {
+        "term": "关联交易",
+        "explanation": "关联交易指公司和与它存在控制、重大影响等关系的一方做生意。这类交易很常见，披露关系、金额、价格规则能帮助股东判断交易是否公平。",
+        "example": "假设一家公司向控股股东控制的企业购买运输服务，股东可以参考披露的价格与市场价格，看看同样服务付费是否合理。"
+      },
+      "watch": "关注证监会调查结论、公司补充披露和是否需要调整财务报告。",
+      "caveat": "立案表示正式调查开始，最终认定和处理以监管结果为准。有关正常经营的表述来自公司公告。",
+      "sources": [
+        {
+          "name": "冀中能源公司公告｜中财网转载全文",
+          "url": "https://www.cfi.net.cn/p20261213000157.html",
+          "verification": "full_text",
+          "publishedAt": "2026-12-13T16:56:31+08:00"
+        },
+        {
+          "name": "21世纪经济报道｜公司立案及披露事项",
+          "url": "https://m.21jingji.com/article/20261213/herald/f2e2232b3ae9c2469742c090c5c8eeab.html",
+          "verification": "full_text",
+          "publishedAt": "2026-12-13T19:55:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "20261213-astrazeneca-rhythm-deal-report",
+      "category": "neutral",
+      "markets": [
+        "美股"
+      ],
+      "topic": "制药行业并购",
+      "publishedAt": "2026-12-13T00:14:00-05:00",
+      "timeLabel": "美东12/13 00:14路透报道，00:17更新（北京12/13）",
+      "title": "媒体称阿斯利康接近洽购Rhythm，交易金额或约100亿美元",
+      "summary": "据媒体援引知情人士，阿斯利康正洽谈以约100亿美元收购Rhythm，消息可能影响投资者对罕见病药企的估值判断。",
+      "highlights": [
+        "正洽谈以约100亿美元收购Rhythm",
+        "可能影响投资者对罕见病药企的估值判断"
+      ],
+      "analysis": "《金融时报》报道了洽谈，路透作了转述。若收购落地，阿斯利康可扩充罕见病业务，但对收购方的价值还要看交易价格、未来销售以及整合成本。对Rhythm而言，应先核对是否有正式报价及其条件。",
+      "knowledge": {
+        "term": "并购溢价",
+        "explanation": "并购溢价是买方提出的每股价格比某个基准股价高出的比例。基准通常选交易消息公开前有代表性的股价。",
+        "example": "假设一只股票在消息公开前是每股50美元，买方正式报价每股60美元，以50美元为基准的并购溢价就是20%。"
+      },
+      "watch": "关注双方的官方公告、每股报价、付款方式、监管审查及终止条件。",
+      "caveat": "约100亿美元来自媒体报道，签约、要约价格和交割仍待公司文件确认。",
+      "sources": [
+        {
+          "name": "路透社｜转述《金融时报》对谈判的报道，MarketScreener转载",
+          "url": "https://www.marketscreener.com/news/astrazeneca-nears-deal-to-buy-rare-disease-biotech-rhythm-for-10-billion-ft-reports-ce7850d9da8bf121",
+          "verification": "full_text",
+          "publishedAt": "2026-12-13T00:14:00-05:00",
+          "updatedAt": "2026-12-13T00:17:00-05:00"
+        },
+        {
+          "name": "新加坡商业时报｜路透补充报道与公司回应",
+          "url": "https://www.businesstimes.com.sg/companies-markets/consumer-healthcare/astrazeneca-nears-deal-buy-rare-disease-biotech-rhythm-us10-billion-report/",
+          "verification": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "20261213-us-credit-card-cap-lobbying",
+      "category": "neutral",
+      "markets": [
+        "美股"
+      ],
+      "topic": "美国银行与消费信贷",
+      "publishedAt": "2026-12-13T12:51:56Z",
+      "timeLabel": "12/13 20:51 美联社报道（北京时间）",
+      "title": "美国银行业游说反对信用卡利率上限",
+      "summary": "美联社报道美国银行业正游说反对拟议中的信用卡利率上限，若限制最终落地，部分持卡人利息和发卡机构收入可能下降。",
+      "highlights": [
+        "正游说反对拟议中的信用卡利率上限",
+        "若限制最终落地",
+        "部分持卡人利息和发卡机构收入可能下降"
+      ],
+      "analysis": "报道披露的是围绕旧提议的新游说。银行和行业组织担心发卡机构可能调整额度、审批和积分政策，支持设限者重视降低持卡人负担。发卡业务同时有利息及部分费用收入，因此具体影响取决于上限数字、覆盖范围和银行应对。",
+      "knowledge": {
+        "term": "信用卡年利率",
+        "explanation": "信用卡年利率表示把持卡人未还余额所用的利率换算到一年后的比例。实际利息还会受计息规则、还款时间和余额变化影响。",
+        "example": "假设余额1000美元一年内始终不变，忽略复利与额外费用，按20%年利率估算利息是200美元，按10%估算是100美元。"
+      },
+      "watch": "关注是否提交新法案、表决进展，以及是否明确适用卡种、生效时间和例外。",
+      "caveat": "游说活动已被报道。此前提出的10%上限是政策主张，最终规则和银行信贷反应仍待观察。",
+      "sources": [
+        {
+          "name": "美联社｜银行业围绕信用卡利率上限的新游说",
+          "url": "https://apnews.com/article/credit-cards-interest-cap-trump-warren-banks-70c16aff57f7fe9a91bbcb9ffe288f40",
+          "verification": "full_text",
+          "publishedAt": "2026-12-13T12:51:56Z"
+        },
+        {
+          "name": "美联社｜拟议上限对借款人与积分的影响",
+          "url": "https://apnews.com/article/ed28e222911c17207a1cf1be9c39b9d9",
+          "verification": "full_text",
+          "publishedAt": "2026-12-13T12:53:24Z"
+        }
+      ]
+    },
+    {
+      "id": "20261213-pepsico-ceo-succession-report",
+      "category": "neutral",
+      "markets": [
+        "美股"
+      ],
+      "topic": "大型消费品公司治理",
+      "publishedAt": "2026-12-12T15:35:00-05:00",
+      "timeLabel": "美东12/12 15:35路透报道，16:04更新（北京12/13）",
+      "title": "媒体称百事公司董事会评估现任首席执行官的接班人选",
+      "summary": "据媒体援引知情人士，百事公司董事会正在评估现任首席执行官的接班人选，投资者可能因此重新评估北美业务的经营策略。",
+      "highlights": [
+        "正在评估现任首席执行官的接班人选",
+        "可能因此重新评估北美业务的经营策略"
+      ],
+      "analysis": "《华尔街日报》报道董事会计划考察内部候选人，并讨论部分装瓶业务的运营结构。路透报道称，百事此前已调整美国食品和饮料业务负责人。对于大型消费企业，渠道安排会影响配送成本、品牌控制和资本支出。",
+      "knowledge": {
+        "term": "利润率",
+        "explanation": "利润率衡量每一元收入有多少最终留下成为某一口径的利润。读财报时要辨别公司说的是毛利率、营业利润率还是净利润率。",
+        "example": "假设业务收入为100元，扣除主营成本及经营费用后剩下12元，营业利润率就是12%。收入不变且经营费用少2元，营业利润率会升到14%。"
+      },
+      "watch": "关注百事正式人事公告、北美销量、利润率和装瓶业务的具体安排。",
+      "caveat": "接班讨论来自媒体报道。继任人、任命日期和业务变更均待公司披露。",
+      "sources": [
+        {
+          "name": "路透社｜转述《华尔街日报》对百事董事会讨论的报道",
+          "url": "https://www.marketscreener.com/news/pepsico-board-considers-replacements-for-ceo-laguarta-wsj-reports-ce7850d9da88f224",
+          "verification": "full_text",
+          "publishedAt": "2026-12-12T15:35:00-05:00",
+          "updatedAt": "2026-12-12T16:04:00-05:00"
+        }
+      ]
+    },
+    {
+      "id": "20261213-raycus-placement-plan",
+      "category": "neutral",
+      "markets": [
+        "A股"
+      ],
+      "topic": "制造业公司股权融资",
+      "publishedAt": "2026-12-13T15:55:00+08:00",
+      "timeLabel": "12/13 15:55 人民财讯报道（北京时间）",
+      "title": "锐科激光筹划向特定对象发行股票，拟用于项目和日常经营",
+      "summary": "锐科激光披露正筹划向不超过35名特定投资者发行A股，若实施可补充项目和经营资金，同时可能摊薄原股东持股比例。",
+      "highlights": [
+        "筹划向不超过35名特定投资者发行A股",
+        "若实施可补充项目和经营资金",
+        "可能摊薄原股东持股比例"
+      ],
+      "analysis": "筹划文本称拟发行股数不超过发行前总股本的30%。融资效果取决于发行价格、实际股数和资金投向，项目能增加多少利润也需要等建设和经营数据披露。",
+      "knowledge": {
+        "term": "股权摊薄",
+        "explanation": "公司发行新股后，总股数会增多。如果原股东手里的股数保持不变，他在公司全部股份中占的比例就会下降。",
+        "example": "假设公司原有100股，你持有10股，占10%。当公司向其他人新增30股后，你仍有10股，占比变为约7.7%。"
+      },
+      "watch": "关注董事会和股东会决议、正式募投项目、发行定价和监管进度。",
+      "caveat": "方案尚在筹划，30%是公告披露的发行股数上限。发行规模、价格和注册结果仍待后续公告。",
+      "sources": [
+        {
+          "name": "锐科激光公司公告｜中财网转载全文",
+          "url": "https://cfi.net.cn/p20261213000203.html",
+          "verification": "full_text",
+          "publishedAt": "2026-12-13T17:02:24+08:00"
+        },
+        {
+          "name": "人民财讯｜筹划公告的同期报道，证券时报发布",
+          "url": "https://www.stcn.com/article/detail/4378927.html",
+          "verification": "full_text",
+          "publishedAt": "2026-12-13T15:55:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "20261213-zhuhai-airshow-agreements",
+      "category": "neutral",
+      "markets": [
+        "A股"
+      ],
+      "topic": "航空航天产业合作",
+      "publishedAt": "2026-12-13T20:31:40+08:00",
+      "timeLabel": "12/13 20:31 新华社报道（北京时间）",
+      "title": "珠海航展公布全展合作协议金额约2980亿元",
+      "summary": "珠海航展闭幕并披露全展签署约2980亿元合作协议，航空产业链的经营影响还要看后续正式订单和交付。",
+      "highlights": [
+        "全展签署约2980亿元合作协议",
+        "要看后续正式订单和交付"
+      ],
+      "analysis": "约2980亿元是主办方披露的全展合计，包含不同行业和主体的合作。对上市公司而言，可以关注客运飞机、零部件和维修等与实际生产相关的订单，再核对合同金额归属、交付节奏和企业的财务披露。",
+      "knowledge": {
+        "term": "在手订单",
+        "explanation": "在手订单一般指企业已经接下、还需要履行的订单，披露口径会因公司而异。签订合同后，收入通常还要在交付或满足其他履约条件时确认。",
+        "example": "假设供应商签下总额1000万元、分三年交货的零件订单，如果第一年按合同只交付300万元且符合收入确认条件，当年就按符合条件的部分确认。"
+      },
+      "watch": "关注参展上市公司披露的正式合同、履行进度及可确认收入。",
+      "caveat": "总额按全展合作协议统计。各协议的约束力、企业分项金额和交付期限需查看各自的公告。",
+      "sources": [
+        {
+          "name": "新华社｜珠海航展闭幕与协议总额",
+          "url": "https://www3.xinhuanet.com/politics/20261213/3fa5142644bf49e487e2460960e55826/c.html",
+          "verification": "full_text",
+          "publishedAt": "2026-12-13T20:31:40+08:00"
+        },
+        {
+          "name": "每日经济新闻｜主办方公布全展统计",
+          "url": "https://www.nbd.com.cn/articles/2026-12-13/4677266.html",
+          "verification": "full_text",
+          "publishedAt": "2026-12-13T20:19:09+08:00"
+        }
+      ]
+    }
+  ]
+}
