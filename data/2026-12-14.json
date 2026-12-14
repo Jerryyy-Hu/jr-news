@@ -1,0 +1,453 @@
+{
+  "date": "2026-12-14",
+  "windowStart": "2026-12-13T22:00:00+08:00",
+  "windowEnd": "2026-12-14T22:00:00+08:00",
+  "backfilled": false,
+  "outlook": "A股缩量回升，美股盘前期指小涨，稳市部署对情绪有支撑，而新增社融同比少增，市场仍在等待需求与政策落地的证据。",
+  "coverageNote": "本期覆盖北京时间12月13日22:00之后至12月14日22:00。A股采用12月14日常规收盘数据。美东为冬令时，12月14日美股常规交易在北京时间22:30开始，所列美股期指仅为盘前快照。原油采用盘中报价。G20部分采用截稿前已公开的中欧和中德会谈通报。加拿大通胀数值采用带有明确时间的路透同期报道。",
+  "featuredArticleIds": [
+    "20261214-china-a-shares-close",
+    "20261214-china-november-credit",
+    "20261214-csrc-stabilization-agenda"
+  ],
+  "items": [
+    {
+      "id": "20261214-china-a-shares-close",
+      "category": "positive",
+      "markets": [
+        "A股"
+      ],
+      "topic": "A股收盘",
+      "publishedAt": "2026-12-14T15:14:00+08:00",
+      "eventAt": "2026-12-14T15:00:00+08:00",
+      "timeLabel": "12/14 15:00 A股收盘（北京时间）",
+      "title": "A股三大指数缩量收涨，汽车板块走强",
+      "summary": "沪指、深成指和创业板指分别上涨0.10%、0.60%和0.25%，汽车板块领涨，成交额回落且科创50收跌，反弹的力度仍需观察。",
+      "highlights": [
+        "分别上涨0.10%、0.60%和0.25%",
+        "汽车板块领涨",
+        "成交额回落且科创50收跌"
+      ],
+      "analysis": "沪指收于3632.59点，沪深两市成交14895亿元，较上一交易日减少2247亿元。两市上涨个股多于下跌个股，科创50却下跌1.10%，说明这次上涨在不同指数和行业之间分化。",
+      "knowledge": {
+        "term": "缩量上涨",
+        "aliases": [
+          "缩量收涨"
+        ],
+        "explanation": "缩量上涨指价格或指数上涨，同时成交量或成交额比参考时段减少。本期以沪深两市成交额和前一交易日相比。",
+        "example": "假设指数从100涨到101，当天成交额从上一天的100亿元降到80亿元，就是按成交额衡量的缩量上涨。"
+      },
+      "watch": "观察后续成交额、上涨家数，以及汽车板块的强势是否延续到其他行业。",
+      "caveat": "收盘涨跌和成交额反映当天交易情况。判断持续性需要结合后续交易与公司基本面。",
+      "sources": [
+        {
+          "name": "21世纪经济报道｜A股收盘与科创50",
+          "url": "https://m.21jingji.com/article/20261214/herald/41c3b9df34acdefc88ccc47643e747e9.html",
+          "verification": "full_text",
+          "publishedAt": "2026-12-14T15:14:00+08:00"
+        },
+        {
+          "name": "澎湃新闻｜汽车板块与沪深成交额，东方财富转载",
+          "url": "https://finance.eastmoney.com/a/202612143954666084.html",
+          "verification": "full_text",
+          "publishedAt": "2026-12-14T15:29:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "20261214-china-november-credit",
+      "category": "negative",
+      "markets": [
+        "A股"
+      ],
+      "topic": "社会融资与货币数据",
+      "publishedAt": "2026-12-14T17:09:00+08:00",
+      "timeLabel": "12/14 17:09 财联社报道央行金融统计（北京时间）",
+      "title": "前11个月新增社融30.21万亿元，同比少增3.18万亿元",
+      "summary": "央行数据显示，前11个月新增社融30.21万亿元，同比少增3.18万亿元，实体经济融资活动能否回升仍需观察。",
+      "highlights": [
+        "新增社融30.21万亿元，同比少增3.18万亿元",
+        "实体经济融资活动能否回升仍需观察"
+      ],
+      "analysis": "11月末M2同比增长7.1%，指广义货币余额比一年前更高。前11个月金融统计口径人民币贷款增加11.64万亿元，社融口径中对实体经济发放的人民币贷款增加10.99万亿元。两项贷款统计的覆盖范围有差别，同一份社融还包括政府和企业债券、股票融资等。",
+      "knowledge": {
+        "term": "社会融资规模",
+        "aliases": [
+          "社融"
+        ],
+        "explanation": "社会融资规模衡量实体经济从金融体系获得的资金。存量是某个时点的余额，增量是一定时期内新增的规模。",
+        "example": "假设某月企业从银行新借80元、发债净筹20元，且同期其余统计项目都没有变化，这两项合计为社融增量贡献100元。"
+      },
+      "watch": "对照后续居民与企业中长期贷款、企业债券和政府债发行，观察哪部分资金在增加。",
+      "caveat": "30.21万亿元为前11个月累计增量，7.1%为11月末M2余额同比增速。社融少增的原因需结合融资需求、供给和发债节奏判断。",
+      "sources": [
+        {
+          "name": "财联社｜央行社融和金融统计数据，东方财富转载",
+          "url": "https://finance.eastmoney.com/a/202612143954747847.html",
+          "verification": "full_text",
+          "publishedAt": "2026-12-14T17:09:00+08:00"
+        },
+        {
+          "name": "中国证券报｜央行发布的主要货币与社融数据，东方财富转载",
+          "url": "https://finance.eastmoney.com/a/202612143954776067.html",
+          "verification": "full_text",
+          "publishedAt": "2026-12-14T17:35:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "20261214-csrc-stabilization-agenda",
+      "category": "positive",
+      "markets": [
+        "A股"
+      ],
+      "topic": "资本市场稳市与长期资金",
+      "publishedAt": "2026-12-14T17:33:00+08:00",
+      "timeLabel": "12/14 17:33 财联社报道证监会部署（北京时间）",
+      "title": "证监会提出健全稳市机制，推动中长期资金入市",
+      "summary": "证监会提出健全稳市机制、推动保险和社保等中长期资金进一步入市，相关安排若落地，有望改善A股资金的稳定性。",
+      "highlights": [
+        "健全稳市机制、推动保险和社保等中长期资金进一步入市",
+        "相关安排若落地，有望改善A股资金的稳定性"
+      ],
+      "analysis": "会议部署了公募基金改革，提出健全长周期考核，支持中央汇金发挥类平准基金功能。机构持有周期涉及负债、净值考核和风险管理。长周期考核有助于管理人减少为了短期排名频繁换仓的压力。",
+      "knowledge": {
+        "term": "中长期资金",
+        "explanation": "中长期资金通常有较长的投资期限，例如部分保险资金、养老金或企业年金。其持仓还受未来支出、监管制度和风险偏好约束。",
+        "example": "假设一笔养老金预计十年后才需逐步支付，管理机构可以结合未来支出制定多年配置计划，再根据风险和收益定期调整。"
+      },
+      "watch": "关注长期考核和投资范围的配套规则，以及机构定期披露的实际持仓。",
+      "caveat": "本次为会议部署，新增资金金额、入市时间和市场表现仍待具体规则或数据确认。披露时间在A股收盘之后。",
+      "sources": [
+        {
+          "name": "财联社｜公募基金与中长期资金部署，新浪财经转载",
+          "url": "https://cj.sina.com.cn/articles/view/2868676035/aafc85c3020020iso",
+          "verification": "full_text",
+          "publishedAt": "2026-12-14T17:33:00+08:00"
+        },
+        {
+          "name": "新京报｜证监会部署的五项重点",
+          "url": "https://www.bjnews.com.cn/detail/1797241681129321.html",
+          "verification": "full_text",
+          "publishedAt": "2026-12-14T19:05:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "20261214-pboc-repo-plan",
+      "category": "positive",
+      "markets": [
+        "A股"
+      ],
+      "topic": "央行公开市场操作",
+      "publishedAt": "2026-12-14T17:04:00+08:00",
+      "timeLabel": "12/14 17:01至17:04 两项操作公告的同期报道（北京时间）",
+      "title": "央行预告5000亿元六个月与4000亿元十四天逆回购",
+      "summary": "央行计划次日分别开展5000亿元六个月期买断式逆回购和4000亿元十四天期逆回购，有助于缓解部分跨年资金压力。",
+      "highlights": [
+        "计划次日分别开展5000亿元六个月期买断式逆回购和4000亿元十四天期逆回购",
+        "有助于缓解部分跨年资金压力"
+      ],
+      "analysis": "澎湃新闻核算，12月15日有6000亿元六个月期操作到期，新作5000亿元后，该单项预计净回笼1000亿元。本月另有三个月期买断式逆回购净投放3000亿元，两个期限的买断式操作合计预计净投放2000亿元。十四天期为另一个品种。",
+      "knowledge": {
+        "term": "净投放",
+        "explanation": "净投放需要在同一时段和口径内，用投放的资金扣除到期收回等金额。超出时段或口径的操作要另外看。",
+        "example": "假设某一类操作当天新作50亿元，到期收回60亿元，按这一类计算就有10亿元净回笼。"
+      },
+      "watch": "关注次日公布的实际操作结果、各品种到期额和银行间短期融资利率。",
+      "caveat": "5000亿元和4000亿元是两项计划操作量。全市场最终净投放需结合当日其他操作和到期数据核算。",
+      "sources": [
+        {
+          "name": "澎湃新闻｜六个月期买断式逆回购公告报道，东方财富转载",
+          "url": "https://finance.eastmoney.com/a/202612143954737358.html",
+          "verification": "full_text",
+          "publishedAt": "2026-12-14T17:01:00+08:00"
+        },
+        {
+          "name": "中国人民银行｜十四天期逆回购招标公告，东方财富转载",
+          "url": "https://finance.eastmoney.com/a/202612143954739686.html",
+          "verification": "full_text",
+          "publishedAt": "2026-12-14T17:04:00+08:00"
+        },
+        {
+          "name": "澎湃新闻｜六个月到期及两种期限净额的口径",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34696876",
+          "verification": "full_text",
+          "publishedAt": "2026-12-14T19:24:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "20261214-hygon-dcu-customer-samples",
+      "category": "positive",
+      "markets": [
+        "A股"
+      ],
+      "topic": "国产计算芯片产业",
+      "publishedAt": "2026-12-14T18:48:00+08:00",
+      "timeLabel": "12/14 18:48 人民财讯报道公司公告（北京时间）",
+      "title": "海光信息披露新一代计算芯片，已向部分客户送样",
+      "summary": "海光信息披露新一代计算芯片深算四号已向部分客户送样，若验证顺利，有望拓展国产算力设备的选择。",
+      "highlights": [
+        "已向部分客户送样",
+        "若验证顺利，有望拓展国产算力设备的选择"
+      ],
+      "analysis": "公告披露了新产品及配套系统方案，样片已送给部分客户和合作伙伴开展适配与验证。据上证报，面向行业的发布活动安排在12月15日。后续能否签订订单，以及交付和收入的规模，更能说明产品对公司的贡献。",
+      "knowledge": {
+        "term": "规模化商用",
+        "explanation": "规模化商用指产品从少量试验转向可重复的批量交付和商业使用，通常需要通过客户验证、具备稳定供应并获得可持续订单。",
+        "example": "假设芯片厂给客户寄送20块样片做测试，客户通过验证后签订批量采购合同并开始收货，这才可能形成批量销售。"
+      },
+      "watch": "关注客户验证进度、批量采购合同、交付及产品收入。",
+      "caveat": "公司披露产品处于送样及适配阶段，规模化销售收入和业绩影响仍待核实。",
+      "sources": [
+        {
+          "name": "海光信息｜新产品公告全文，新浪财经转载",
+          "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12760441&stockid=688041",
+          "verification": "full_text"
+        },
+        {
+          "name": "人民财讯｜新产品公告同期报道",
+          "url": "https://www.stcn.com/article/detail/4380516.html",
+          "verification": "full_text",
+          "publishedAt": "2026-12-14T18:48:00+08:00"
+        },
+        {
+          "name": "上海证券报｜客户验证和产业大会安排，东方财富转载",
+          "url": "https://finance.eastmoney.com/a/202612143954919788.html",
+          "verification": "full_text",
+          "publishedAt": "2026-12-14T20:47:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "20261214-us-index-futures",
+      "category": "neutral",
+      "markets": [
+        "美股",
+        "A股"
+      ],
+      "topic": "美国盘前期货",
+      "publishedAt": "2026-12-14T08:03:00-05:00",
+      "timeLabel": "美东12/14 08:03美联社盘前报道（北京21:03）",
+      "title": "美股三大股指期货盘前小涨",
+      "summary": "美联社盘前报道显示道指、标普500和纳斯达克期货均小幅走高，美股的实际方向仍要等常规交易验证。",
+      "highlights": [
+        "道指、标普500和纳斯达克期货均小幅走高",
+        "实际方向仍要等常规交易验证"
+      ],
+      "analysis": "美联社在美东08:03发布的版本中，三项期货分别上涨约0.3%、0.2%和0.1%。本周科技企业财报与多地央行议息会提供新的信息，早盘合约变化可帮助判断当时的风险偏好。",
+      "knowledge": {
+        "term": "盘前行情",
+        "explanation": "盘前行情记录常规股市开盘前可交易的股票或相关合约的价格。一份股指期货的盘前涨跌是特定时点的市场报价。",
+        "example": "假设美东08:00标普500期货上涨0.2%，公司在开盘后发布新财报，现货指数随时可能转向。"
+      },
+      "watch": "关注22:30北京时间开盘后的行业涨跌范围，以及大盘涨跌是否延续到收盘。",
+      "caveat": "报价归属于美联社的盘前报道版本。A股在此次报价前已收盘，美股当天常规交易在本期截止后开始。",
+      "sources": [
+        {
+          "name": "美联社｜08:03美股期指报道，WFTV转载",
+          "url": "https://www.wftv.com/news/business/asian-shares-mostly/USNUMNKWR42MVEIEKQYOCOX2FA/",
+          "verification": "full_text",
+          "publishedAt": "2026-12-14T08:03:00-05:00"
+        }
+      ]
+    },
+    {
+      "id": "20261214-g20-china-europe-dialogue",
+      "category": "neutral",
+      "markets": [
+        "A股",
+        "美股"
+      ],
+      "topic": "G20期间中欧经贸沟通",
+      "publishedAt": "2026-12-14T09:45:00+08:00",
+      "timeLabel": "12/14 09:45 中国外交部发布中欧会见通报（北京时间）",
+      "title": "中欧领导人在迈阿密会见，经贸仍关注市场准入和供应链",
+      "summary": "中欧领导人在G20期间会见，双方继续就经贸关系沟通，出口企业仍需等待市场准入和供应链相关措施的具体文件。",
+      "highlights": [
+        "中欧领导人在G20期间会见",
+        "等待市场准入和供应链相关措施的具体文件"
+      ],
+      "analysis": "中方通报强调拓展务实合作及妥善处理分歧。欧方通报提到，此前经贸磋商有所进展，希望在市场准入、公平竞争及稳定供应链方面形成实际结果。同一期间另有中德领导人会见，中方提到制造业合作潜力。",
+      "knowledge": {
+        "term": "市场准入",
+        "explanation": "市场准入是企业进入某个市场销售商品或提供服务需要满足的条件，例如许可、资质或产品认证。条件改变会影响企业进入的时间和成本。",
+        "example": "假设一家车企已经在本国获认证，但在另一市场还需完成当地检测，它要把检测及等待的成本算进出口计划。"
+      },
+      "watch": "关注双方后续贸易磋商、行业准入规则以及是否公布生效期限。",
+      "caveat": "公开通报确认了会见与双方关切。关税、许可证件或其他贸易安排的具体变化需以主管机构文件为准。",
+      "sources": [
+        {
+          "name": "中国外交部｜中欧领导人会见通报",
+          "url": "https://www.mfa.gov.cn/wjdt_674879/gjldrhd_674881/202612/t20261214_12079019.shtml",
+          "verification": "full_text",
+          "publishedAt": "2026-12-14T09:45:00+08:00"
+        },
+        {
+          "name": "欧洲理事会｜欧方会见通报",
+          "url": "https://www.consilium.europa.eu/de/press/press-releases/2026/12/13/joint-read-out-from-president-antonio-costa-and-president-ursula-von-der-leyen-following-their-meeting-with-president-xi-jinping-miami-13-december-2026/",
+          "verification": "full_text"
+        },
+        {
+          "name": "中国外交部｜中德领导人会见通报",
+          "url": "https://www.mfa.gov.cn/web/wjb_673085/zzjg_673183/xws_674681/xgxw_674683/202612/t20261214_12079022.shtml",
+          "verification": "full_text",
+          "publishedAt": "2026-12-14T09:53:00+08:00"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-13",
+          "stage": "background",
+          "text": "中国外交部公布出席迈阿密G20峰会的离京消息。",
+          "source": {
+            "name": "中国外交部｜赴迈阿密出席G20峰会离京消息",
+            "url": "https://www.fmprc.gov.cn/zyxw/202612/t20261213_12078825.shtml",
+            "verification": "full_text",
+            "publishedAt": "2026-12-13T10:42:00+08:00"
+          },
+          "article": {
+            "date": "2026-12-13",
+            "id": "20261213-g20-bilateral-agenda"
+          }
+        },
+        {
+          "date": "2026-12-14",
+          "stage": "outcome",
+          "text": "中欧领导人会见已获确认，双方发出各自通报，欧方强调市场准入和供应链等议题。",
+          "source": {
+            "name": "中国外交部｜中欧领导人会见通报",
+            "url": "https://www.mfa.gov.cn/wjdt_674879/gjldrhd_674881/202612/t20261214_12079019.shtml",
+            "verification": "full_text",
+            "publishedAt": "2026-12-14T09:45:00+08:00"
+          }
+        },
+        {
+          "stage": "watch",
+          "text": "关注后续磋商有无形成带适用范围和生效日期的政策文件。",
+          "source": {
+            "name": "中国外交部｜中欧领导人会见通报",
+            "url": "https://www.mfa.gov.cn/wjdt_674879/gjldrhd_674881/202612/t20261214_12079019.shtml",
+            "verification": "full_text",
+            "publishedAt": "2026-12-14T09:45:00+08:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "20261214-oil-rebound-opec",
+      "category": "neutral",
+      "markets": [
+        "A股",
+        "美股"
+      ],
+      "topic": "国际原油期货及供应风险",
+      "publishedAt": "2026-12-14T18:41:00+05:30",
+      "eventAt": "2026-12-14T12:33:00Z",
+      "timeLabel": "12/14 20:33原油盘中快照，21:11路透报道产量（北京时间）",
+      "title": "原油期货盘中反弹，路透报道沙特11月产量下降",
+      "summary": "布伦特和WTI原油期货盘中回升，路透另据欧佩克月报报道沙特11月产量下降，油价若持续走高可能抬高部分用油行业的成本。",
+      "highlights": [
+        "布伦特和WTI原油期货盘中回升",
+        "油价若持续走高可能抬高部分用油行业的成本"
+      ],
+      "analysis": "按路透北京时间20:33的报价，布伦特期货约涨1%至85.60美元，WTI约涨0.9%至77.91美元。后续报道引用欧佩克月报称，沙特11月产量有所下降。生产、运输、库存和全球需求都会影响油价，单一地区的数据只覆盖供应的一部分。",
+      "knowledge": {
+        "term": "原油产量",
+        "explanation": "原油产量衡量已经开采出来的原油，常用桶每天表示。出口量还取决于国内使用、库存变化和运输情况。",
+        "example": "假设一个产油国每天开采100万桶、本国使用20万桶，若库存不变而且运输正常，则可供出口的规模约为80万桶。"
+      },
+      "watch": "关注之后的原油结算、欧佩克详细产量及实际装运数据。",
+      "caveat": "报价是12月14日的盘中快照。月报涉及11月产量，两项数据的时间和口径不同，实际运输和后续供需仍待核实。",
+      "sources": [
+        {
+          "name": "路透社｜12:33 GMT国际原油期货报价",
+          "url": "https://www.lse.co.uk/news/oil-rebounds-from-4-month-lows-on-continued-attacks-in-middle-east-nwk2gc7k4x07kzh.html",
+          "verification": "full_text"
+        },
+        {
+          "name": "路透社｜引述欧佩克月报的沙特产量，Devdiscourse转载",
+          "url": "https://www.devdiscourse.com/article/international/4020865-saudi-arabia-cuts-oil-production-sharply-in-november",
+          "verification": "full_text",
+          "publishedAt": "2026-12-14T18:41:00+05:30"
+        }
+      ]
+    },
+    {
+      "id": "20261214-japan-tankan",
+      "category": "neutral",
+      "markets": [
+        "A股",
+        "美股"
+      ],
+      "topic": "日本企业景气与利率",
+      "publishedAt": "2026-12-14T01:53:04Z",
+      "timeLabel": "12/14 09:53 美联社报道日本央行短观（北京时间）",
+      "title": "日本12月短观显示大制造商景气指数由+24升至+27",
+      "summary": "日本央行12月短观显示大型制造业景气指数升至+27，投资者可能据此调整对日本利率与日元的预期。",
+      "highlights": [
+        "大型制造业景气指数升至+27",
+        "可能据此调整对日本利率与日元的预期"
+      ],
+      "analysis": "9月的同口径读数为+24。12月受访大制造商对下一期的预测为+23，表明企业对当下的评价和对未来的看法有差别。日元和日本利率预期的变化，还可能通过汇率与融资成本影响跨境资产配置。",
+      "knowledge": {
+        "term": "景气扩散指数",
+        "explanation": "在这份调查中，用认为景气良好的企业比例减去认为景气较差的比例，得到以百分点表示的差值。",
+        "example": "假设50%的受访者认为景气良好、23%认为较差，其余认为一般，景气扩散指数便是+27。"
+      },
+      "watch": "关注日本央行正式利率决定、日元与日本国债收益率的反应，以及下一次企业调查。",
+      "caveat": "短观是企业调查，大型制造业读数覆盖特定企业组。预测和实际的利率决定要分别核实。",
+      "sources": [
+        {
+          "name": "日本央行｜2026年12月短观概要",
+          "url": "https://www.boj.or.jp/en/statistics/tk/gaiyo/2026/tka2612.pdf#page=2",
+          "verification": "full_text"
+        },
+        {
+          "name": "美联社｜12月短观及同期报道",
+          "url": "https://apnews.com/article/ddedf14ec7b6e43e12ea4d7ddd220b57",
+          "verification": "full_text",
+          "publishedAt": "2026-12-14T01:53:04Z"
+        }
+      ]
+    },
+    {
+      "id": "20261214-canada-november-cpi",
+      "category": "neutral",
+      "markets": [
+        "美股"
+      ],
+      "topic": "加拿大通胀与加元利率",
+      "publishedAt": "2026-12-14T08:35:00-05:00",
+      "timeLabel": "美东12/14 08:35路透报道加拿大发布（北京21:35）",
+      "title": "加拿大11月通胀降至2.4%，汽油同比涨幅放缓",
+      "summary": "据路透报道，加拿大11月消费价格指数同比涨幅从3.1%降至2.4%，可能影响加元和加拿大利率预期。",
+      "highlights": [
+        "同比涨幅从3.1%降至2.4%",
+        "可能影响加元和加拿大利率预期"
+      ],
+      "analysis": "路透援引加拿大统计数据称，汽油同比涨幅从10月的30.9%降至11月的11.1%，帮助拉低总体通胀。美国上市且在加拿大发生较多收入或费用的公司，还会关注加元汇率带来的财务折算变化。",
+      "knowledge": {
+        "term": "消费价格指数",
+        "explanation": "消费价格指数跟踪一组家庭常购商品和服务的价格。同比涨幅将本月指数与去年同月相比，反映这一年价格水平变化。",
+        "example": "假设去年11月一篮子商品值100元，今年11月值102.4元，指数同比就是上涨2.4%。"
+      },
+      "watch": "关注后续核心通胀、加拿大央行声明和加元波动。",
+      "caveat": "本期通过同期路透正文核对读数。加拿大数据提供北美通胀背景，与美国通胀和美联储决策各有自己的统计和政策依据。",
+      "sources": [
+        {
+          "name": "路透社｜加拿大11月通胀数据，StreetInsider转载",
+          "url": "https://www.streetinsider.com/Reuters/Canadas%2Bannual%2Binflation%2Brate%2Bfalls%2Bsharply%2Bto%2B2.4%25%2Bin%2BNovember/27469848.html",
+          "verification": "full_text",
+          "publishedAt": "2026-12-14T08:35:00-05:00"
+        },
+        {
+          "name": "加拿大统计局｜10月消费价格指数（对照）",
+          "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261116/dq261116a-eng.htm?HPA=1",
+          "verification": "full_text"
+        }
+      ]
+    }
+  ]
+}
