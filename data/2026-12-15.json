@@ -1,0 +1,498 @@
+{
+  "date": "2026-12-15",
+  "windowStart": "2026-12-14T22:00:00+08:00",
+  "windowEnd": "2026-12-15T22:00:00+08:00",
+  "backfilled": false,
+  "outlook": "A股缩量分化、隔夜美股回落，美国通胀同比仍高且中国零售增长较慢，整体情绪偏谨慎，少数科技板块表现相对活跃。",
+  "coverageNote": "本期覆盖北京时间12月14日22:00之后至12月15日22:00。A股使用12月15日常规收盘数据。美东处于冬令时，美股使用美东12月14日常规收盘，美东12月15日股指期货为北京时间20:17的盘前快照，早于21:30的美国PPI发布。截稿时美东12月15日美股尚未常规开盘，中美会谈仍待正式结果，美越与美印条款按已公布的联合声明区分谈判与实施阶段。",
+  "featuredArticleIds": [
+    "20261215-us-november-ppi",
+    "20261215-china-november-activity",
+    "20261215-us-monday-close"
+  ],
+  "items": [
+    {
+      "id": "20261215-us-november-ppi",
+      "category": "neutral",
+      "markets": [
+        "美股",
+        "A股"
+      ],
+      "topic": "美国通胀",
+      "publishedAt": "2026-12-15T08:30:00-05:00",
+      "timeLabel": "12/15 美东08:30公布（北京21:30）",
+      "title": "美国11月PPI环比下降0.1%，同比仍涨5.7%",
+      "summary": "美国11月生产者价格指数（PPI）环比下降0.1%，同比仍上涨5.7%，服务价格走高可能限制市场对降息的期待。",
+      "highlights": [
+        "环比下降0.1%",
+        "同比仍上涨5.7%",
+        "服务价格走高"
+      ],
+      "analysis": "能源价格环比下降6.8%，把整体读数拉低，但服务价格环比上涨0.5%，剔除食品、能源和贸易服务后的指数也上涨0.4%。企业面对的价格压力有升有降，如果市场因此预期利率保持较高，成长股估值可能承压。",
+      "knowledge": {
+        "term": "生产者价格指数",
+        "aliases": [
+          "PPI"
+        ],
+        "explanation": "PPI衡量生产者销售商品和服务时收到的价格变动。它和衡量消费者买单价格的CPI口径不同，成本能否传到零售价，还要看企业是否提价。",
+        "example": "假设包装厂把纸箱卖给电商的价格从10元调到11元，这会影响相关生产端的价格指标。电商也可能先自行吸收增加的成本。"
+      },
+      "watch": "关注未来几个月服务价格是否持续上行，以及后续消费通胀和美联储表态。",
+      "caveat": "环比按美国劳工统计局季节调整口径，同比按官方未季调口径计算。单个月度数据不能确认通胀趋势，也不能确定美联储下一次行动。",
+      "sources": [
+        {
+          "name": "美国劳工统计局｜11月PPI数据及发布时间",
+          "url": "https://www.bls.gov/news.release/archives/ppi_12152026.htm",
+          "verification": "full_text",
+          "publishedAt": "2026-12-15T08:30:00-05:00"
+        }
+      ]
+    },
+    {
+      "id": "20261215-china-november-activity",
+      "category": "negative",
+      "markets": [
+        "A股",
+        "美股"
+      ],
+      "topic": "中国经济",
+      "publishedAt": "2026-12-15T10:00:00+08:00",
+      "timeLabel": "12/15 10:00 国家统计局发布（北京时间）",
+      "title": "中国11月工业增长4.6%，社零增长0.5%",
+      "summary": "中国11月工业增加值同比增4.6%、社会消费品零售总额同比增0.5%，而前11个月固定资产投资下降8.9%，需求修复偏慢可能压制消费和地产链的盈利预期。",
+      "highlights": [
+        "同比增4.6%",
+        "同比增0.5%",
+        "固定资产投资下降8.9%"
+      ],
+      "analysis": "规模以上工业的产出仍在增长，高技术制造业增加值同比增长18.3%。需求端的改善却不均衡，前11个月房地产开发投资同比下降22.1%。市场会观察生产能否转化为销量和利润，以及中国需求对跨国消费品与工业企业带来的影响。",
+      "knowledge": {
+        "term": "社会消费品零售总额",
+        "aliases": [
+          "社零"
+        ],
+        "explanation": "社零主要统计卖给个人和社会集团的非生产用途商品金额，以及餐饮收入。它能反映部分消费需求，但不能覆盖教育、旅游等全部服务消费。",
+        "example": "假设城市里的手机和餐馆销售都增加，社零通常会受益。即使电影票卖得更多，单看社零也可能看不全这部分消费。"
+      },
+      "watch": "关注年底零售、实际投资增速和新房销售能否同时改善，以及企业库存变化。",
+      "caveat": "工业和社零是11月单月同比，固定资产投资和房地产开发投资是1至11月累计同比。制造业产出增速与零售金额增速的统计口径不同。",
+      "sources": [
+        {
+          "name": "国家统计局｜11月份经济运行数据",
+          "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966084.html",
+          "verification": "full_text",
+          "publishedAt": "2026-12-15T10:00:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "20261215-us-monday-close",
+      "category": "negative",
+      "markets": [
+        "美股",
+        "A股"
+      ],
+      "topic": "美股行情",
+      "publishedAt": null,
+      "eventAt": "2026-12-14T16:00:00-05:00",
+      "timeLabel": "美东12/14 16:00常规收盘（北京12/15 05:00）",
+      "title": "标普500和纳指周一均收跌约1.2%",
+      "summary": "美股周一盘中上涨后转跌，标普500和纳指均收跌约1.2%，若抛压延续，全球科技股的风险偏好可能继续受压。",
+      "highlights": [
+        "盘中上涨后转跌",
+        "均收跌约1.2%"
+      ],
+      "analysis": "道指同日跌约1.0%。路透观察到，美东周二07:17标普500股指期货上涨0.56%，说明开盘前的交易一度回暖。该期货报价出现在美国PPI公布之前，不能当成数据公布后的市场反应。",
+      "knowledge": {
+        "term": "股指期货",
+        "explanation": "股指期货是以股价指数为标的的合约，可以在股票常规交易时段之外交易。它能反映短时间内的市场预期，现货开盘后仍可能变向。",
+        "example": "假设凌晨新消息让指数期货涨0.5%，交易者可能预期股市高开。当天正股仍可能因另一条消息转跌。"
+      },
+      "watch": "关注美东周二常规交易中，科技和金融板块能否共同回稳，以及反弹是否扩展到多数股票。",
+      "caveat": "周一涨跌幅为美东12月14日常规收盘，周二报价为美东12月15日盘前快照。本期截稿时周二美股尚未常规开盘。",
+      "sources": [
+        {
+          "name": "美联社｜美东12月14日主要指数常规收盘",
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-e3bcc15def76e6735c90f45b11f08d9e",
+          "verification": "full_text",
+          "publishedAt": "2026-12-14T21:22:15Z"
+        },
+        {
+          "name": "路透社｜美东12月15日07:17的指数期货报价，Investing.com转载",
+          "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-rebound-as-oracle-results-ease-ai-nervousness-5087039",
+          "verification": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "20261215-china-a-shares-close",
+      "category": "neutral",
+      "markets": [
+        "A股"
+      ],
+      "topic": "A股行情",
+      "publishedAt": "2026-12-15T15:15:00+08:00",
+      "eventAt": "2026-12-15T15:00:00+08:00",
+      "timeLabel": "12/15 15:00常规收盘，15:15同期报道（北京时间）",
+      "title": "A股缩量分化，沪指跌0.14%、创业板指涨0.28%",
+      "summary": "沪指跌0.14%、深成指涨0.21%、创业板指涨0.28%，半导体和机器人板块走强但全天成交缩量，局部反弹的持续性仍待观察。",
+      "highlights": [
+        "沪指跌0.14%",
+        "创业板指涨0.28%",
+        "成交缩量"
+      ],
+      "analysis": "科创50涨0.80%，芯片、机器人等方向有个股走强，旅游酒店等板块回落。新华财经统计的沪深京三市成交额约1.36万亿元，较上一个交易日少1385亿元，反弹集中于部分板块。",
+      "knowledge": {
+        "term": "成交额",
+        "explanation": "成交额是一定时间内所有成交按价格计算的金额。股市缩量通常指成交额或成交量低于前一时期，两者都只能说明交易活跃度变化。",
+        "example": "假设前一日市场成交1.5万亿元、次日成交1.35万亿元，次日成交额少10%。还要看涨跌家数，才能判断市场强弱是否普遍。"
+      },
+      "watch": "关注后续交易日的成交额、涨跌家数和强势板块表现能否互相印证。",
+      "caveat": "指数的涨跌取决于成分股和权重。成交额采用沪深京三市口径，不能直接视为流入或流出。",
+      "sources": [
+        {
+          "name": "新华财经｜A股收盘、板块表现及沪深京成交额",
+          "url": "https://www.cnfin.com/yw-lb/detail/20261215/4509236_1.html",
+          "verification": "full_text"
+        },
+        {
+          "name": "21世纪经济报道｜主要指数收盘，东方财富转载",
+          "url": "https://finance.eastmoney.com/a/202612153955707447.html",
+          "verification": "full_text",
+          "publishedAt": "2026-12-15T15:15:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "20261215-pboc-repo-results",
+      "category": "positive",
+      "markets": [
+        "A股"
+      ],
+      "topic": "货币政策",
+      "publishedAt": "2026-12-15T20:58:00+08:00",
+      "timeLabel": "12/15 当日操作，20:58新华财经复盘转载（北京时间）",
+      "title": "央行完成两项逆回购，全日公开市场净投放1625亿元",
+      "summary": "央行开展5000亿元六个月期买断式逆回购和4000亿元十四天期逆回购，计入隔夜操作和当日到期后净投放1625亿元，有助于缓解年末银行间资金压力。",
+      "highlights": [
+        "5000亿元六个月期买断式逆回购",
+        "4000亿元十四天期逆回购",
+        "净投放1625亿元"
+      ],
+      "analysis": "按新华财经口径，将5000亿元六个月期、4000亿元十四天期和1815亿元隔夜操作加总，再减去6000亿元买断式逆回购和3190亿元隔夜工具到期，净投放1625亿元。仅看六个月期则是净回笼1000亿元，十四天资金补充了更短期的需求。",
+      "knowledge": {
+        "term": "净投放",
+        "explanation": "净投放是央行在一定范围和时期内新提供的资金，减去同期到期收回的资金。先讲清所含品种和日期，才能比较不同数字。",
+        "example": "假设今天发放100亿元短期资金、收回70亿元到期资金，净投放就是30亿元。"
+      },
+      "watch": "关注银行间七天回购利率、未来到期规模和跨年资金供求。",
+      "caveat": "上述净额仅按列明的当日公开市场操作计算。银行体系获得流动性后，资金流向股市仍取决于机构决策。",
+      "sources": [
+        {
+          "name": "新华财经｜货币市场日报及公开市场净额，东方财富转载",
+          "url": "https://finance.eastmoney.com/a/202612153956015435.html",
+          "verification": "full_text",
+          "publishedAt": "2026-12-15T20:58:00+08:00"
+        },
+        {
+          "name": "观察者网｜两项实际操作与六个月期限净额，新浪财经转载",
+          "url": "https://finance.sina.com.cn/roll/2026-12-15/doc-inkeermt2146040.shtml",
+          "verification": "full_text",
+          "publishedAt": "2026-12-15T11:30:00+08:00"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-14",
+          "stage": "announcement",
+          "text": "央行预告次日开展六个月期和十四天期逆回购。",
+          "source": {
+            "name": "澎湃新闻｜央行12月14日的操作公告与到期口径",
+            "url": "https://m.thepaper.cn/newsDetail_forward_34696876",
+            "verification": "full_text"
+          },
+          "article": {
+            "date": "2026-12-14",
+            "id": "20261214-pboc-repo-plan"
+          }
+        },
+        {
+          "date": "2026-12-15",
+          "stage": "outcome",
+          "text": "新华财经报道两项操作已完成。包含隔夜工具和到期额的当日公开市场净投放为1625亿元。",
+          "source": {
+            "name": "新华财经｜货币市场日报及公开市场净额，东方财富转载",
+            "url": "https://finance.eastmoney.com/a/202612153956015435.html",
+            "verification": "full_text",
+            "publishedAt": "2026-12-15T20:58:00+08:00"
+          }
+        },
+        {
+          "stage": "watch",
+          "text": "观察跨年时段不同期限资金利率能否保持平稳。",
+          "source": {
+            "name": "新华财经｜货币市场日报及公开市场净额，东方财富转载",
+            "url": "https://finance.eastmoney.com/a/202612153956015435.html",
+            "verification": "full_text",
+            "publishedAt": "2026-12-15T20:58:00+08:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "20261215-oracle-cloud-results",
+      "category": "neutral",
+      "markets": [
+        "美股",
+        "A股"
+      ],
+      "topic": "AI产业",
+      "publishedAt": null,
+      "eventAt": "2026-12-14T16:15:02-05:00",
+      "timeLabel": "12/14 美股收盘后披露，SEC于美东16:15受理（北京12/15 05:15）",
+      "title": "甲骨文云收入增80%，季度自由现金流为负244亿美元",
+      "summary": "甲骨文季度云收入同比增80%，自由现金流却为负244亿美元，AI基建需求与资金压力同时受到市场关注。",
+      "highlights": [
+        "云收入同比增80%",
+        "自由现金流却为负244亿美元"
+      ],
+      "analysis": "甲骨文2027财年第二季度总收入约221亿美元，云收入约143亿美元。公司表示，部分数据中心提前交付，既拉高当季云收入，也使资本开支提前。公司重申全财年资本开支指引为900亿至950亿美元，这是管理层的支出预期。",
+      "knowledge": {
+        "term": "自由现金流",
+        "explanation": "常见口径是用经营活动产生的现金，减去购买和建设长期资产的资本开支。它能帮助判断做完必要投资后还剩多少现金。",
+        "example": "假设一家云公司经营赚到手的现金是60亿元，新买服务器和机房花了80亿元，自由现金流就是负20亿元。"
+      },
+      "watch": "观察后续季度回款、资本开支和融资成本能否与新增云收入匹配。",
+      "caveat": "SEC记录的是文件受理时间。公司报告中的财年指引和未来现金流目标尚未实现。其他AI供应商的订单和利润也需要分别核实。",
+      "sources": [
+        {
+          "name": "甲骨文投资者关系｜2027财年第二季度财报",
+          "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx",
+          "verification": "full_text"
+        },
+        {
+          "name": "美国证交会EDGAR｜甲骨文财报8-K受理记录",
+          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/0001193125-26-495937-index.htm",
+          "verification": "full_text"
+        },
+        {
+          "name": "Axios｜现金流与资本开支的当期报道",
+          "url": "https://www.axios.com/2026/12/15/oracle-ai-cash-cloud",
+          "verification": "full_text",
+          "publishedAt": "2026-12-15T12:15:06Z"
+        }
+      ]
+    },
+    {
+      "id": "20261215-cloudflare-ai-contract",
+      "category": "positive",
+      "markets": [
+        "美股"
+      ],
+      "topic": "AI产业",
+      "publishedAt": null,
+      "eventAt": "2026-12-14T16:21:14-05:00",
+      "timeLabel": "12/14 公司披露，SEC于美东16:21受理（北京12/15 05:21）",
+      "title": "Cloudflare披露七年协议，金额逾86亿美元",
+      "summary": "Cloudflare披露与一家未具名美国AI企业达成逾86亿美元的七年协议，给云和通用算力业务带来增收机会，兑现仍取决于按期交付。",
+      "highlights": [
+        "逾86亿美元的七年协议",
+        "兑现仍取决于按期交付"
+      ],
+      "analysis": "合同包含约79亿美元的CPU算力基础设施服务和额外的云服务承诺。Cloudflare预计为此增加约23亿美元资本开支，监管文件同时列出了延期交付折扣、服务抵扣与终止条件。",
+      "knowledge": {
+        "term": "合同金额与收入确认",
+        "aliases": [
+          "收入确认"
+        ],
+        "explanation": "合同金额通常表示客户在合同期限内承诺或预期支付的总额。收入确认按会计规则处理，常与服务实际提供的进度相关，收款时间还可能不同。",
+        "example": "假设客户签了一份三年共300万元的服务协议，每年服务相同且按时交付，公司可能每年确认100万元收入，即使签约时还没收到钱。"
+      },
+      "watch": "关注第一批算力交付进度、客户是否按计划验收，以及新增收入能否覆盖设备和运营成本。",
+      "caveat": "主要算力协议签于美东12月10日，本期报道的是美东12月14日新披露的条款。SEC受理记录不代表公司新闻稿的首发时间。多年合同总额不能作为当期营收。",
+      "sources": [
+        {
+          "name": "Cloudflare｜七年协议、交付计划和资本开支",
+          "url": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/",
+          "verification": "full_text"
+        },
+        {
+          "name": "美国证交会EDGAR｜Cloudflare 8-K合同条款",
+          "url": "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000063/cloud-20261210.htm",
+          "verification": "full_text"
+        },
+        {
+          "name": "美国证交会EDGAR｜Cloudflare 8-K受理记录",
+          "url": "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000063/0001477333-26-000063-index.htm",
+          "verification": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "20261215-g20-us-vietnam-india-trade",
+      "category": "neutral",
+      "markets": [
+        "A股",
+        "美股"
+      ],
+      "topic": "全球贸易",
+      "publishedAt": "2026-12-15T10:30:00Z",
+      "timeLabel": "迈阿密当地12/14发布联合声明。《时代》12/15 18:30报道（北京时间）",
+      "title": "美国与越南、印度分别确认贸易谈判取得实质进展",
+      "summary": "美国与越南、印度分别在G20期间确认贸易谈判取得实质进展，美国出口商或受益，亚洲供应链仍需等待最终税率和实施规则。",
+      "highlights": [
+        "贸易谈判取得实质进展",
+        "最终税率和实施规则"
+      ],
+      "analysis": "美国与越南的联合声明称，双方将履行各自国内程序，为贸易协定正式签署和生效作准备。美印关于临时协定的联合声明也列出相同的下一步。白宫另称，越南拟取消对几乎所有美国工业和农产品的关税，并列出商业飞机采购安排。",
+      "knowledge": {
+        "term": "市场准入",
+        "explanation": "市场准入指海外商品和服务能在什么条件下进入当地市场，条件可能包括关税、许可、配额、检测认证等。各国谈成的条款可以只覆盖特定行业或方向。",
+        "example": "假设一个国家把进口医疗器械的关税从10%降到5%，进口成本可能下降。如果认证程序仍很慢，厂商进入市场仍需要时间。"
+      },
+      "watch": "关注两项协定的正式文本、签署和生效时间，尤其是美国对进口商品适用的税率与原产地规则。",
+      "caveat": "联合声明记录的是谈判进展，白宫简报中的准入条款仍需按正式文本和执行文件确认。谈判和商业采购安排的推进也不等同于产品已经交付。",
+      "sources": [
+        {
+          "name": "美国白宫｜美越联合声明与后续签署程序",
+          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-an-agreement-between-the-united-states-of-america-and-the-socialist-republic-of-viet-nam-on-reciprocal-fair-and-balanced-trade/",
+          "verification": "full_text"
+        },
+        {
+          "name": "美国贸易代表办公室｜美印临时协定谈判联合声明",
+          "url": "https://ustr.gov/sites/default/files/files/Press/Releases/2026/JS%20on%20Interim%20BTA%2012.14.2026.pdf",
+          "verification": "full_text"
+        },
+        {
+          "name": "美国白宫｜越南市场准入与商业安排简报",
+          "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/",
+          "verification": "full_text"
+        },
+        {
+          "name": "《时代》｜美越同期报道与美国侧税率缺口",
+          "url": "https://time.com/article/2026/12/15/us-vietnam-trade-deal-hanoi-trump-tower-real-estate/",
+          "verification": "full_text",
+          "publishedAt": "2026-12-15T10:30:00Z"
+        }
+      ]
+    },
+    {
+      "id": "20261215-g20-china-growth-remarks",
+      "category": "neutral",
+      "markets": [
+        "A股",
+        "美股"
+      ],
+      "topic": "国际经贸",
+      "publishedAt": "2026-12-15T07:03:00+08:00",
+      "timeLabel": "12/14 迈阿密峰会第一阶段发言。北京12/15 07:03外交部发布全文",
+      "title": "中方在G20首阶段提出维护供应链、支持多边贸易",
+      "summary": "中方在G20首阶段提出加强宏观政策协调、维护供应链畅通并支持多边贸易，为出口企业提供政策方向线索，具体变化仍要看后续安排。",
+      "highlights": [
+        "加强宏观政策协调",
+        "维护供应链畅通",
+        "具体变化仍要看后续安排"
+      ],
+      "analysis": "贸易商和制造企业需要根据关税、许可和运输风险确定采购地和成本。政策表态能帮助投资者识别未来可能协商的议题，企业需要看到具体的采购、规则或执行文件，才有依据调整成本和利润预期。",
+      "knowledge": {
+        "term": "全球供应链",
+        "aliases": [
+          "供应链"
+        ],
+        "explanation": "全球供应链是不同国家的企业提供原材料、生产零件、组装并交付同一商品所形成的网络。一个环节受阻，其他环节的工期和成本也会受影响。",
+        "example": "假设车企在甲国组装汽车，但从乙国购买电池。乙国电池通关延迟，甲国的工厂即使有足够工人也可能减产。"
+      },
+      "watch": "关注峰会正式文件、中美会谈通报及后续有没有可执行的通关、投资或关税安排。",
+      "caveat": "本条以中方公布的讲话全文为准。峰会当日会谈安排和后续政策结果分别核实，本期不将日程视为结果。",
+      "sources": [
+        {
+          "name": "中国外交部｜迈阿密G20第一阶段讲话全文",
+          "url": "https://www.mfa.gov.cn/web/wjb_673085/zzjg_673183/xws_674681/xgxw_674683/202612/t20261215_12079882.shtml",
+          "verification": "full_text",
+          "publishedAt": "2026-12-15T07:03:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "20261215-astrazeneca-rhythm-agreement",
+      "category": "positive",
+      "markets": [
+        "美股"
+      ],
+      "topic": "医药并购",
+      "publishedAt": null,
+      "eventAt": "2026-12-15T06:01:04-05:00",
+      "timeLabel": "12/15 公司公告。SEC于美东06:01受理披露（北京19:01）",
+      "title": "阿斯利康签约收购Rhythm，基础股权对价约101亿美元",
+      "summary": "阿斯利康签约以每股128美元现金加有条件的额外付款收购Rhythm，为目标公司的股东提供溢价预期，也让市场重新评估罕见肥胖药物资产。",
+      "highlights": [
+        "每股128美元现金",
+        "有条件的额外付款",
+        "罕见肥胖药物资产"
+      ],
+      "analysis": "约101亿美元是现金基础股权对价，每股最多额外14美元，取决于特定监管里程碑。每股128美元较公司选取的11月3日收盘价高约48%。双方董事会已批准交易，公司预期2027年上半年完成，仍须取得Rhythm股东同意及相关监管批准。",
+      "knowledge": {
+        "term": "或有价值权",
+        "aliases": [
+          "CVR"
+        ],
+        "explanation": "并购交易中的或有价值权让原股东有机会在合同约定的条件达成后再拿一笔钱。金额、期限和触发事件应看正式条款。",
+        "example": "假设买家在交割时支付每股100元，如果一款新药在期限内获批，再支付每股10元。没有达到条件时，这10元就拿不到。"
+      },
+      "watch": "关注Rhythm股东投票、监管批准和每股14美元对应的药品监管里程碑。",
+      "caveat": "SEC时间是受理记录。交易协议已经签署，基础对价仍取决于交割，额外每股14美元也取决于相关条件。利好判断主要面向目标资产。",
+      "sources": [
+        {
+          "name": "阿斯利康｜签署收购协议、价格和交割条件",
+          "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-to-acquire-rhythm-pharmaceuticals.html",
+          "verification": "full_text"
+        },
+        {
+          "name": "美国证交会EDGAR｜Rhythm的8-K受理记录",
+          "url": "https://www.sec.gov/Archives/edgar/data/1649904/000110465926137100/0001104659-26-137100-index.htm",
+          "verification": "full_text"
+        },
+        {
+          "name": "Rhythm和阿斯利康｜联合公告，SEC 8-K附件",
+          "url": "https://www.sec.gov/Archives/edgar/data/1649904/000110465926137100/tm2631842d1_ex99-1.htm",
+          "verification": "full_text"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-13",
+          "stage": "background",
+          "text": "路透转述《金融时报》关于可能以约100亿美元达成交易的报道，金额仍为媒体口径。",
+          "source": {
+            "name": "路透社｜转述《金融时报》的谈判报道，MarketScreener转载",
+            "url": "https://www.marketscreener.com/news/astrazeneca-nears-deal-to-buy-rare-disease-biotech-rhythm-for-10-billion-ft-reports-ce7850d9da8bf121",
+            "verification": "full_text"
+          },
+          "article": {
+            "date": "2026-12-13",
+            "id": "20261213-astrazeneca-rhythm-deal-report"
+          }
+        },
+        {
+          "date": "2026-12-15",
+          "stage": "announcement",
+          "text": "双方公布已签署收购协议，现金基础对价为每股128美元，另有最多14美元的条件付款。",
+          "source": {
+            "name": "阿斯利康｜签署收购协议、价格和交割条件",
+            "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-to-acquire-rhythm-pharmaceuticals.html",
+            "verification": "full_text"
+          }
+        },
+        {
+          "stage": "watch",
+          "text": "待股东表决、监管批准、正式交割及附加付款条件是否达成。",
+          "source": {
+            "name": "阿斯利康｜签署收购协议、价格和交割条件",
+            "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-to-acquire-rhythm-pharmaceuticals.html",
+            "verification": "full_text"
+          }
+        }
+      ]
+    }
+  ]
+}
