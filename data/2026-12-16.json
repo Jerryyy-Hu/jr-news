@@ -1,0 +1,462 @@
+{
+  "date": "2026-12-16",
+  "windowStart": "2026-12-15T22:00:00+08:00",
+  "windowEnd": "2026-12-16T22:00:00+08:00",
+  "backfilled": false,
+  "outlook": "隔夜美股继续走弱，A股创业板上涨但多数个股下跌，美国零售销售环比持平，整体市场情绪偏谨慎。",
+  "coverageNote": "本期覆盖北京时间12月15日22:00之后至12月16日22:00。A股使用12月16日常规收盘。美东为冬令时，美股使用美东12月15日常规收盘，美东12月16日常规开盘在北京时间22:30。美国零售销售为初值。中美芯片合作的具体许可和交付仍待核实，美国四州的案件已提交诉状和初步禁令申请。",
+  "featuredArticleIds": [
+    "20261216-us-november-retail-sales",
+    "20261216-g20-china-us-chip-talks",
+    "20261216-us-tuesday-close"
+  ],
+  "items": [
+    {
+      "id": "20261216-us-november-retail-sales",
+      "category": "neutral",
+      "markets": [
+        "美股",
+        "A股"
+      ],
+      "topic": "美国消费",
+      "publishedAt": "2026-12-16T21:30:00+08:00",
+      "timeLabel": "12/16 美东08:30发布，北京21:30有同期快讯",
+      "title": "美国11月零售销售环比持平，剔除加油站后增0.5%",
+      "summary": "美国11月零售和餐饮销售额环比持平，但剔除加油站后增长0.5%，消费板块能否获得支撑仍取决于不同品类的表现。",
+      "highlights": [
+        "环比持平",
+        "剔除加油站后增长0.5%"
+      ],
+      "analysis": "美国普查局公布的名义零售销售额初值约为7487亿美元，同比上升6.2%，并将10月环比增幅从0.2%修订为0.3%。剔除加油站后仍有增长，说明总数受部分品类拖累。对企业而言，售价、销量和成本会共同影响财报中能留下的利润。",
+      "knowledge": {
+        "term": "名义零售销售额",
+        "aliases": [
+          "名义零售额"
+        ],
+        "explanation": "名义零售销售额按付出的金额统计，商品价格和购买数量都会改变它。美国这份月报调整了季节和节假日等因素，金额仍未扣除价格变化。",
+        "example": "假设一家商店连续两个月都卖出100件商品，单价从10元涨到11元，名义销售额上涨10%，件数则保持在100件。"
+      },
+      "watch": "关注下个月数据和本月修订，以及扣除价格波动后，美国消费者购买的实际商品和服务是否增加。",
+      "caveat": "11月数据是初值。环比整体持平是季调金额口径，单月品类变化也可能受节日购物提前或延后影响。",
+      "sources": [
+        {
+          "name": "美国普查局｜11月零售与餐饮销售初值和10月修订",
+          "url": "https://www.census.gov/retail/sales.html",
+          "verification": "full_text"
+        },
+        {
+          "name": "美联社｜当期数据及剔除加油站的分项",
+          "url": "https://apnews.com/article/retail-sales-economy-inflation-0af8eb936993c334f83d380ce24efb1c",
+          "verification": "full_text",
+          "publishedAt": "2026-12-16T13:37:27Z"
+        },
+        {
+          "name": "财联社｜21:30快讯及分项",
+          "url": "https://m.cls.cn/telegraph?id=1271691",
+          "verification": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "20261216-g20-china-us-chip-talks",
+      "category": "positive",
+      "markets": [
+        "A股",
+        "美股"
+      ],
+      "topic": "科技与贸易",
+      "publishedAt": "2026-12-16T12:41:00+08:00",
+      "timeLabel": "美东12/15晚会晤，北京12/16 12:41外交部发布通报",
+      "title": "中方通报中美元首谈及芯片出口与合作",
+      "summary": "中国外交部通报称美国总统表示愿向中国出口更多芯片，双方同意开展芯片合作，相关公司或受情绪提振，实质影响仍取决于规则与许可。",
+      "highlights": [
+        "愿向中国出口更多芯片",
+        "同意开展芯片合作",
+        "仍取决于规则与许可"
+      ],
+      "analysis": "这是中方公布的会晤通报。若后续正式规则允许更多产品对华销售，部分美国厂商可能扩大可服务市场，中国采购方也可能获得更多选择。产品型号、买家范围、实际订单与交付是需要分别核实的环节。",
+      "knowledge": {
+        "term": "出口许可证",
+        "aliases": [
+          "出口许可"
+        ],
+        "explanation": "一些产品出口前须获主管机关批准，发不发许可证可以取决于产品性能、客户所在地或最终用途。合作表态之后，企业仍需核对适用规定。",
+        "example": "假设某款芯片需要许可证，采购方与卖方即使谈好了价格，还要等许可获批并确认交付条件，才知道能否发货。"
+      },
+      "watch": "关注美方主管部门发布的规则和许可证范围，以及企业是否确认新订单、型号与实际交付安排。",
+      "caveat": "已核实的是会晤及中方通报。通报没有公布具体型号、许可变动、生效日或新增订单，利好判断限于相关企业的预期。",
+      "sources": [
+        {
+          "name": "中国外交部｜中美元首晚宴会晤通报",
+          "url": "https://www.mfa.gov.cn/wjb_673085/zzjg_673183/xws_674681/xgxw_674683/202612/t20261216_12080788.shtml",
+          "verification": "full_text",
+          "publishedAt": "2026-12-16T12:41:00+08:00"
+        },
+        {
+          "name": "美联社｜会晤及芯片表态的同期报道",
+          "url": "https://apnews.com/article/g20-trump-xi-china-chips-lutnick-6a3237aa5d5662e831e13795d972e7eb",
+          "verification": "full_text",
+          "publishedAt": "2026-12-16T12:42:51Z"
+        },
+        {
+          "name": "中国外交部｜12月16日例行记者会",
+          "url": "https://www.fmprc.gov.cn/fyrbt_673021/202612/t20261216_12081031.shtml",
+          "verification": "full_text"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-15",
+          "stage": "background",
+          "text": "外交部发布G20首阶段讲话，议题包括供应链畅通和贸易合作。",
+          "source": {
+            "name": "中国外交部｜G20首阶段讲话全文",
+            "url": "https://www.mfa.gov.cn/web/wjb_673085/zzjg_673183/xws_674681/xgxw_674683/202612/t20261215_12079882.shtml",
+            "verification": "full_text"
+          },
+          "article": {
+            "date": "2026-12-15",
+            "id": "20261215-g20-china-growth-remarks"
+          }
+        },
+        {
+          "date": "2026-12-16",
+          "stage": "announcement",
+          "text": "中方发布北京时间当日的晚宴通报，披露关于芯片出口意愿与合作的表态。",
+          "source": {
+            "name": "中国外交部｜中美元首晚宴会晤通报",
+            "url": "https://www.mfa.gov.cn/wjb_673085/zzjg_673183/xws_674681/xgxw_674683/202612/t20261216_12080788.shtml",
+            "verification": "full_text",
+            "publishedAt": "2026-12-16T12:41:00+08:00"
+          }
+        },
+        {
+          "stage": "watch",
+          "text": "等待公布具体许可范围及后续执行信息。",
+          "source": {
+            "name": "中国外交部｜中美元首晚宴会晤通报",
+            "url": "https://www.mfa.gov.cn/wjb_673085/zzjg_673183/xws_674681/xgxw_674683/202612/t20261216_12080788.shtml",
+            "verification": "full_text",
+            "publishedAt": "2026-12-16T12:41:00+08:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "20261216-us-tuesday-close",
+      "category": "negative",
+      "markets": [
+        "美股",
+        "A股"
+      ],
+      "topic": "美股行情",
+      "publishedAt": null,
+      "eventAt": "2026-12-15T16:00:00-05:00",
+      "timeLabel": "美东12/15 16:00常规收盘，北京12/16 05:00",
+      "title": "美股三大指数再跌，标普500收跌1.3%",
+      "summary": "美股三大指数周二收跌，标普500跌1.3%、道指跌1.6%、纳指跌0.9%，若回落延续，全球成长股的风险偏好可能承压。",
+      "highlights": [
+        "标普500跌1.3%",
+        "道指跌1.6%",
+        "纳指跌0.9%"
+      ],
+      "analysis": "大型科技股走势仍不稳定，美联社报道投资者关注人工智能投入能否带来利润，也担心通胀和利率。指数能概括一篮子股票的走势，跨市场情绪还要结合各自的盈利和政策看。",
+      "knowledge": {
+        "term": "风险偏好",
+        "explanation": "风险偏好描述投资者愿意为争取回报承担多大波动和损失风险。偏好下降时，部分资金可能减持波动较大的股票或提高现金仓位。",
+        "example": "假设投资人原来愿意把一半资金放进波动较大的成长股，后来只愿意放三成，即使公司没发布新消息，卖盘也可能增加。"
+      },
+      "watch": "关注下一常规交易日回落是否扩散到更多行业，以及上涨个股能否增加。",
+      "caveat": "涨跌幅为美东12月15日常规收盘。本期截止时美东12月16日常规交易尚未开始，指数回落也无法单独证明某一条消息主导了市场。",
+      "sources": [
+        {
+          "name": "美联社｜12月15日美股主要指数常规收盘",
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-37b550b57015b933455a6c8c7a94d4cc",
+          "verification": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "20261216-china-a-shares-close",
+      "category": "neutral",
+      "markets": [
+        "A股"
+      ],
+      "topic": "A股行情",
+      "publishedAt": "2026-12-16T15:34:00+08:00",
+      "eventAt": "2026-12-16T15:00:00+08:00",
+      "timeLabel": "12/16 15:00常规收盘，15:34新华财经收评转载（北京时间）",
+      "title": "A股冲高回落，创业板涨1.29%，超3900股下跌",
+      "summary": "沪指跌0.15%、创业板指涨1.29%，光通信和机器人板块活跃但超3900股下跌，反弹仍集中在少数方向。",
+      "highlights": [
+        "创业板指涨1.29%",
+        "超3900股下跌",
+        "反弹仍集中在少数方向"
+      ],
+      "analysis": "深证成指上涨0.32%，沪深京三市成交约1.41万亿元，较上个交易日增加约502亿元。部分权重股走强可以抬高指数，即使多数个股下跌，所以要同时看指数和市场广度。",
+      "knowledge": {
+        "term": "市场广度",
+        "aliases": [
+          "市场宽度"
+        ],
+        "explanation": "市场广度描述有多少只股票与指数同向变化，常用上涨和下跌家数衡量。它能帮助判断涨势集中在少数股票，还是有更多股票一起上涨。",
+        "example": "假设5只大公司股票上涨、另外95只股票下跌，按市值加权的指数仍可能收涨，但市场广度显示多数股票表现偏弱。"
+      },
+      "watch": "关注后续上涨家数是否回升、板块强势能否延续，以及成交活跃是否扩散到更多行业。",
+      "caveat": "涨跌家数与三市成交额采用新华财经收评的统计口径，指数涨幅、个股涨跌家数和成交额分别衡量不同现象。",
+      "sources": [
+        {
+          "name": "新华财经｜指数收盘、成交额和个股表现，新浪财经转载",
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-16/doc-inkeimhs7958114.shtml",
+          "verification": "full_text",
+          "publishedAt": "2026-12-16T15:34:00+08:00"
+        },
+        {
+          "name": "澎湃新闻｜三大指数收盘及行业，东方财富转载",
+          "url": "https://finance.eastmoney.com/a/202612163956839050.html",
+          "verification": "full_text",
+          "publishedAt": "2026-12-16T15:27:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "20261216-fed-williams-policy-outlook",
+      "category": "negative",
+      "markets": [
+        "美股",
+        "A股"
+      ],
+      "topic": "美联储与利率",
+      "publishedAt": "2026-12-15T13:16:00-05:00",
+      "timeLabel": "美东12/15纽约联储主席讲话，北京12/16 02:16路透转载页面刊载",
+      "title": "纽约联储主席称2027年可能还需收紧政策",
+      "summary": "纽约联储主席威廉姆斯认为2027年可能还需收紧货币政策，若市场上调利率预期，高估值成长股可能继续承压。",
+      "highlights": [
+        "2027年可能还需收紧货币政策",
+        "高估值成长股可能继续承压"
+      ],
+      "analysis": "威廉姆斯称基础通胀仍偏高，预计通胀可能到2029年才达到2%目标。这是他基于当前数据的个人展望。较高的利率会提高新借款成本，也可能减少投资者愿意为远期利润支付的价格。",
+      "knowledge": {
+        "term": "紧缩货币政策",
+        "aliases": [
+          "收紧货币政策"
+        ],
+        "explanation": "央行可以通过提高政策利率等手段压低需求和缓和价格压力。借款通常会变贵，企业投资和居民大额消费往往会受影响。",
+        "example": "假设一家企业借1000万元建厂，借款利率从4%升到5%，按简单年息估算，每年利息多10万元，企业可能推迟回报偏低的项目。"
+      },
+      "watch": "关注后续通胀与就业数据，以及联邦公开市场委员会的会议决议和表态。",
+      "caveat": "这次讲话披露的是威廉姆斯的政策假设与通胀预测。后续利率水平仍需依据委员会决议确认。",
+      "sources": [
+        {
+          "name": "纽约联储｜威廉姆斯关于经济与政策展望的讲话全文",
+          "url": "https://www.newyorkfed.org/newsevents/speeches/2026/wil261215",
+          "verification": "full_text"
+        },
+        {
+          "name": "路透社｜同期讲话报道，StreetInsider转载",
+          "url": "https://www.streetinsider.com/Reuters/Feds%2BWilliams%2Bsays%2Bsome%2Bfurther%2Btightening%2Bof%2BUS%2Bmonetary%2Bpolicy%2Blikely/27478186.html",
+          "verification": "full_text",
+          "publishedAt": "2026-12-15T13:16:00-05:00"
+        }
+      ]
+    },
+    {
+      "id": "20261216-us-states-ai-lawsuit",
+      "category": "negative",
+      "markets": [
+        "美股",
+        "A股"
+      ],
+      "topic": "AI合规",
+      "publishedAt": "2026-12-16T13:14:51Z",
+      "timeLabel": "12/16 四州宣布提诉，美联社于北京时间21:14报道",
+      "title": "美国四州起诉多家AI企业，并申请初步禁令",
+      "summary": "美国四州起诉多家中美AI企业，并对部分美国被告申请初步禁令，相关公司可能面临更高的测试成本和产品延期风险。",
+      "highlights": [
+        "美国四州起诉",
+        "对部分美国被告申请初步禁令",
+        "产品延期风险"
+      ],
+      "analysis": "罗得岛州检察长办公室公布的起诉范围包括谷歌、Meta、OpenAI、阿里巴巴及其他中美公司。同步提出的初步禁令申请仅针对OpenAI、Anthropic、谷歌、SpaceX和Meta，要求这些公司在满足安全条件前暂停训练和发布新的高风险模型。",
+      "knowledge": {
+        "term": "初步禁令",
+        "explanation": "初步禁令是法院在案件最终判决前可能采取的临时命令，用于限制或要求当事方的某些行为。申请人提出请求后，法院还要审查是否签发。",
+        "example": "假设监管机构申请暂缓一款产品上线，公司是否必须暂停，以及暂停多久，要看法院有没有批准和批准了哪些要求。"
+      },
+      "watch": "关注法院对初步禁令申请的处理、企业回应，以及安全测试和发布安排是否发生变化。",
+      "caveat": "截至本期核对，官方公告确认了起诉和禁令申请。临时措施是否获准及最终责任须由法院认定，相关请求亦聚焦新的高风险模型。",
+      "sources": [
+        {
+          "name": "罗得岛州检察长办公室｜起诉名单及初步禁令申请范围",
+          "url": "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent",
+          "verification": "full_text"
+        },
+        {
+          "name": "美联社｜美国四州提诉的报道",
+          "url": "https://apnews.com/article/artificial-intelligence-lawsuit-states-highrisk-c04a27399f3094ae1889776549b9e252",
+          "verification": "full_text",
+          "publishedAt": "2026-12-16T13:14:51Z"
+        }
+      ]
+    },
+    {
+      "id": "20261216-china-ten-year-yield",
+      "category": "neutral",
+      "markets": [
+        "A股"
+      ],
+      "topic": "利率与流动性",
+      "publishedAt": "2026-12-16T15:35:00+08:00",
+      "timeLabel": "12/16 早盘与午后报价，15:35新华财经债市日报转载（北京时间）",
+      "title": "10年期国债活跃券收益率早盘触及1.485%，午后回到1.495%",
+      "summary": "中国10年期国债活跃券收益率早盘触及1.485%后回升到1.495%附近，股市仍需观察低利率预期能否持续。",
+      "highlights": [
+        "早盘触及1.485%",
+        "回升到1.495%附近"
+      ],
+      "analysis": "两组数字来自同一只活跃券在不同时段的报价，显示长债价格早强后回落。同日，央行隔夜逆回购操作利率维持1.25%，新作535亿元并有1815亿元到期，按该口径净回笼1280亿元。长端利率和银行间短期资金利率反映不同期限的供求。",
+      "knowledge": {
+        "term": "国债收益率",
+        "aliases": [
+          "债券收益率"
+        ],
+        "explanation": "国债收益率可理解为按当前价格买入并持有到期所对应的年化回报率。未来付息和还本金额确定时，债券价格上涨，同一笔现金流相对于买入价的回报率通常就会下降。",
+        "example": "假设两张债券都一年后还你100元，今天一张卖98元、另一张卖99元，买价较低的一张到期回报率较高。"
+      },
+      "watch": "关注长债收益率是否反复回升，以及月底银行间资金成本和央行公开市场操作。",
+      "caveat": "1.485%和1.495%分别是同一只10年期国债活跃券的早盘报价与午后发稿时的报价，使用盘中口径。国债收益率的变动也可能反映多种市场预期。",
+      "sources": [
+        {
+          "name": "新华财经｜早盘10年期国债活跃券报价",
+          "url": "https://www.cnfin.com/yw-lb/detail/20261216/4509736_1.html",
+          "verification": "full_text"
+        },
+        {
+          "name": "新华财经｜午后报价与隔夜资金净回笼，东方财富转载",
+          "url": "https://finance.eastmoney.com/a/202612163956841992.html",
+          "verification": "full_text",
+          "publishedAt": "2026-12-16T15:35:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "20261216-uk-november-cpi",
+      "category": "neutral",
+      "markets": [
+        "美股"
+      ],
+      "topic": "英国通胀",
+      "publishedAt": "2026-12-16T07:00:00Z",
+      "timeLabel": "12/16 英国时间07:00公布（北京时间15:00）",
+      "title": "英国11月CPI同比仍为3.6%，服务通胀维持3.7%",
+      "summary": "英国11月CPI同比维持3.6%、服务价格同比上涨3.7%，当地利率预期仍可能牵动英镑与全球债券市场。",
+      "highlights": [
+        "同比维持3.6%",
+        "服务价格同比上涨3.7%"
+      ],
+      "analysis": "整体CPI环比下降0.3%，同期核心CPI同比维持2.8%。汽油价格回落与服务价格仍较高可以同时发生，投资者因而会观察英国央行更重视哪部分数据，并据此调整对利率和汇率的预期。",
+      "knowledge": {
+        "term": "服务通胀",
+        "explanation": "服务通胀衡量教育、理发、住宿等服务价格的变动。服务经常依赖人力，因此工资、房租和需求变化都可能影响服务价格。",
+        "example": "假设汽油便宜了，但理发、住宿和托儿费变贵，整体通胀可能缓和，服务价格却仍在上升。"
+      },
+      "watch": "关注英国央行下一次政策决议、后续工资和服务价格，以及英镑和英债收益率的反应。",
+      "caveat": "英国CPI与包含自住房成本的CPIH使用不同口径。本条以CPI为主，市场影响取决于数据与投资者原有预期的差异。",
+      "sources": [
+        {
+          "name": "英国国家统计局｜11月CPI与分项",
+          "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2026",
+          "verification": "full_text",
+          "publishedAt": "2026-12-16T07:00:00Z"
+        },
+        {
+          "name": "路透社｜核心CPI和服务价格，泛欧交易所转载",
+          "url": "https://live.euronext.com/en/financial-news/uk-inflation-sticks-36-ahead-expected-boe-rate-hike",
+          "verification": "full_text"
+        },
+        {
+          "name": "美联社｜英国通胀报告及利率背景",
+          "url": "https://apnews.com/article/d72c49d63bb40a48406bb1b70734efc2",
+          "verification": "full_text",
+          "publishedAt": "2026-12-16T12:15:56Z"
+        }
+      ]
+    },
+    {
+      "id": "20261216-japan-november-trade-deficit",
+      "category": "neutral",
+      "markets": [
+        "A股",
+        "美股"
+      ],
+      "topic": "日本贸易",
+      "publishedAt": "2026-12-16T04:07:30Z",
+      "timeLabel": "12/16 日本财务省公布11月初值，美联社于北京时间12:07报道",
+      "title": "日本11月进口增27.5%，录得约1.22万亿日元贸易逆差",
+      "summary": "日本11月出口同比增11.5%、进口增27.5%，贸易逆差约1.22万亿日元，能源进口成本可能继续影响亚洲制造业和汇率预期。",
+      "highlights": [
+        "进口增27.5%",
+        "贸易逆差约1.22万亿日元"
+      ],
+      "analysis": "按日本财务省初值，11月货物进口约12.05万亿日元，出口约10.83万亿日元。美联社指出，能源进口成本上升是进口额扩张的因素之一。对亚洲制造企业而言，能源费用和汇率会共同改变以本币计算的采购成本。",
+      "knowledge": {
+        "term": "贸易逆差",
+        "explanation": "当一个经济体在一段时间内进口的货物金额高于出口额，就产生货物贸易逆差。进口单价上涨时，即使购买数量没有增加，逆差也可能扩大。",
+        "example": "假设一地出口100亿元、进口120亿元，贸易逆差为20亿元；若进口数量不变、因价格上涨进口额变成130亿元，逆差会扩大到30亿元。"
+      },
+      "watch": "关注日本后续能源进口金额、日元走势和出口订单，以及它们是否改变区域企业的成本与盈利预期。",
+      "caveat": "这是货物贸易的日元计价初值，金额变化会受到价格、汇率、数量与基数等因素影响。",
+      "sources": [
+        {
+          "name": "日本财务省海关｜11月贸易统计初值PDF",
+          "url": "https://www.customs.go.jp/toukei/shinbun/trade-st_e/2026/2026114e.pdf",
+          "verification": "full_text"
+        },
+        {
+          "name": "美联社｜日本11月贸易与能源进口成本",
+          "url": "https://apnews.com/article/67f81b31d8ed5e7bbba6def592870ba9",
+          "verification": "full_text",
+          "publishedAt": "2026-12-16T04:07:30Z"
+        }
+      ]
+    },
+    {
+      "id": "20261216-g20-canada-brazil-mexico",
+      "category": "neutral",
+      "markets": [
+        "A股",
+        "美股"
+      ],
+      "topic": "关键矿产与贸易",
+      "publishedAt": "2026-12-16T15:38:13+08:00",
+      "timeLabel": "美东12/15峰会期间宣布，北京12/16 15:38新华社发布报道",
+      "title": "巴西、加拿大和墨西哥宣布启动关键矿产等领域合作",
+      "summary": "巴西、加拿大和墨西哥启动三边合作框架，提出深化关键矿产和投资合作，未来可能影响电池与制造企业的采购布局。",
+      "highlights": [
+        "启动三边合作框架",
+        "关键矿产和投资合作"
+      ],
+      "analysis": "三国公开文件提出加强矿产供应链、贸易和投资合作，并探索可实施的项目。若出现新的矿山投资、加工能力或长期采购协议，全球企业将多一些选择，现阶段能核实的是合作框架及方向。",
+      "knowledge": {
+        "term": "关键矿产",
+        "explanation": "关键矿产通常指对特定行业或国家经济很重要、供应又可能受限的矿产。不同地区的名单会有差异，企业也要看提炼和加工环节是否集中。",
+        "example": "假设电池厂只从一个国家买加工过的石墨，新供应商要先满足质量要求并稳定交货，之后工厂才真正多了一个采购渠道。"
+      },
+      "watch": "关注明确的项目、融资、采购合同与生产能力，以及行业是否给出可核实的投产日期。",
+      "caveat": "三方宣布的是合作框架。现有声明尚未给出可确认的具体项目支出、产量或优惠税率。",
+      "sources": [
+        {
+          "name": "加拿大总理办公室｜加巴墨领导人联合声明",
+          "url": "https://www.pm.gc.ca/en/news/statements/2026/12/15/statement-prime-minister-carney-president-lula-and-president-sheinbaum",
+          "verification": "full_text"
+        },
+        {
+          "name": "新华社｜三国在G20期间公布合作框架",
+          "url": "https://www1.xinhuanet.com/20261216/163fe49d01a24445950a06ab00707020/c.html",
+          "verification": "full_text",
+          "publishedAt": "2026-12-16T15:38:13+08:00"
+        }
+      ]
+    }
+  ]
+}
