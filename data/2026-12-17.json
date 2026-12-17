@@ -1,0 +1,420 @@
+{
+  "date": "2026-12-17",
+  "windowStart": "2026-12-16T22:00:00+08:00",
+  "windowEnd": "2026-12-17T22:00:00+08:00",
+  "backfilled": false,
+  "outlook": "隔夜美股在科技股带动下反弹，A股缩量分化，欧洲央行加息让利率压力继续影响市场情绪。",
+  "coverageNote": "本期覆盖北京时间12月16日22:00之后至12月17日22:00。A股采用12月17日常规收盘。美东处于冬令时，12月17日美股常规交易于北京时间22:30开盘，本期行情采用美东12月16日收盘。中美延期安排和AI融资据截至截稿时可核查的阶段表述，欧洲央行公布日和新利率生效日分别列明。",
+  "featuredArticleIds": [
+    "20261217-ecb-december-rate-hike",
+    "20261217-us-wednesday-close",
+    "20261217-mofcom-us-truce-extension-talks"
+  ],
+  "items": [
+    {
+      "id": "20261217-ecb-december-rate-hike",
+      "category": "negative",
+      "markets": [
+        "美股",
+        "A股"
+      ],
+      "topic": "欧洲央行",
+      "publishedAt": "2026-12-17T13:17:19Z",
+      "timeLabel": "12/17 欧洲央行公布决议，美联社于北京时间21:17报道",
+      "title": "欧洲央行决定加息25个基点，存款利率将升至2.75%",
+      "summary": "欧洲央行决定加息25个基点，存款便利利率自12月23日起升至2.75%，欧洲融资成本和全球资产估值可能承压。",
+      "highlights": [
+        "加息25个基点",
+        "自12月23日起升至2.75%"
+      ],
+      "analysis": "欧洲央行认为能源价格冲击比此前估计的更持久，可能扩大通胀压力。工作人员预计欧元区总体通胀在2026年和2027年均平均为3.1%。融资条件变紧时，企业可能推迟投资，高估值资产也可能因预期利率上升而波动。",
+      "knowledge": {
+        "term": "存款便利利率",
+        "explanation": "这是符合条件的商业银行把资金隔夜存放在欧洲央行时适用的利率。它会影响银行间短期资金价格，并逐步影响贷款和债券利率。",
+        "example": "假设某家银行可以按年化2.75%把闲钱隔夜存放在央行，它可能要求向其他机构短期出借资金时获得相近或更高的回报。"
+      },
+      "watch": "关注欧元区能源和服务价格、银行融资条件，以及欧洲央行后续是否调整利率。",
+      "caveat": "12月17日为决议公布日，新的利率安排自12月23日生效。通胀数字是工作人员预测，全球市场反应还取决于投资者此前的预期。",
+      "sources": [
+        {
+          "name": "欧洲中央银行｜12月利率决议、实施日期和预测摘要",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+          "verification": "full_text"
+        },
+        {
+          "name": "美联社｜21:17同期报道检索摘要",
+          "url": "https://apnews.com/article/59351b1c2d7fcb6d5c946516bd9c9164",
+          "verification": "search_excerpt",
+          "publishedAt": "2026-12-17T13:17:19Z"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-17",
+          "stage": "announcement",
+          "text": "欧洲央行公布三项关键利率均提高25个基点的决定。",
+          "source": {
+            "name": "欧洲中央银行｜12月利率决议、实施日期和预测摘要",
+            "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+            "verification": "full_text"
+          }
+        },
+        {
+          "date": "2026-12-23",
+          "stage": "scheduled",
+          "text": "根据决议，存款便利利率2.75%与另外两项新利率计划自当天起适用。",
+          "source": {
+            "name": "欧洲中央银行｜12月利率决议、实施日期和预测摘要",
+            "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+            "verification": "full_text"
+          }
+        },
+        {
+          "stage": "watch",
+          "text": "观察实际生效后的银行间利率和融资价格。",
+          "source": {
+            "name": "欧洲中央银行｜12月利率决议、实施日期和预测摘要",
+            "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+            "verification": "full_text"
+          }
+        }
+      ]
+    },
+    {
+      "id": "20261217-us-wednesday-close",
+      "category": "positive",
+      "markets": [
+        "美股",
+        "A股"
+      ],
+      "topic": "美股行情",
+      "publishedAt": null,
+      "eventAt": "2026-12-16T16:00:00-05:00",
+      "timeLabel": "美东12/16 16:00常规收盘，北京12/17 05:00",
+      "title": "美股反弹，标普500涨约1.2%、纳指涨约1.5%",
+      "summary": "美股周三反弹，标普500涨约1.2%、纳指涨约1.5%，AI相关股票走强有望带动全球科技板块情绪。",
+      "highlights": [
+        "标普500涨约1.2%",
+        "纳指涨约1.5%",
+        "AI相关股票走强"
+      ],
+      "analysis": "道指同日上涨约0.4%。美联社报道，美光和英伟达等科技股推动指数回升，航空股表现较弱。指数上涨能提振情绪，也可能掩盖不同板块的分化。",
+      "knowledge": {
+        "term": "指数权重",
+        "explanation": "指数权重决定一只股票价格变动能对指数产生多大影响。权重较高的股票涨跌，会更明显地影响按相应规则编制的指数。",
+        "example": "假设某只股票在指数中的权重是10%，股价上涨5%、其他股票都持平，这只股票大约会把指数推高0.5个百分点。"
+      },
+      "watch": "关注强势能否扩展至更多公司，以及科技企业实际收入和现金流能否支撑估值。",
+      "caveat": "所列数据为美东12月16日常规收盘。12月17日美股常规交易在本期截稿后开始。",
+      "sources": [
+        {
+          "name": "美联社｜美东12月16日主要指数常规收盘",
+          "url": "https://apnews.com/article/06c2cab741b294aee574c10ebe5e6073",
+          "verification": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "20261217-mofcom-us-truce-extension-talks",
+      "category": "positive",
+      "markets": [
+        "A股",
+        "美股"
+      ],
+      "topic": "中美贸易",
+      "publishedAt": "2026-12-17T10:05:30Z",
+      "timeLabel": "12/17 商务部例行发布会，美联社于北京时间18:05报道",
+      "title": "商务部称中美经贸团队将推动延长吉隆坡安排",
+      "summary": "商务部称中美经贸团队将推动延长吉隆坡磋商相关安排，有望缓和企业对贸易成本的担忧，实际变化仍取决于后续文件。",
+      "highlights": [
+        "将推动延长吉隆坡磋商相关安排",
+        "仍取决于后续文件"
+      ],
+      "analysis": "若相关措施继续延长，进出口企业制定订单、运输和定价计划时可能更有把握。发布会答复说明了工作方向，企业仍需要根据未来公告核实哪些商品适用、措施延续多久。",
+      "knowledge": {
+        "term": "关税暂缓",
+        "explanation": "关税暂缓是把某些关税措施暂时推迟实施，或在限定期限内保留较低税率。具体条款决定何时恢复、涉及哪些商品以及报关要满足什么条件。",
+        "example": "假设一批货适用的额外关税暂缓到月底，月底前后清关的成本可能不同。企业会等正式公告确认延期和适用条件。"
+      },
+      "watch": "关注两国经贸主管部门是否公布正式延期、具体税率、适用商品范围及起止日期。",
+      "caveat": "本期可确认的是商务部对后续工作的公开表述。延期手续完成、新到期日及商品范围仍待公布。",
+      "sources": [
+        {
+          "name": "中国商务部｜12月17日例行发布会全文",
+          "url": "https://www.mofcom.gov.cn/xwfbzt/2026/swbzklxxwfbh2026n12y17r/index.html",
+          "verification": "full_text"
+        },
+        {
+          "name": "美联社｜延期磋商的当期报道",
+          "url": "https://apnews.com/article/china-us-trade-truce-4dc825c0b0ee818de07c81272f585936",
+          "verification": "full_text",
+          "publishedAt": "2026-12-17T10:05:30Z"
+        }
+      ]
+    },
+    {
+      "id": "20261217-boe-december-rate-hold",
+      "category": "neutral",
+      "markets": [
+        "美股"
+      ],
+      "topic": "英国央行",
+      "publishedAt": "2026-12-17T12:00:00Z",
+      "timeLabel": "12/17 伦敦时间12:00公布会议结果（北京时间20:00）",
+      "title": "英国央行以5比4维持利率在4%",
+      "summary": "英国央行以5比4维持政策利率在4%，暂时减轻了加息压力，但接近的投票结果意味着英镑和债券仍可能随数据波动。",
+      "highlights": [
+        "5比4维持政策利率在4%",
+        "仍可能随数据波动"
+      ],
+      "analysis": "五名委员支持维持利率，另四名支持加息25个基点。央行指出，能源价格已较上次决议时回落，11月总体CPI同比仍为3.6%，服务通胀为3.7%。投票接近有助于读者理解未来决策对价格、工资和增长数据的敏感度。",
+      "knowledge": {
+        "term": "政策利率",
+        "explanation": "政策利率是央行用来影响金融机构资金价格的基准之一。它可以影响房贷、企业贷款和债券收益率，具体传导时间各有不同。",
+        "example": "假设一家银行的资金成本随央行利率下降，新的浮动利率房贷可能变便宜，而既有固定利率合同通常要等重定价时才会改变。"
+      },
+      "watch": "关注下一份物价和工资报告，以及央行是否继续维持利率。",
+      "caveat": "公布的是本次投票结果。会议纪要对未来利率路径的讨论仍会随经济数据调整。",
+      "sources": [
+        {
+          "name": "英国央行｜12月货币政策摘要与会议纪要",
+          "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+          "verification": "full_text",
+          "publishedAt": "2026-12-17T12:00:00Z"
+        },
+        {
+          "name": "英国央行｜决定公布时间",
+          "url": "https://www.bankofengland.co.uk/events/upcoming-events",
+          "verification": "full_text"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-16",
+          "stage": "background",
+          "text": "英国统计局发布11月数据，总体CPI同比3.6%，服务通胀3.7%。",
+          "source": {
+            "name": "英国国家统计局｜11月物价数据",
+            "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2026",
+            "verification": "full_text"
+          },
+          "article": {
+            "date": "2026-12-16",
+            "id": "20261216-uk-november-cpi"
+          }
+        },
+        {
+          "date": "2026-12-17",
+          "stage": "announcement",
+          "text": "英国央行公布5比4的投票结果，政策利率仍为4%。",
+          "source": {
+            "name": "英国央行｜12月货币政策摘要与会议纪要",
+            "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+            "verification": "full_text"
+          }
+        },
+        {
+          "stage": "watch",
+          "text": "观察工资和服务价格是否给下一次决议带来变化。",
+          "source": {
+            "name": "英国央行｜12月货币政策摘要与会议纪要",
+            "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+            "verification": "full_text"
+          }
+        }
+      ]
+    },
+    {
+      "id": "20261217-china-a-shares-close",
+      "category": "neutral",
+      "markets": [
+        "A股"
+      ],
+      "topic": "A股行情",
+      "publishedAt": "2026-12-17T15:03:00+08:00",
+      "eventAt": "2026-12-17T15:00:00+08:00",
+      "timeLabel": "12/17 15:00常规收盘，15:03同期收评（北京时间）",
+      "title": "A股缩量分化，沪指跌0.17%、创业板涨0.31%",
+      "summary": "沪指跌0.17%、深成指涨0.07%、创业板指涨0.31%，消费电子相对活跃但成交缩量，板块反弹持续性仍待观察。",
+      "highlights": [
+        "沪指跌0.17%",
+        "创业板指涨0.31%",
+        "成交缩量"
+      ],
+      "analysis": "新华财经报道，沪深京三市成交额约1.36万亿元，比上一日少约503亿元。消费电子和部分科技方向较活跃，指数表现分化，市场正在观察交投回暖能否扩展到更多板块。",
+      "knowledge": {
+        "term": "缩量",
+        "explanation": "缩量通常指成交量或成交额比所选比较时期低。它反映交易活跃度变化，还需要结合指数和上涨、下跌家数理解。",
+        "example": "假设某市场昨天成交1.4万亿元，今天成交1.35万亿元，今天相对缩量。即使有个别热门板块上涨，全市场也可能没有同步活跃起来。"
+      },
+      "watch": "观察后续成交额、上涨家数与强势板块能否同时改善。",
+      "caveat": "成交额使用沪深京三市口径。由成交额变化无法单独判断资金持续流入或流出。",
+      "sources": [
+        {
+          "name": "界面新闻｜三大指数常规收盘，新浪财经转载",
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-17/doc-inkemqfs0950644.shtml",
+          "verification": "full_text",
+          "publishedAt": "2026-12-17T15:03:00+08:00"
+        },
+        {
+          "name": "新华财经｜沪深京成交额及板块表现，东方财富转载",
+          "url": "https://finance.eastmoney.com/a/202612173957904785.html",
+          "verification": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "20261217-us-initial-claims",
+      "category": "neutral",
+      "markets": [
+        "美股",
+        "A股"
+      ],
+      "topic": "美国就业",
+      "publishedAt": "2026-12-17T08:30:00-05:00",
+      "timeLabel": "12/17 美东08:30公布（北京时间21:30）",
+      "title": "美国当周初请失业金人数降至18.1万",
+      "summary": "美国当周初请失业金人数降至18.1万，可能缓和市场对裁员增加的担心，也让投资者继续观察利率会否维持高位。",
+      "highlights": [
+        "初请失业金人数降至18.1万"
+      ],
+      "analysis": "美国劳工部公布，截至12月12日的一周，季调后初请人数比上周修订后的19.5万少1.4万。上周读数最初公布为19.3万。周度数据会随申请时间和统计修订变化，观察一段时间比只看单周更稳妥。",
+      "knowledge": {
+        "term": "初请失业金人数",
+        "explanation": "它统计特定一周内首次申请失业救济的人数。数字可用来观察裁员压力，和统计所有失业者的失业率口径不同。",
+        "example": "假设新申请从20万降到18万，其中一部分人可能只是延后几天申报。分析时可以再看四周均值和后续就业报告。"
+      },
+      "watch": "关注后续修订、四周均值以及新增就业和失业率是否给出一致信号。",
+      "caveat": "这组数字采用季调后的初值和修订前值。初请下降只是就业市场的一项周度信号，需要结合其他就业指标解读。",
+      "sources": [
+        {
+          "name": "美国劳工部｜12月17日失业保险周报PDF",
+          "url": "https://www.dol.gov/ui/data.pdf#page=1",
+          "verification": "full_text",
+          "publishedAt": "2026-12-17T08:30:00-05:00"
+        },
+        {
+          "name": "美联社｜21:33同期报道，检索摘要",
+          "url": "https://apnews.com/article/5580b6db038c91dcd77b3406cb38111a",
+          "verification": "search_excerpt",
+          "publishedAt": "2026-12-17T13:33:04Z"
+        }
+      ]
+    },
+    {
+      "id": "20261217-anthropic-nvidia-financing-talks",
+      "category": "positive",
+      "markets": [
+        "美股",
+        "A股"
+      ],
+      "topic": "AI基础设施",
+      "publishedAt": "2026-12-16T17:16:00Z",
+      "timeLabel": "美东12/16 彭博发布同期报道（北京12/17 01:16）",
+      "title": "媒体称Anthropic洽谈约170亿美元融资拟采购英伟达芯片",
+      "summary": "彭博和路透援引知情人士称Anthropic洽谈约170亿美元融资用于采购英伟达芯片，若筹资和采购都落实，相关算力需求可能获得支撑。",
+      "highlights": [
+        "援引知情人士",
+        "洽谈约170亿美元融资",
+        "若筹资和采购都落实"
+      ],
+      "analysis": "报道将谈判描述为早期阶段，规模与结构仍可能调整。如果资金到位，借款方才更有条件支付设备款和扩大算力，供应商实际能确认多少收入还取决于签约与交付。",
+      "knowledge": {
+        "term": "债务融资",
+        "explanation": "债务融资是向贷款人借款或发行债券筹钱。借款人通常要按约付息还本，贷款方也可能要求抵押品或其他还款保障。",
+        "example": "假设一家公司借10亿元采购服务器，它即使暂时没有机房收入，也要按约承担利息。贷款方可能在放款前检查设备和预期现金流。"
+      },
+      "watch": "关注是否正式签署融资协议、是否出现采购合同和交付安排，以及项目后续现金流。",
+      "caveat": "170亿美元为媒体报道的洽谈规模，最终融资金额、采购合同和交付情况待确认。正面影响主要指相关供应商的需求预期。",
+      "sources": [
+        {
+          "name": "彭博｜融资谈判与规模，Bloomberg Law转载",
+          "url": "https://news.bloomberglaw.com/tech-and-telecom-law/anthropic-seeks-17-billion-debt-deal-to-buy-nvidia-chips-1",
+          "verification": "full_text",
+          "publishedAt": "2026-12-16T17:16:00Z"
+        },
+        {
+          "name": "路透社｜知情人士称融资仍在洽谈，MarketScreener转载",
+          "url": "https://www.marketscreener.com/news/anthropic-in-talks-for-17-billion-financing-to-buy-nvidia-chips-source-says-ce7850dcda8df126",
+          "verification": "full_text",
+          "publishedAt": "2026-12-16T14:52:00-05:00"
+        }
+      ]
+    },
+    {
+      "id": "20261217-nvidia-ny-attorney-general-reports",
+      "category": "negative",
+      "markets": [
+        "美股"
+      ],
+      "topic": "公司治理与合规",
+      "publishedAt": "2026-12-16T10:34:00-05:00",
+      "timeLabel": "美东12/16 10:34 ABC刊载（北京12/16 23:34）",
+      "title": "媒体称纽约州检方调查英伟达董事会知情情况",
+      "summary": "ABC等媒体援引消息人士称纽约州总检察长办公室正了解英伟达董事会掌握的相关信息，公司治理和合规不确定性可能增加。",
+      "highlights": [
+        "援引消息人士",
+        "治理和合规不确定性可能增加"
+      ],
+      "analysis": "报道称检方曾向公司发出民事传票，向其索取董事会所知情况的相关信息。投资者会跟踪公司对风险的披露及监管进展，判断合规成本和业务安排是否受到实质影响。",
+      "knowledge": {
+        "term": "民事传票",
+        "explanation": "民事调查中的传票可以要求公司或个人提供文件或证词。它属于收集证据的程序，后续还可能需要核对事实或作出司法决定。",
+        "example": "假设监管机构要求一家上市公司交出董事会纪要，调查人员会先用纪要核对谁在何时知道哪些信息，再根据证据决定是否继续采取行动。"
+      },
+      "watch": "关注检方是否公开文件或处理决定，以及公司是否发布新的正式披露。",
+      "caveat": "目前本期可查的是媒体援引的消息。正式公开调查文件、责任认定、罚款及经营影响仍无可核实结果。",
+      "sources": [
+        {
+          "name": "ABC News｜匿名消息来源所述的民事调查与传票",
+          "url": "https://abcnews.com/amp/US/new-york-attorney-general-investigating-nvidias-jensen-huang/story?id=138972119",
+          "verification": "full_text",
+          "publishedAt": "2026-12-16T10:34:00-05:00"
+        },
+        {
+          "name": "美联社｜匿名消息人士关于初步调查的同期报道",
+          "url": "https://apnews.com/article/0720a353a39226fcd6b64a12102681c8",
+          "verification": "search_excerpt",
+          "publishedAt": "2026-12-16T17:14:38Z"
+        }
+      ]
+    },
+    {
+      "id": "20261217-pboc-overnight-net-injection",
+      "category": "positive",
+      "markets": [
+        "A股"
+      ],
+      "topic": "中国利率与流动性",
+      "publishedAt": "2026-12-17T15:57:00+08:00",
+      "timeLabel": "12/17 当日操作，15:57新华财经债市日报转载（北京时间）",
+      "title": "央行隔夜逆回购净投放2090亿元，操作利率维持1.25%",
+      "summary": "央行开展2625亿元隔夜逆回购，扣除到期后净投放2090亿元，有助于补充银行体系短期资金。",
+      "highlights": [
+        "2625亿元隔夜逆回购",
+        "净投放2090亿元"
+      ],
+      "analysis": "当天有535亿元隔夜逆回购到期，操作利率为1.25%。新华财经记录到部分银行间短期报价仍上涨，反映机构的实际融资成本也受跨期资金需求和交易对手影响。",
+      "knowledge": {
+        "term": "隔夜逆回购",
+        "explanation": "央行可以通过与机构进行隔夜逆回购，在约定期限内提供资金。隔夜指期限通常只跨一个夜晚，到期时资金要按协议收回。",
+        "example": "假设某日央行新提供100亿元隔夜资金，同时有30亿元到期收回，当天净投放70亿元；新提供的资金也会按协议到期。"
+      },
+      "watch": "关注银行间隔夜和七天资金价格、后续工具到期量及跨年投放安排。",
+      "caveat": "2090亿元为当日隔夜逆回购的净额，不能用来衡量股票账户实际获得的资金。",
+      "sources": [
+        {
+          "name": "新华财经｜当日逆回购数量和到期回笼",
+          "url": "https://www.cnfin.com/kx/detail/20261217/4510230_1.html",
+          "verification": "full_text"
+        },
+        {
+          "name": "新华财经｜利率、资金市场与净额，东方财富转载",
+          "url": "https://finance.eastmoney.com/a/202612173957916635.html",
+          "verification": "full_text",
+          "publishedAt": "2026-12-17T15:57:00+08:00"
+        }
+      ]
+    }
+  ]
+}
