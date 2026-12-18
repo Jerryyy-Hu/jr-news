@@ -1,0 +1,426 @@
+{
+  "date": "2026-12-18",
+  "windowStart": "2026-12-17T22:00:00+08:00",
+  "windowEnd": "2026-12-18T22:00:00+08:00",
+  "backfilled": false,
+  "outlook": "隔夜美股在科技股带动下大涨，A股成长股走弱，日本加息和美光财报后的盘前回落反映两地风险情绪仍有分化。",
+  "coverageNote": "12月18日22:00的任务延迟至北京时间12月19日00:56触发，本期截稿仍为12月18日22:00，覆盖12月17日22:00之后公开的消息。A股使用12月18日收盘。美东为冬令时，美股使用美东12月17日常规收盘，美东12月18日的常规开盘在北京时间22:30，因此只列截稿前可核实的盘前快照。联网汽车法案报道采用截至截稿时的核实进展。",
+  "featuredArticleIds": [
+    "20261218-boj-december-hike",
+    "20261218-us-thursday-close",
+    "20261218-us-connected-vehicle-bill"
+  ],
+  "items": [
+    {
+      "id": "20261218-boj-december-hike",
+      "category": "neutral",
+      "markets": [
+        "A股",
+        "美股"
+      ],
+      "topic": "日本央行与汇率",
+      "publishedAt": "2026-12-18T03:01:06Z",
+      "timeLabel": "12/18 日本央行公布决议，美联社于北京时间11:01报道",
+      "title": "日本央行决定把政策利率目标提高到约1.5%",
+      "summary": "日本央行以7比2决定将隔夜利率目标升至约1.5%，日元融资成本和汇率预期可能随之变化，影响亚洲及全球资产配置。",
+      "highlights": [
+        "以7比2决定",
+        "升至约1.5%",
+        "日元融资成本和汇率预期"
+      ],
+      "analysis": "央行指出能源价格和日元走弱给部分商品价格带来压力，全球AI相关需求则继续支撑部分经济活动。利率提高可能增加借日元投资海外资产的成本，也可能让市场重新评估日元汇率。",
+      "knowledge": {
+        "term": "无担保隔夜拆借利率",
+        "aliases": [
+          "隔夜拆借利率"
+        ],
+        "explanation": "这个利率是金融机构之间借用短期资金、通常次日归还且没有抵押品时支付的利率。日本央行通过货币市场操作引导实际利率接近公布目标。",
+        "example": "假设机构用低息日元借款配置海外债券，日元借款利率上升后，即使债券票息不变，扣除借款成本的收益也会变少。"
+      },
+      "watch": "关注12月21日新操作指引生效后的实际隔夜利率、日本工资和物价，以及日元走势。",
+      "caveat": "公布日为12月18日，新货币市场操作指引从12月21日生效。汇率还取决于其他经济体利率、市场预期和避险情绪。",
+      "sources": [
+        {
+          "name": "日本央行｜利率目标、7比2表决及生效日期",
+          "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf#page=1",
+          "verification": "full_text"
+        },
+        {
+          "name": "美联社｜11:01同期报道检索摘要",
+          "url": "https://apnews.com/article/655a56fd3df89ad97fb37e604f8f859c",
+          "verification": "search_excerpt",
+          "publishedAt": "2026-12-18T03:01:06Z"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-18",
+          "stage": "announcement",
+          "text": "日本央行公布7比2表决结果，将隔夜利率目标提高至约1.5%。",
+          "source": {
+            "name": "日本央行｜利率目标、7比2表决及生效日期",
+            "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf#page=1",
+            "verification": "full_text"
+          }
+        },
+        {
+          "date": "2026-12-21",
+          "stage": "scheduled",
+          "text": "公告列明新货币市场操作指引自当日起适用。",
+          "source": {
+            "name": "日本央行｜利率目标、7比2表决及生效日期",
+            "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf#page=1",
+            "verification": "full_text"
+          }
+        },
+        {
+          "stage": "watch",
+          "text": "观察新指引实施后的银行间资金价格和日元走势。",
+          "source": {
+            "name": "日本央行｜利率目标、7比2表决及生效日期",
+            "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf#page=1",
+            "verification": "full_text"
+          }
+        }
+      ]
+    },
+    {
+      "id": "20261218-us-thursday-close",
+      "category": "positive",
+      "markets": [
+        "美股",
+        "A股"
+      ],
+      "topic": "美股行情",
+      "publishedAt": null,
+      "eventAt": "2026-12-17T16:00:00-05:00",
+      "timeLabel": "美东12/17 16:00常规收盘（北京12/18 05:00）",
+      "title": "隔夜美股大涨，标普500涨3.2%、纳指涨4.1%",
+      "summary": "美股周四标普500涨约3.2%、纳指涨约4.1%，大型科技股领涨可能在短期内改善全球成长股情绪。",
+      "highlights": [
+        "标普500涨约3.2%",
+        "纳指涨约4.1%",
+        "大型科技股领涨"
+      ],
+      "analysis": "美联社报道，道指同日涨约2.2%，英伟达对标普500的上行贡献突出。下一交易日美东06:28的盘前快照中，标普500期货跌0.2%、纳指100期货跌0.5%，显示开盘前交易热度已有变化。",
+      "knowledge": {
+        "term": "指数贡献",
+        "explanation": "一只股票在指数中的权重越高，同等幅度的股价变化对指数影响通常越大。计算总指数变化时，要加总各成分股按权重产生的贡献。",
+        "example": "假设一只股票在指数中占10%的权重，当它涨10%、其他股票都持平时，它大约给指数贡献1个百分点。"
+      },
+      "watch": "关注下一常规交易日的涨跌家数、领涨板块，以及头部科技股财报公布后的走势。",
+      "caveat": "现货涨跌幅为美东12月17日常规收盘。股指期货为美东12月18日开盘前的单次快照，两个时段和指数口径有别。",
+      "sources": [
+        {
+          "name": "美联社｜12月17日美股三大指数常规收盘",
+          "url": "https://apnews.com/article/b2472dc7c7411c261a8b7c7834f58d33",
+          "verification": "full_text"
+        },
+        {
+          "name": "TokenPost｜美东12月18日06:28股指期货快照",
+          "url": "https://www.tokenpost.com/news/investing/78212",
+          "verification": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "20261218-us-connected-vehicle-bill",
+      "category": "negative",
+      "markets": [
+        "A股",
+        "美股"
+      ],
+      "topic": "汽车与贸易政策",
+      "publishedAt": null,
+      "eventAt": "2026-12-17T10:55:00-05:00",
+      "timeLabel": "美东12/17 10:55美国众议院表决（北京12/17 23:55）",
+      "title": "美国国会通过联网汽车限制法案，尚待总统签署",
+      "summary": "美国众议院同意参议院的联网汽车法案修正案，若法案正式生效，部分与中国有关的车企和设备供应商可能面临更高的美国准入门槛。",
+      "highlights": [
+        "同意参议院的联网汽车法案修正案",
+        "若法案正式生效",
+        "可能面临更高的美国准入门槛"
+      ],
+      "analysis": "美国众议院以405票赞成、7票反对同意参院修正案。参与推动法案的参议员办公室称，拟议限制涉及与中国等国家有关联的联网汽车及相关软硬件，部分限制拟持续至至少2042年。企业的实际影响要看最终文本的适用范围和例外。",
+      "knowledge": {
+        "term": "市场准入限制",
+        "explanation": "市场准入涵盖一个产品能否进入、销售或经营的条件。限制可以针对整车，也可以针对软件、零部件的产地、控制权或供应链关系。",
+        "example": "假设某市场为联网汽车新增许可要求，一家当地组装的车企也需要检查车载软件和通信组件是否落入适用范围。"
+      },
+      "watch": "核对总统签署动态、最终文本的相关生效日期、适用范围及豁免条款。",
+      "caveat": "截至北京时间22:00，众议院表决以及参议员办公室通报可核实。总统签署、正式生效和执行结果仍待确认。",
+      "sources": [
+        {
+          "name": "美国众议院书记官办公室｜第380次表决及表决事项",
+          "url": "https://clerk.house.gov/Votes/2026380",
+          "verification": "full_text"
+        },
+        {
+          "name": "美国参议员塔米·鲍德温办公室｜国会通过及拟议范围",
+          "url": "https://www.baldwin.senate.gov/news/press-releases/news-baldwin-backed-bipartisan-bill-to-ban-chinese-vehicles-protect-american-workers-and-data-heads-to-presidents-desk",
+          "verification": "full_text"
+        },
+        {
+          "name": "美联社｜最终表决及待签署报道",
+          "url": "https://apnews.com/article/bb606b464ce9a42ec769bfee03b49dda",
+          "verification": "full_text",
+          "publishedAt": "2026-12-17T19:28:48Z"
+        }
+      ]
+    },
+    {
+      "id": "20261218-micron-fy27-q1-results",
+      "category": "neutral",
+      "markets": [
+        "美股",
+        "A股"
+      ],
+      "topic": "半导体与AI",
+      "publishedAt": null,
+      "eventAt": "2026-12-17T16:02:00-05:00",
+      "timeLabel": "美东12/17收盘后公布，SEC于16:02受理（北京12/18 05:02）",
+      "title": "美光季度营收创纪录，次季指引公布后盘前走弱",
+      "summary": "美光季度营收升至636.1亿美元，此后周五盘前股价回落，存储芯片需求仍有支撑，市场同时在重新评估增长预期。",
+      "highlights": [
+        "营收升至636.1亿美元",
+        "周五盘前股价回落"
+      ],
+      "analysis": "美光2027财年第一季度营收从上季度的542.3亿美元增至636.1亿美元，上年同期为136.4亿美元。公司对下一季度的营收指引为665亿至695亿美元。投资者会把这一区间与早已反映在股价里的预期相比较。",
+      "knowledge": {
+        "term": "营收指引",
+        "aliases": [
+          "收入指引"
+        ],
+        "explanation": "营收指引是公司管理层根据订单、产能、价格等因素给出的未来营收预估，常以区间表示。实际结果会随需求和交付变化。",
+        "example": "假设一家公司本季营收100亿元，下一季指引为105亿至115亿元。如果投资者原先期待120亿元，指引即使高于本季，股价也可能下跌。"
+      },
+      "watch": "关注高带宽内存的出货、存储芯片价格、客户订单和次季实际营收。",
+      "caveat": "第一季度营收为已披露业绩，区间是管理层对次季的预测。股价表现来自盘前报道。SEC受理时间用于标定披露所在时段。",
+      "sources": [
+        {
+          "name": "美光科技｜2027财年第一季度业绩和第二季度指引，SEC存档",
+          "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+          "verification": "full_text"
+        },
+        {
+          "name": "美国证交会EDGAR｜美光8-K受理时间",
+          "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/0000723125-26-000042-index.htm",
+          "verification": "full_text"
+        },
+        {
+          "name": "Axios｜美光财报与盘前股价的同期报道",
+          "url": "https://www.axios.com/2026/12/18/micron-ai-stocks-buyback",
+          "verification": "full_text",
+          "publishedAt": "2026-12-18T12:10:05Z"
+        },
+        {
+          "name": "TokenPost｜12月18日盘前存储芯片股走势",
+          "url": "https://www.tokenpost.com/news/investing/78212",
+          "verification": "full_text",
+          "publishedAt": "2026-12-18T08:00:00-05:00"
+        }
+      ]
+    },
+    {
+      "id": "20261218-china-a-shares-close",
+      "category": "negative",
+      "markets": [
+        "A股"
+      ],
+      "topic": "A股行情",
+      "publishedAt": "2026-12-18T15:10:00+08:00",
+      "eventAt": "2026-12-18T15:00:00+08:00",
+      "timeLabel": "12/18 15:00常规收盘，15:10同期报道（北京时间）",
+      "title": "A股分化，沪指涨0.10%、创业板指跌1.19%",
+      "summary": "沪指微涨0.10%、深成指跌0.84%、创业板指跌1.19%，部分科技题材回落，显示成长股情绪仍偏谨慎。",
+      "highlights": [
+        "沪指微涨0.10%",
+        "创业板指跌1.19%",
+        "部分科技题材回落"
+      ],
+      "analysis": "沪深两市成交额约1.35万亿元。同期收评显示，部分AI硬件和机器人股票承压，旅游及景区方向相对活跃。指数差异说明各指数的行业和公司构成不同，需要结合实际关注的板块阅读。",
+      "knowledge": {
+        "term": "创业板指",
+        "explanation": "创业板指数衡量一组在深圳证券交易所创业板上市的股票的价格表现。它与上证指数涵盖的公司及权重不同，同一天可以出现相反涨跌。",
+        "example": "假设在深圳上市的多家新能源与科技公司下跌，而在上海上市的一些大银行上涨，创业板指可能收跌，上证指数仍可能收涨。"
+      },
+      "watch": "关注下一个交易日的成交额、涨跌家数和成长板块能否企稳。",
+      "caveat": "报道中的1.35万亿元为沪深两市合计。指数和行业表现均为当日行情。",
+      "sources": [
+        {
+          "name": "21世纪经济报道｜三大指数收盘与沪深成交额，东方财富转载",
+          "url": "https://finance.eastmoney.com/a/202612183958981165.html",
+          "verification": "full_text",
+          "publishedAt": "2026-12-18T15:10:00+08:00"
+        },
+        {
+          "name": "格隆汇｜盘面板块表现，新浪财经转载",
+          "url": "https://finance.sina.com.cn/stock/bxjj/2026-12-18/doc-inkeptfi9518711.shtml",
+          "verification": "full_text",
+          "publishedAt": "2026-12-18T15:04:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "20261218-china-fiscal-jan-nov",
+      "category": "neutral",
+      "markets": [
+        "A股"
+      ],
+      "topic": "中国财政",
+      "publishedAt": "2026-12-18T16:04:00+08:00",
+      "timeLabel": "12/18 财政部发布，16:04中新经纬报道（北京时间）",
+      "title": "前11个月财政收入增4.5%，土地出让收入降22.5%",
+      "summary": "全国前11个月一般公共预算收入增长4.5%，国有土地使用权出让收入下降22.5%，财政和地产链相关行业面对的需求仍有分化。",
+      "highlights": [
+        "一般公共预算收入增长4.5%",
+        "出让收入下降22.5%"
+      ],
+      "analysis": "一般公共预算收入约20.96万亿元，支出同比增长0.7%。同期证券交易印花税同比增长44.2%。土地出让收入计入地方政府性基金预算，下降可能影响与其相关的支出和项目安排。",
+      "knowledge": {
+        "term": "一般公共预算",
+        "explanation": "一般公共预算记录政府以税收和部分非税收入为主要来源，并用于教育、社保、公共服务等支出的资金。土地出让收入主要计入另一套政府性基金预算。",
+        "example": "假设地方的税收增加而土地出让收入下降，两类预算的可用资金可能向不同方向变化。观察地方投资时，需要分别看各项资金和支出。"
+      },
+      "watch": "关注全年财政数据、地方项目支出以及土地市场变化是否持续。",
+      "caveat": "上述增速均为1至11月累计同比。两类预算采用不同口径，交易印花税增加也无法单独说明资金净流向。",
+      "sources": [
+        {
+          "name": "财政部｜2026年前11个月财政收支原文",
+          "url": "https://gks.mof.gov.cn/tongjishuju/202612/t20261218_4006919.htm",
+          "verification": "full_text"
+        },
+        {
+          "name": "中新经纬｜财政各分项数据，东方财富转载",
+          "url": "https://finance.eastmoney.com/a/202612183959054733.html",
+          "verification": "full_text",
+          "publishedAt": "2026-12-18T16:04:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "20261218-china-banks-internet-fund",
+      "category": "neutral",
+      "markets": [
+        "A股"
+      ],
+      "topic": "产业基金与银行",
+      "publishedAt": "2026-12-18T20:50:58+08:00",
+      "timeLabel": "12/18 两家银行盘后披露，20:50每日经济新闻报道（北京时间）",
+      "title": "工行、农行拟合计承担150亿元互联网基金出资",
+      "summary": "工行与农行拟分别承担100亿元和50亿元互联网基金出资，安排包括置换子公司既有出资和承接剩余缴付，有助于市场了解后续出资主体。",
+      "highlights": [
+        "拟分别承担100亿元和50亿元",
+        "置换子公司既有出资",
+        "承接剩余缴付"
+      ],
+      "analysis": "公告显示，工行拟置换子公司已实缴的29亿元并继续缴纳71亿元，农行拟置换14.5亿元并继续缴纳35.5亿元。基金投资方向包括互联网基础设施、云计算和人工智能等，两项安排仍需履行相关程序。",
+      "knowledge": {
+        "term": "认缴出资",
+        "aliases": [
+          "认缴"
+        ],
+        "explanation": "认缴出资是投资人承诺承担的金额，实缴是按约实际付出的金额。同一笔认缴承诺可以分期缴付，出资责任也可能按程序由另一主体承接。",
+        "example": "假设一家子公司承诺向基金出资10亿元，已实缴3亿元。母公司拟接替该承诺，向子公司置换3亿元并负责后续7亿元，基金此次安排中仍待缴付的是7亿元。"
+      },
+      "watch": "关注出资程序、实际缴款进度和基金披露的投资项目。",
+      "caveat": "150亿元为两家上市银行拟承担的总额，其中43.5亿元是置换子公司已实缴部分，106.5亿元为原承诺项下的剩余缴付。实际付款和具体投资项目仍待披露。",
+      "sources": [
+        {
+          "name": "每日经济新闻｜两家银行出资公告及承接明细",
+          "url": "https://www.nbd.com.cn/articles/2026-12-18/4682123.html",
+          "verification": "full_text",
+          "publishedAt": "2026-12-18T20:50:58+08:00"
+        },
+        {
+          "name": "财中社｜工商银行披露的置换和后续出资，东方财富转载",
+          "url": "https://finance.eastmoney.com/a/202612183959171841.html",
+          "verification": "full_text"
+        },
+        {
+          "name": "农业银行｜对外投资公告全文，新浪财经转载",
+          "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80001120&gather=1&id=12771402",
+          "verification": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "20261218-csrc-tianpu-enforcement-proposal",
+      "category": "negative",
+      "markets": [
+        "A股"
+      ],
+      "topic": "证券监管",
+      "publishedAt": "2026-12-18T19:23:00+08:00",
+      "timeLabel": "12/18 证监会发布通报，19:23同期报道（北京时间）",
+      "title": "证监会披露天普股份控制权变更案，拟罚没3.9亿元",
+      "summary": "证监会披露天普股份控制权变更案并拟罚没相关主体共3.9亿元，收购各方的合规与交易后续安排存在不确定性。",
+      "highlights": [
+        "拟罚没相关主体共3.9亿元",
+        "交易后续安排存在不确定性"
+      ],
+      "analysis": "证监会称，案件涉及涉嫌财务造假、信息披露存在重大遗漏及涉嫌内幕交易。监管部门同时提出责令改正违法收购安排。市场会关注正式处理决定、表决权事项和公司后续披露。",
+      "knowledge": {
+        "term": "控制权变更",
+        "explanation": "上市公司的控制权变更，指能决定公司重要事项的股东或实际控制人发生变化。投资者需要看收购者持股和表决权、收购资金来源以及披露的后续经营安排。",
+        "example": "假设收购方拿到足够表决权，可以决定多数董事人选。若其公布的资金来源或后续业务安排有遗漏，投资者就难以判断这次收购给公司带来的影响。"
+      },
+      "watch": "关注正式处理决定、表决权安排和上市公司披露的后续进展。",
+      "caveat": "3.9亿元为通报中的拟罚没总额，涵盖相关主体。最终罚没结果及个别主体的责任仍需看正式文件。",
+      "sources": [
+        {
+          "name": "中国证监会｜天普股份及相关主体案件通报",
+          "url": "https://www.csrc.gov.cn/csrc/c100028/c7678394/content.shtml",
+          "verification": "full_text"
+        },
+        {
+          "name": "东方财富｜19:23同期报道及拟处理内容",
+          "url": "https://finance.eastmoney.com/a/202612183959199918.html",
+          "verification": "full_text",
+          "publishedAt": "2026-12-18T19:23:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "20261218-nike-fy27-q2-results",
+      "category": "negative",
+      "markets": [
+        "美股",
+        "A股"
+      ],
+      "topic": "服饰消费与跨国财报",
+      "publishedAt": "2026-12-17T16:16:00-05:00",
+      "timeLabel": "美东12/17耐克公布业绩，16:16路透同期报道（北京12/18 05:16）",
+      "title": "耐克季度营收同比降11%，旗下品牌大中华区收入降29%",
+      "summary": "耐克季度营收同比降约11%、NIKE品牌大中华区收入降约29%，公司在中国的销售恢复仍有压力，相关渠道商的订单值得关注。",
+      "highlights": [
+        "营收同比降约11%",
+        "大中华区收入降约29%"
+      ],
+      "analysis": "耐克披露，2027财年第二季度总营收约110.23亿美元。按公司表格的报告美元口径，NIKE品牌大中华区收入约10.14亿美元，其中批发和直营渠道销售同比均下降。单家公司的表现与其产品、分销和定价有关。",
+      "knowledge": {
+        "term": "按固定汇率计算",
+        "aliases": [
+          "固定汇率"
+        ],
+        "explanation": "跨国企业可以用相同的汇率换算不同期间的收入，以估计汇率变动之外的销售变化。财报同时会列出按各期实际汇率折算的报告金额。",
+        "example": "假设一家企业每年在某市场都卖出100万元人民币的商品。若人民币兑美元汇率变化，换算成美元的报告收入可能变动，按同一汇率比较则仍是相同金额。"
+      },
+      "watch": "关注耐克后续的批发和直营销量、折扣水平与库存，以及同行销售是否有相同变化。",
+      "caveat": "29%为耐克表格所列NIKE品牌大中华区按报告币种的跌幅，属于公司业务数据。",
+      "sources": [
+        {
+          "name": "耐克投资者关系｜2027财年第二季度业绩与地区表格",
+          "url": "https://investors.nike.com/sec-filings/all-sec-filings/content/0000320187-26-000222/q2fy27exhibit991er.htm",
+          "verification": "full_text"
+        },
+        {
+          "name": "路透社｜耐克财报及大中华区销售报道，MarketScreener转载",
+          "url": "https://ca.marketscreener.com/news/nike-misses-quarterly-revenue-estimates-as-china-weakness-drags-turnaround-ce7850dddd80f52d",
+          "verification": "full_text",
+          "publishedAt": "2026-12-17T16:16:00-05:00"
+        }
+      ]
+    }
+  ]
+}
