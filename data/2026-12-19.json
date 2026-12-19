@@ -1,0 +1,397 @@
+{
+  "date": "2026-12-19",
+  "windowStart": "2026-12-18T22:00:00+08:00",
+  "windowEnd": "2026-12-19T22:00:00+08:00",
+  "backfilled": false,
+  "outlook": "隔夜美股延续反弹、美国消费者信心回升，原油周度上涨与日元加息消息后的走弱让市场仍需留意能源和汇率风险。",
+  "coverageNote": "本期截至北京时间12月19日22:00。A股周六休市，美股行情为美东12月18日周五常规收盘，对应北京12月19日05:00。国际油价采用周五期货结算，关税案第三阶段退款发放和美国农业法案签署仍待核实。",
+  "featuredArticleIds": [
+    "20261219-us-friday-close",
+    "20261219-brent-weekly-rebound",
+    "20261219-us-tariff-refund-order"
+  ],
+  "items": [
+    {
+      "id": "20261219-us-friday-close",
+      "category": "positive",
+      "markets": [
+        "美股",
+        "A股"
+      ],
+      "topic": "美股行情",
+      "publishedAt": null,
+      "eventAt": "2026-12-18T16:00:00-05:00",
+      "timeLabel": "美东12/18 16:00常规收盘（北京12/19 05:00）",
+      "title": "隔夜美股续涨，标普500涨1.5%、纳指涨1.9%",
+      "summary": "美股周五续涨，标普500涨约1.5%、纳指涨约1.9%，短期内可能改善全球成长股情绪。",
+      "highlights": [
+        "标普500涨约1.5%",
+        "纳指涨约1.9%"
+      ],
+      "analysis": "道指同日涨约1.2%，标普500收于7301.33点。指数反弹能改善情绪，持续性还要看更多行业是否上涨以及企业盈利能否跟上。",
+      "knowledge": {
+        "term": "指数点位",
+        "explanation": "指数点位是把一组股票按规则汇总后形成的数值。涨跌百分比取决于跟哪个时点比较，单看点位难以判断这次涨幅有多大。",
+        "example": "假设一个指数从1000点涨到1020点，它上涨20点，也就是2%。另一个指数从2000点涨到2020点，同样涨20点，涨幅为1%。"
+      },
+      "watch": "关注下一个常规交易日上涨是否延续，以及等权指数或涨跌家数能否印证回暖。",
+      "caveat": "以上为美东12月18日周五常规收盘，换算成北京时间发生在周六早晨。A股周六休市，海外涨幅对下周A股的影响有待观察。",
+      "sources": [
+        {
+          "name": "美联社｜美东12月18日三大指数常规收盘",
+          "url": "https://apnews.com/article/d4b680a5fa081093dd08a4b022ae55ac",
+          "verification": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "20261219-brent-weekly-rebound",
+      "category": "negative",
+      "markets": [
+        "A股",
+        "美股"
+      ],
+      "topic": "原油与运输成本",
+      "publishedAt": "2026-12-19T06:35:00+08:00",
+      "timeLabel": "12/18国际原油期货结算，中央社于北京时间12/19 06:35报道",
+      "title": "布伦特原油期货回到约90美元，周涨逾6%",
+      "summary": "布伦特原油期货周五结算回到每桶约90美元且一周上涨逾6%，运输风险可能推高航空和能源进口行业的成本。",
+      "highlights": [
+        "回到每桶约90美元",
+        "一周上涨逾6%"
+      ],
+      "analysis": "中东石油运输仍受市场关注，能源期货价格对供应连续性的变化较敏感。美国WTI当日小跌至81.25美元，但全周上涨超过5%。原油上涨对能源生产商可能有利，对需要持续买入燃料的企业则可能形成压力。",
+      "knowledge": {
+        "term": "原油期货结算价",
+        "explanation": "期货交易所每天为不同交割月份的合约计算结算价，交易账户通常据此结算盈亏。布伦特与WTI是不同基准，受交割地点和供应影响，价格会有差异。",
+        "example": "假设市场担心某一条海运线路供给受阻，靠该线路定价的原油合约可能涨得更快，而另一地区的合约变化较小。"
+      },
+      "watch": "关注航运和出口是否恢复稳定，及油价回升是否传递到企业燃料支出。",
+      "caveat": "报价为周五期货结算，布伦特采用次年2月合约，WTI采用次年1月合约。市场价格变化不能单独证明实际减产或出口中断。",
+      "sources": [
+        {
+          "name": "中央社｜布伦特和WTI的周五结算价",
+          "url": "https://www.cna.com.tw/news/afe/202612190010.aspx",
+          "verification": "full_text",
+          "publishedAt": "2026-12-19T06:35:00+08:00"
+        },
+        {
+          "name": "路透社｜油价结算和供应风险，Investing.com转载",
+          "url": "https://ca.investing.com/news/commodities-news/oil-slips-but-middle-east-tanker-attacks-reboot-risk-premium-5020226",
+          "verification": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "20261219-us-tariff-refund-order",
+      "category": "positive",
+      "markets": [
+        "美股"
+      ],
+      "topic": "美国关税退款",
+      "publishedAt": "2026-12-18T22:02:00Z",
+      "timeLabel": "美国国际贸易法院12/18裁定，彭博法律于北京时间12/19 06:02报道",
+      "title": "美国贸易法院要求扩大符合条件进口商的关税退款渠道",
+      "summary": "美国国际贸易法院下令向符合条件的集体诉讼进口商开放电子退税流程，实际退款有望缓解部分企业的资金压力。",
+      "highlights": [
+        "开放电子退税流程",
+        "有望缓解部分企业的资金压力"
+      ],
+      "analysis": "诉讼涉及按《国际紧急经济权力法》征收的部分关税。法院裁定覆盖部分原先未退税、已完成海关税额核定的报关记录，进口商或报关代理仍要提交合格申报并获海关接受。符合条件的企业若收到退款，会有一笔现金回流。",
+      "knowledge": {
+        "term": "关税退款",
+        "explanation": "关税退款是海关按规定退还已缴的进口税款。能退多少、何时到账，取决于税种、申报记录和处理进度。",
+        "example": "假设一家进口商缴过1万美元的相关关税，获准全额退税并收到款项后，其手头现金会增加1万美元。"
+      },
+      "watch": "看美国海关何时开放第三阶段申报、首批合格申请何时获批，以及退款何时实际支付。",
+      "caveat": "法院命令限定了适用范围和申报条件。截至截稿，第三阶段退款的启动及实际到账仍待核实。",
+      "sources": [
+        {
+          "name": "美国国际贸易法院｜Freestyle World 集体诉讼裁定与执行条件",
+          "url": "https://www.cit.uscourts.gov/sites/cit/files/26-156.pdf",
+          "verification": "full_text"
+        },
+        {
+          "name": "彭博法律｜12月18日裁定同期报道",
+          "url": "https://news.bloomberglaw.com/securities-law/judge-orders-trump-tariff-refunds-in-class-action-opposed-by-us",
+          "verification": "full_text",
+          "publishedAt": "2026-12-18T22:02:00Z"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-18",
+          "stage": "announcement",
+          "text": "美国国际贸易法院作出集体救济裁定，明确电子申报进入第三阶段后的适用条件和办理步骤。",
+          "source": {
+            "name": "美国国际贸易法院｜Freestyle World 集体诉讼裁定与执行条件",
+            "url": "https://www.cit.uscourts.gov/sites/cit/files/26-156.pdf",
+            "verification": "full_text"
+          }
+        },
+        {
+          "stage": "watch",
+          "text": "等待海关发布申报开放通知，并核对合格申请的实际付款。",
+          "source": {
+            "name": "美国国际贸易法院｜Freestyle World 集体诉讼裁定与执行条件",
+            "url": "https://www.cit.uscourts.gov/sites/cit/files/26-156.pdf",
+            "verification": "full_text"
+          }
+        }
+      ]
+    },
+    {
+      "id": "20261219-us-december-sentiment",
+      "category": "positive",
+      "markets": [
+        "美股"
+      ],
+      "topic": "美国消费与通胀",
+      "publishedAt": "2026-12-18T10:03:00-05:00",
+      "timeLabel": "美东12/18公布终值，10:03同期报道（北京12/18 23:03）",
+      "title": "美国12月密歇根大学消费者信心终值升至56.4",
+      "summary": "密歇根大学调查显示美国12月消费者信心终值升至56.4，家庭情绪改善可能为可选消费板块提供支撑。",
+      "highlights": [
+        "消费者信心终值升至56.4",
+        "可能为可选消费板块提供支撑"
+      ],
+      "analysis": "公布的信心指数高于11月的51.5，也高于本月初值55.7。调查中的一年期通胀预期从3.7%降至3.5%。情绪改善可能影响购买意愿，能否变成实际销售仍会受工资、借款利率和价格影响。",
+      "knowledge": {
+        "term": "消费者信心指数",
+        "explanation": "消费者信心指数根据家庭问卷汇总而来，反映受访者对当前经济状况和未来收入、购买环境的看法。它可帮助观察消费意愿。",
+        "example": "假设越来越多人觉得未来收入会更稳定，问卷指数可能回升。如果车贷利率仍高，有些家庭还是会推迟购车。"
+      },
+      "watch": "比较后续调查、实际零售数据和物价指标，观察消费情绪能否转化为支出。",
+      "caveat": "56.4为12月调查终值，属于调查指数。通胀预期是受访者判断，实际价格变化可用CPI等指标另行核对。",
+      "sources": [
+        {
+          "name": "密歇根大学｜12月调查终值",
+          "url": "https://www.sca.isr.umich.edu/",
+          "verification": "full_text"
+        },
+        {
+          "name": "Stock Analysis｜12月终值、初值和通胀预期",
+          "url": "https://stockanalysis.com/news/michigan-consumer-sentiment-final-december-2026/",
+          "verification": "full_text",
+          "publishedAt": "2026-12-18T10:03:00-05:00"
+        }
+      ]
+    },
+    {
+      "id": "20261219-c919-macau-first-service",
+      "category": "positive",
+      "markets": [
+        "A股"
+      ],
+      "topic": "民航与国产飞机",
+      "publishedAt": "2026-12-19T15:30:06+08:00",
+      "timeLabel": "中国新闻网于北京时间12/19 15:30报道首航",
+      "title": "C919开通上海浦东至澳门定期客运航线",
+      "summary": "中国东航以C919完成上海浦东至澳门定期航线首航，新增商业运营经验有助于观察国产飞机的长期运营表现。",
+      "highlights": [
+        "定期航线首航",
+        "观察国产飞机的长期运营表现"
+      ],
+      "analysis": "这是C919首条飞往澳门的定期客运航线。新增航线让航空公司有更多机会积累排班、维修和旅客需求的数据，为评估机型的实际运营表现提供参考。",
+      "knowledge": {
+        "term": "飞机利用率",
+        "explanation": "航空公司常用一架飞机平均每天的飞行小时数衡量利用率。若客流和票价足够，飞行时间增加有助于把租赁等固定成本分摊到更多航班上。",
+        "example": "假设两架飞机每天承担相同的租赁成本，一架飞6小时，另一架飞9小时，后者分摊到每小时的租赁成本较低。"
+      },
+      "watch": "关注后续航班执飞频率、旅客上座情况，以及航司公开披露的机队使用数据。",
+      "caveat": "首航已完成。后续航班的客流、航线盈利与新增飞机订单仍待核实。",
+      "sources": [
+        {
+          "name": "中国新闻网｜上海浦东至澳门定期航线首航",
+          "url": "https://www.chinanews.com/cj/2026/12-19/10751592.shtml",
+          "verification": "full_text",
+          "publishedAt": "2026-12-19T15:30:06+08:00"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-14",
+          "stage": "announcement",
+          "text": "中国东航公告计划从12月19日起开通上海浦东至澳门的C919定期航线。",
+          "source": {
+            "name": "中国东方航空｜12月14日航线开通计划",
+            "url": "https://global.ceair.com/global/static/Announcement/AnnouncementMessage/chinaeasternnewstest/202612/t20261214_30916.html",
+            "verification": "full_text"
+          }
+        },
+        {
+          "date": "2026-12-19",
+          "stage": "outcome",
+          "text": "首航MU2007执飞，C919首条澳门定期客运航线开通。",
+          "source": {
+            "name": "中国新闻网｜上海浦东至澳门定期航线首航",
+            "url": "https://www.chinanews.com/cj/2026/12-19/10751592.shtml",
+            "verification": "full_text",
+            "publishedAt": "2026-12-19T15:30:06+08:00"
+          }
+        },
+        {
+          "stage": "watch",
+          "text": "观察后续排班兑现情况和客座率。",
+          "source": {
+            "name": "中国新闻网｜上海浦东至澳门定期航线首航",
+            "url": "https://www.chinanews.com/cj/2026/12-19/10751592.shtml",
+            "verification": "full_text",
+            "publishedAt": "2026-12-19T15:30:06+08:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "20261219-global-ai-cooperation-launch",
+      "category": "neutral",
+      "markets": [
+        "A股",
+        "美股"
+      ],
+      "topic": "人工智能国际合作",
+      "publishedAt": "2026-12-19T20:47:00+08:00",
+      "timeLabel": "北京时间12/19，外交部20:47刊发讲话，20:49发布支持措施",
+      "title": "世界人工智能合作组织开始实体化运行",
+      "summary": "世界人工智能合作组织在上海启动实体化运行，模型、语料和开源项目可能增加跨境合作机会。",
+      "highlights": [
+        "启动实体化运行",
+        "可能增加跨境合作机会"
+      ],
+      "analysis": "外交部公布的支持措施包括协助成员建设高质量语料库、推动开源合作等。企业何时受益，取决于下一步有哪些项目、由谁参与、是否获得资金并投入使用。",
+      "knowledge": {
+        "term": "开源生态",
+        "explanation": "开源生态指开发者和机构围绕允许按许可证使用、修改或分享的项目形成的协作网络。共享工具有助于减少重复开发，商业使用还要看许可证及维护成本。",
+        "example": "假设多家企业用同一个开源工具清洗数据，只需分别处理各自的数据规则，就能共享工具更新。"
+      },
+      "watch": "跟踪参与机构、具体项目清单、资金安排和开放使用条件。",
+      "caveat": "组织运行和支持方向已经公开。由此带来的具体订单、收入或统一技术标准仍待披露。",
+      "sources": [
+        {
+          "name": "中国外交部｜宣布组织正式投入实体化运行",
+          "url": "https://www.mfa.gov.cn/web/wjdt_674879/wjbxw_674885/202612/t20261219_12082981.shtml",
+          "verification": "full_text",
+          "publishedAt": "2026-12-19T20:47:00+08:00"
+        },
+        {
+          "name": "中国外交部｜模型、语料与开源等支持措施",
+          "url": "https://www.mfa.gov.cn/web/wjdt_674879/wjbxw_674885/202612/t20261219_12082983.shtml",
+          "verification": "full_text",
+          "publishedAt": "2026-12-19T20:49:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "20261219-yen-after-rate-rise",
+      "category": "neutral",
+      "markets": [
+        "A股",
+        "美股"
+      ],
+      "topic": "日元汇率",
+      "publishedAt": "2026-12-18T22:45:00Z",
+      "timeLabel": "美东12/18 17:45报道的市场报价（北京12/19 06:45）",
+      "title": "日本央行公布加息后，美元兑日元回到约162",
+      "summary": "美元兑日元在周五晚些时候报近162，显示日元在加息消息公布后一度走弱，跨境投资仍需留意汇率波动。",
+      "highlights": [
+        "美元兑日元在周五晚些时候报近162",
+        "跨境投资仍需留意汇率波动"
+      ],
+      "analysis": "日央行宣布加息后，美元兑日元一度低于161，随后回升到接近162。交易者也会根据日本和美国未来可能的利率调整报价，投资者用本币衡量海外资产时还要计入汇率变化。",
+      "knowledge": {
+        "term": "美元兑日元",
+        "explanation": "美元兑日元是1美元能换多少日元。这个数值上升时，美元相对日元走强。",
+        "example": "假设报价从160升到162，同样100美元能从兑换1.60万日元变为1.62万日元，日元相对美元变弱。"
+      },
+      "watch": "关注下一个交易日的美元兑日元报价，以及美日利率预期有没有进一步改变。",
+      "caveat": "162附近是媒体报道时的市场报价。此前公布的新操作指引计划12月21日适用，单次报价也无法单独确认日元走弱的原因。",
+      "sources": [
+        {
+          "name": "FXStreet｜美东12月18日下午美元兑日元报价",
+          "url": "https://www.fxstreet.com/news/boj-takes-rates-to-a-31-year-high-and-the-yen-falls-202612182245",
+          "verification": "full_text",
+          "publishedAt": "2026-12-18T22:45:00Z"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-18",
+          "stage": "announcement",
+          "text": "日本央行公布加息决定，新货币市场操作指引定于12月21日起适用。",
+          "article": {
+            "date": "2026-12-18",
+            "id": "20261218-boj-december-hike"
+          },
+          "source": {
+            "name": "日本央行｜利率目标、7比2表决及生效日期",
+            "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf#page=1",
+            "verification": "full_text"
+          }
+        },
+        {
+          "date": "2026-12-19",
+          "stage": "outcome",
+          "text": "北京时间周六早晨的市场报道显示，美元兑日元已从加息公布后低于161的水平回升至约162。",
+          "source": {
+            "name": "FXStreet｜美东12月18日下午美元兑日元报价",
+            "url": "https://www.fxstreet.com/news/boj-takes-rates-to-a-31-year-high-and-the-yen-falls-202612182245",
+            "verification": "full_text",
+            "publishedAt": "2026-12-18T22:45:00Z"
+          }
+        },
+        {
+          "stage": "watch",
+          "text": "观察操作指引实施后的日元及美日利率变化。",
+          "source": {
+            "name": "日本央行｜利率目标、7比2表决及生效日期",
+            "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf#page=1",
+            "verification": "full_text"
+          }
+        }
+      ]
+    },
+    {
+      "id": "20261219-us-farm-bill-senate",
+      "category": "neutral",
+      "markets": [
+        "美股"
+      ],
+      "topic": "美国农业政策",
+      "publishedAt": "2026-12-18T15:14:27Z",
+      "eventAt": "2026-12-18T10:03:00-05:00",
+      "timeLabel": "美东12/18 10:03参议院表决（北京12/18 23:03），随后由美联社报道",
+      "title": "美国参议院通过五年期农业法案，进入总统签署环节",
+      "summary": "美国参议院以88票赞成、9票反对通过五年期农业法案，若正式生效，可能提高农业经营者制定长期计划的确定性。",
+      "highlights": [
+        "通过五年期农业法案",
+        "提高农业经营者制定长期计划的确定性"
+      ],
+      "analysis": "参议院通过后，法案提交总统。法案为未来数年的农业及营养项目提供政策框架，农户和农业供应商可留意资格和执行细则。美联社报道总统表示将签署。",
+      "knowledge": {
+        "term": "农业安全网",
+        "explanation": "政府用作物保险及其他项目帮助农户承担产量下降或价格下跌带来的部分损失。实际保障取决于项目细则。",
+        "example": "假设某农户按条件购买了作物保险，大旱使产量跌破合同约定水平时，保险可能赔付部分损失。"
+      },
+      "watch": "关注白宫正式签署公告，以及美国农业部后续实施日期和项目细则。",
+      "caveat": "截至截稿已核实参议院表决及提交总统，正式签署与实施仍待确认。",
+      "sources": [
+        {
+          "name": "美国参议院｜H.R.11270表决时间与计票",
+          "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00317.htm",
+          "verification": "full_text"
+        },
+        {
+          "name": "美国参议院农业委员会｜法案通过并提交总统",
+          "url": "https://www.agriculture.senate.gov/newsroom/rep/press/release/boozman-klobuchar-applaud-senate-passage-of-the-farm-bill",
+          "verification": "full_text"
+        },
+        {
+          "name": "美联社｜五年期法案及总统拟签署的报道",
+          "url": "https://apnews.com/article/b66ccf5bf06ad3c5d432c1cedb57c8aa",
+          "verification": "full_text",
+          "publishedAt": "2026-12-18T15:14:27Z"
+        }
+      ]
+    }
+  ]
+}
