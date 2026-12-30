@@ -1,0 +1,399 @@
+{
+  "date": "2026-12-30",
+  "windowStart": "2026-12-29T22:00:00+08:00",
+  "windowEnd": "2026-12-30T22:00:00+08:00",
+  "backfilled": false,
+  "outlook": "换新资金下达和央企增持披露带来局部支撑预期，A股多数个股下跌、隔夜美股续跌，市场整体偏谨慎。",
+  "coverageNote": "本期覆盖北京时间12月29日22:00之后至12月30日22:00。A股采用12月30日收盘，美股采用美东12月29日收盘，美东12月30日常规交易在北京时间22:30开盘。原油为盘中期货报价，截稿时美国官方原油库存和美联储会议纪要仍待发布。",
+  "featuredArticleIds": [
+    "20261230-china-first-renewal-funding",
+    "20261230-a-shares-index-breadth-split",
+    "20261230-us-tuesday-close"
+  ],
+  "items": [
+    {
+      "id": "20261230-china-first-renewal-funding",
+      "category": "positive",
+      "markets": [
+        "A股"
+      ],
+      "topic": "财政支持与设备更新",
+      "publishedAt": "2026-12-30T11:00:53+08:00",
+      "timeLabel": "国家发展改革委披露首批安排，新华网于北京时间12/30 11:00转载",
+      "title": "2027年“两新”首批安排公布，400亿元换新资金已下达",
+      "summary": "首批400亿元消费品以旧换新资金已下达，另有约490亿元安排支持设备更新，有望带动符合条件的消费和设备采购。",
+      "highlights": [
+        "首批400亿元消费品以旧换新资金已下达",
+        "约490亿元安排支持设备更新"
+      ],
+      "analysis": "国家发展改革委披露，首批设备更新项目清单约2500项，包括老旧电梯、工业和交通运输等。消费品资金由地方用于启动换新政策，覆盖部分新能源汽车和家庭安全、节能、适老产品等。企业能收到多少订单，取决于各地实施进度和实际需求。",
+      "knowledge": {
+        "term": "超长期特别国债",
+        "explanation": "政府为特定支出发行、到期时间较长的债券。财政可先筹集资金，按规定用于符合条件的项目，再按债券条款付息和还本。",
+        "example": "假设一笔特别国债资金支持老旧电梯更新，地方要先核定项目，再按工程进度支付设备和施工费用。"
+      },
+      "watch": "关注各地补助细则、设备招标进度、消费者申领和实际兑付。",
+      "caveat": "400亿元是首批消费品换新资金下达额，约490亿元是首批设备更新项目的资金安排。到户补助、企业收入和销售增量仍待后续数据核实。",
+      "sources": [
+        {
+          "name": "国家发展改革委｜首批设备更新项目和换新资金安排，新华网转载",
+          "url": "https://www1.xinhuanet.com/fortune/20261230/9a0048b343aa482b9fb1f1474b4f7ebb/c.html",
+          "verification": "full_text",
+          "publishedAt": "2026-12-30T11:00:53+08:00"
+        },
+        {
+          "name": "国家发展改革委、财政部｜2027年“两新”政策通知",
+          "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261229_1410918.html",
+          "verification": "full_text"
+        },
+        {
+          "name": "央视网｜首批400亿元以旧换新资金的报道",
+          "url": "https://tv.cctv.com/2026/12/30/VIDEHXp6SLea0lHFYWTSY2Hn261230.shtml",
+          "verification": "full_text",
+          "updatedAt": "2026-12-30T19:18:00+08:00"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-29",
+          "stage": "announcement",
+          "text": "发展改革委、财政部印发2027年设备更新和消费品以旧换新政策通知。",
+          "source": {
+            "name": "国家发展改革委、财政部｜2027年“两新”政策通知",
+            "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261229_1410918.html",
+            "verification": "full_text"
+          }
+        },
+        {
+          "date": "2026-12-30",
+          "stage": "outcome",
+          "text": "公开首批设备更新项目清单和资金安排，并披露首批400亿元消费品换新资金已下达。",
+          "source": {
+            "name": "国家发展改革委｜首批设备更新项目和换新资金安排，新华网转载",
+            "url": "https://www1.xinhuanet.com/fortune/20261230/9a0048b343aa482b9fb1f1474b4f7ebb/c.html",
+            "verification": "full_text",
+            "publishedAt": "2026-12-30T11:00:53+08:00"
+          }
+        },
+        {
+          "stage": "watch",
+          "text": "跟踪地方执行细则、项目招标和补助兑付。",
+          "source": {
+            "name": "国家发展改革委｜首批设备更新项目和换新资金安排，新华网转载",
+            "url": "https://www1.xinhuanet.com/fortune/20261230/9a0048b343aa482b9fb1f1474b4f7ebb/c.html",
+            "verification": "full_text",
+            "publishedAt": "2026-12-30T11:00:53+08:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "20261230-state-capital-buying-disclosure",
+      "category": "positive",
+      "markets": [
+        "A股"
+      ],
+      "topic": "国有资本与稳市",
+      "publishedAt": "2026-12-30T20:54:00+08:00",
+      "timeLabel": "两家机构12/30发文，新京报于北京时间20:54报道",
+      "title": "中国诚通和中国国新披露已累计实施的股票增持",
+      "summary": "中国诚通和中国国新披露累计增持金额并表示将继续支持科技类央企，已实施的买入有助支撑相关股票需求。",
+      "highlights": [
+        "披露累计增持金额",
+        "已实施的买入有助支撑相关股票需求"
+      ],
+      "analysis": "中国诚通称，已累计使用股票回购增持再贷款资金增持超600亿元。中国国新称，旗下相关主体自2025年4月以来使用专项再贷款及自有资金增持近700亿元。持股机构买入可增加需求，作用取决于买入对象、成交规模和市场交易量。",
+      "knowledge": {
+        "term": "股票回购增持再贷款",
+        "aliases": [
+          "股票回购增持专项再贷款"
+        ],
+        "explanation": "央行提供资金支持，银行按条件向符合要求的上市公司或股东发放贷款，供其回购公司股票或增持股份。公司回购自己的股份，股东增持则提高该股东持有的股份。",
+        "example": "假设一名符合条件的股东借款1000万元，然后买入本公司股票。买入完成后才形成新增持股，股东仍需要按约偿还贷款。"
+      },
+      "watch": "关注两家机构和相关上市公司后续披露的新增买入、资金来源和持股变化。",
+      "caveat": "两笔数字各有统计周期和资金口径，均为累计数。未来具体买入金额、标的和时间仍待披露。",
+      "sources": [
+        {
+          "name": "新京报贝壳财经｜中国诚通和中国国新披露累计增持",
+          "url": "https://www.bjnews.com.cn/detail/1798634673129790.html",
+          "verification": "full_text",
+          "publishedAt": "2026-12-30T20:54:00+08:00"
+        },
+        {
+          "name": "新华社｜国资委介绍央企常态化稳市安排，东方财富转载",
+          "url": "https://finance.eastmoney.com/a/202612293967146129.html?jumph5=1",
+          "verification": "full_text",
+          "publishedAt": "2026-12-29T22:08:00+08:00"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-29",
+          "stage": "announcement",
+          "text": "国资委介绍央企常态化稳市安排，提出支持符合条件的企业使用回购增持贷款。",
+          "source": {
+            "name": "新华社｜国资委介绍央企常态化稳市安排，东方财富转载",
+            "url": "https://finance.eastmoney.com/a/202612293967146129.html?jumph5=1",
+            "verification": "full_text",
+            "publishedAt": "2026-12-29T22:08:00+08:00"
+          }
+        },
+        {
+          "date": "2026-12-30",
+          "stage": "outcome",
+          "text": "两家国有资本运营机构披露各自口径下已经实施的累计买入。",
+          "source": {
+            "name": "新京报贝壳财经｜中国诚通和中国国新披露累计增持",
+            "url": "https://www.bjnews.com.cn/detail/1798634673129790.html",
+            "verification": "full_text",
+            "publishedAt": "2026-12-30T20:54:00+08:00"
+          }
+        },
+        {
+          "stage": "watch",
+          "text": "留意后续买入公告是否提供金额、持股变化和执行日期。",
+          "source": {
+            "name": "新京报贝壳财经｜中国诚通和中国国新披露累计增持",
+            "url": "https://www.bjnews.com.cn/detail/1798634673129790.html",
+            "verification": "full_text",
+            "publishedAt": "2026-12-30T20:54:00+08:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "20261230-a-shares-index-breadth-split",
+      "category": "neutral",
+      "markets": [
+        "A股"
+      ],
+      "topic": "A股行情",
+      "publishedAt": "2026-12-30T15:02:00+08:00",
+      "eventAt": "2026-12-30T15:00:00+08:00",
+      "timeLabel": "北京时间12/30 15:00收盘，东方财富网15:02报道",
+      "title": "沪指涨0.59%，全市场逾4100只股票下跌",
+      "summary": "沪指收涨0.59%，全市场逾4100只股票下跌，银行等板块领涨而多数个股偏弱，盘面分化延续。",
+      "highlights": [
+        "沪指收涨0.59%",
+        "逾4100只股票下跌"
+      ],
+      "analysis": "深证成指涨0.06%，创业板指跌0.19%，沪深两市成交约1.25万亿元。全市场1365只上涨、4131只下跌。指数中不同股票权重各异，因此权重较大的板块上涨时，指数和个股涨跌家数可以走出不同方向。",
+      "knowledge": {
+        "term": "加权指数",
+        "explanation": "加权指数给成分股分配不同的比重，再把这些股票汇总。权重较大的股票发生变化时，对指数的影响更大。",
+        "example": "假设一个简化指数中，两只股票各占30%权重，另外八只合计占40%。前两只都涨2%，后八只都跌1%，指数仍约涨0.8%。"
+      },
+      "watch": "关注上涨家数是否回升、领涨板块能否延续，以及成交增量能否扩散到其他行业。",
+      "caveat": "涨跌家数使用全市场口径，成交额单列沪深两市。用整体指数衡量个人持仓时，还要核对实际持有的行业和个股。",
+      "sources": [
+        {
+          "name": "东方财富网｜12月30日沪深指数、成交额和涨跌家数",
+          "url": "https://finance.eastmoney.com/a/202612303967937253.html",
+          "verification": "full_text",
+          "publishedAt": "2026-12-30T15:02:00+08:00"
+        },
+        {
+          "name": "中国证券报｜收盘指数和权重板块表现，东方财富转载",
+          "url": "https://finance.eastmoney.com/a/202612303967991398.html",
+          "verification": "full_text",
+          "publishedAt": "2026-12-30T15:58:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "20261230-us-tuesday-close",
+      "category": "negative",
+      "markets": [
+        "美股",
+        "A股"
+      ],
+      "topic": "美股行情",
+      "publishedAt": null,
+      "eventAt": "2026-12-29T16:00:00-05:00",
+      "timeLabel": "美东12/29 16:00常规收盘，北京时间12/30 05:00",
+      "title": "美股三大指数再收低，纳指跌0.61%",
+      "summary": "美东周二三大股指继续回落，纳指跌0.61%，大型科技股走弱可能继续影响成长板块情绪。",
+      "highlights": [
+        "纳指跌0.61%",
+        "可能继续影响成长板块情绪"
+      ],
+      "analysis": "标普500跌0.34%，道指跌0.05%。美联社报道，约58%的标普500成分股收跌，部分估值较高的大型科技股构成主要拖累。债券收益率上升时，投资者也会重新比较股票的盈利回报和债券利率。",
+      "knowledge": {
+        "term": "股票估值",
+        "explanation": "估值是投资者对公司价值的判断，常用股价相对盈利的倍数衡量。价格很依赖未来盈利时，市场对利率和盈利预期的变化通常较敏感。",
+        "example": "假设两家公司每股都赚1元，股价分别为20元和30元。后者需要更强的未来增长或更稳定的盈利，才能合理支撑更高的价格。"
+      },
+      "watch": "关注美联储纪要公布后的国债收益率、美股科技板块和上涨家数。",
+      "caveat": "行情属于美东12月29日常规收盘。美东12月30日的常规交易在本期截稿后开盘。",
+      "sources": [
+        {
+          "name": "美联社｜美东12月29日收盘点位和指数表现",
+          "url": "https://apnews.com/article/a258be904578b15928e8122c9aebd531",
+          "verification": "full_text"
+        },
+        {
+          "name": "央广网｜美东12月29日收盘精确涨跌幅",
+          "url": "https://finance.cnr.cn/ycbd/20261230/t20261230_527919995.shtml",
+          "verification": "full_text",
+          "publishedAt": "2026-12-30T06:59:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "20261230-oil-api-inventory-fall",
+      "category": "neutral",
+      "markets": [
+        "A股",
+        "美股"
+      ],
+      "topic": "能源与原油库存",
+      "publishedAt": null,
+      "eventAt": "2026-12-30T13:27:00Z",
+      "timeLabel": "北京时间12/30 21:27期货行情，路透社报道",
+      "title": "布伦特原油盘中跌逾2%，市场关注美国行业库存数据",
+      "summary": "据行业数据美国原油库存增加，布伦特原油期货盘中跌逾2%，若跌势持续可能缓解燃料使用企业的成本压力。",
+      "highlights": [
+        "据行业数据美国原油库存增加",
+        "布伦特原油期货盘中跌逾2%"
+      ],
+      "analysis": "路透社报道，北京时间21:27布伦特报每桶87.43美元、跌约2.2%，WTI报77.12美元、跌约2.3%。消息人士援引美国石油协会数据称，截至12月25日的一周美国原油库存增加约850万桶；航运风险仍可能影响价格。",
+      "knowledge": {
+        "term": "商业原油库存",
+        "explanation": "库存是暂存在储罐等设施、尚未被使用的原油。库存增加可能和进口增加、炼厂处理减少或需求变化有关，常被用来观察短期供需。",
+        "example": "假设一周内某地进库120万桶、炼厂和其他买家取走100万桶，库存就会增加20万桶。"
+      },
+      "watch": "关注美国能源信息署的官方库存数据、后续期货结算及主要航线的运输情况。",
+      "caveat": "850万桶来自行业数据转述。官方库存仍待核实，盘中期货数据也会随交易更新。",
+      "sources": [
+        {
+          "name": "路透社｜13:27 GMT原油期货行情与行业库存数据，Investing.com转载",
+          "url": "https://ca.investing.com/news/commodities-news/oil-prices-dip-despite-fresh-houthi-strikes-on-saudi-energy-facilities-5031627",
+          "verification": "full_text"
+        },
+        {
+          "name": "路透社｜较早的原油报价及美国行业库存数据，Euronext转载",
+          "url": "https://live.euronext.com/en/financial-news/oil-falls-more-2-rising-us-inventories",
+          "verification": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "20261230-safe-q3-current-account-final",
+      "category": "neutral",
+      "markets": [
+        "A股"
+      ],
+      "topic": "外贸与国际收支",
+      "publishedAt": "2026-12-30T17:07:00+08:00",
+      "timeLabel": "外汇局12/30公布，新浪财经北京时间17:07转载",
+      "title": "中国三季度经常账户顺差修订为2844亿美元",
+      "summary": "外汇局将三季度经常账户顺差修订为2844亿美元，货物贸易仍是主要贡献项，汇率还要结合资本流动判断。",
+      "highlights": [
+        "三季度经常账户顺差修订为2844亿美元",
+        "货物贸易仍是主要贡献项"
+      ],
+      "analysis": "三季度初步数为2761亿美元，正式值上修83亿美元。正式数据中货物贸易顺差3551亿美元，服务贸易逆差639亿美元，其他收支也计入经常账户。资本和金融账户同时录得逆差，说明不同种类的跨境资金活动可以方向相反。",
+      "knowledge": {
+        "term": "经常账户",
+        "explanation": "经常账户记录一国与境外的商品、服务和收入等往来。一定时期内相关收入大于支出时，就形成经常账户顺差。",
+        "example": "假设货物顺差100亿美元，服务逆差20亿美元，其他两类净额合计为零，经常账户就有80亿美元顺差。"
+      },
+      "watch": "结合四季度进口出口、跨境结售汇和美元走势观察人民币供需。",
+      "caveat": "这次公布的正式值回顾三季度收支。判断近期跨境资金流向还要结合结售汇和资本流动等指标。",
+      "sources": [
+        {
+          "name": "国家外汇管理局｜三季度及前三季度国际收支正式数据",
+          "url": "https://www.safe.gov.cn/safe/2026/1230/28311.html",
+          "verification": "full_text"
+        },
+        {
+          "name": "国家外汇管理局｜11月公布的三季度国际收支初步数",
+          "url": "https://www.safe.gov.cn/safe/2026/1113/28095.html",
+          "verification": "full_text"
+        },
+        {
+          "name": "新浪财经｜12月30日17:07转载外汇局正式数据",
+          "url": "https://finance.sina.com.cn/money/forex/forexroll/2026-12-30/doc-inkfxfaa9307566.shtml",
+          "verification": "full_text",
+          "publishedAt": "2026-12-30T17:07:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "20261230-pboc-overnight-net-addition",
+      "category": "neutral",
+      "markets": [
+        "A股"
+      ],
+      "topic": "年末资金面",
+      "publishedAt": "2026-12-30T09:42:55+08:00",
+      "timeLabel": "北京时间12/30操作，09:42中新网报道，新华财经核对到期额",
+      "title": "央行开展2115亿元隔夜逆回购，净投放1085亿元",
+      "summary": "央行隔夜逆回购扣除到期量后净投放1085亿元，可补充短期银行体系资金，跨年资金价格仍需观察。",
+      "highlights": [
+        "净投放1085亿元",
+        "跨年资金价格仍需观察"
+      ],
+      "analysis": "今日操作为隔夜2115亿元，利率1.25%。同日上一笔隔夜逆回购1030亿元到期，实际净增量是1085亿元。新华财经报道隔夜Shibor略降，7天和14天品种上行，体现不同期限的资金价格可以分化。",
+      "knowledge": {
+        "term": "隔夜逆回购",
+        "explanation": "央行以约定利率和短期限向市场提供资金，到期收回。隔夜期限通常只覆盖一天，对更长时间的资金需求还要看后续操作。",
+        "example": "假设央行今天做隔夜逆回购100亿元，当天流动性暂时增加100亿元。第二天到期后，市场需按约归还本金及利息。"
+      },
+      "watch": "跟踪跨年资金价格、不同期限回购利率和央行后续操作规模。",
+      "caveat": "净投放是这里列明的逆回购口径。评估货币政策的中期方向还应参考政策利率和其他操作。",
+      "sources": [
+        {
+          "name": "中国新闻网｜央行隔夜逆回购操作结果",
+          "url": "https://www.chinanews.com/cj/2026/12-30/10757016.shtml",
+          "verification": "full_text",
+          "publishedAt": "2026-12-30T09:42:55+08:00"
+        },
+        {
+          "name": "新华财经｜12月30日公开市场到期、净投放和资金价格",
+          "url": "https://www.cnfin.com/zs-lb/detail/20261230/4515890_1.html",
+          "verification": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "20261230-oracle-broadcom-financing-report",
+      "category": "neutral",
+      "markets": [
+        "美股"
+      ],
+      "topic": "人工智能投资与公司融资",
+      "publishedAt": "2026-12-29T21:50:00-05:00",
+      "timeLabel": "路透社于美东12/29 21:50转述报道，北京时间12/30 10:50",
+      "title": "媒体称博通可能为甲骨文的AI芯片采购提供最高157亿美元贷款",
+      "summary": "媒体称博通拟为甲骨文购买OpenAI定制芯片提供最高157亿美元贷款，交易若落实将支持设备采购，同时增加对融资成本的关注。",
+      "highlights": [
+        "媒体称博通拟为甲骨文购买OpenAI定制芯片提供最高157亿美元贷款",
+        "交易若落实将支持设备采购"
+      ],
+      "analysis": "路透社转述The Information披露的贷款方和芯片用途。甲骨文此前申报文件已披露一项最高157亿美元的供应商贷款安排，贷款方未具名。贷款额度和实际提款金额可能不同，采购规模、未来租赁收入和利息成本也要单独核对。",
+      "knowledge": {
+        "term": "供应商融资",
+        "explanation": "设备供应商可以直接提供贷款或延长付款期，协助客户采购。客户能先获得设备，同时承担按约支付本金和融资成本的义务。",
+        "example": "假设设备商同意提供100万元的融资额度，买方只提款60万元采购设备，实际新增债务是60万元，加上按约计算的利息。"
+      },
+      "watch": "观察相关公司是否正式确认对手方，并披露提款、交付或租赁合同。",
+      "caveat": "贷款方和具体采购用途来自媒体转述。路透社说明尚无法独立核实，甲骨文拒绝评论，实际提款与交付待核实。",
+      "sources": [
+        {
+          "name": "路透社｜援引The Information有关贷款方及采购用途的报道",
+          "url": "https://www.streetinsider.com/Reuters/Oracle%2Bborrowing%2Bup%2Bto%2B%2416%2Bbillion%2Bto%2Bbuy%2BOpenAI%27s%2BJalape%C3%B1o%2Bchips%2C%2Bthe%2BInformation%2Breports/27524579.html",
+          "verification": "full_text",
+          "publishedAt": "2026-12-29T21:50:00-05:00"
+        },
+        {
+          "name": "Stock Analysis｜甲骨文季报及媒体报道对照",
+          "url": "https://stockanalysis.com/news/oracle-broadcom-loan-openai-jalapeno-chips/",
+          "verification": "full_text",
+          "publishedAt": "2026-12-30T00:05:00-05:00"
+        }
+      ]
+    }
+  ]
+}
