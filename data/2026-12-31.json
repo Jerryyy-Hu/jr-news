@@ -1,0 +1,544 @@
+{
+  "date": "2026-12-31",
+  "windowStart": "2026-12-30T22:00:00+08:00",
+  "windowEnd": "2026-12-31T22:00:00+08:00",
+  "backfilled": false,
+  "outlook": "A股年末交易日普涨、国内景气略有改善，隔夜美股下跌、国际油价反弹和加息预期延续令海外市场情绪偏谨慎。",
+  "coverageNote": "本期覆盖北京时间12月30日22:00之后至12月31日22:00。A股为12月31日收盘，美股为美东12月30日收盘。美东12月31日常规盘于北京时间22:30开盘。原油采用截稿前盘中报价，精炼铜新增关税和中国三项金融法律均按公告列出的未来日期施行。",
+  "featuredArticleIds": [
+    "20261231-a-share-year-end-close",
+    "20261231-china-financial-laws-passed",
+    "20261231-fed-december-minutes-rates"
+  ],
+  "items": [
+    {
+      "id": "20261231-china-financial-laws-passed",
+      "category": "neutral",
+      "markets": [
+        "A股"
+      ],
+      "topic": "金融监管立法",
+      "publishedAt": "2026-12-31T15:09:05+08:00",
+      "timeLabel": "全国人大常委会12/31下午表决通过，新华社15:09报道，北京时间",
+      "title": "金融法等三项法律获通过，定于2027年4月1日施行",
+      "summary": "全国人大常委会通过金融法、修订银行业监督管理法并修改中国人民银行法，统一的监管框架有助金融机构明确风险管理要求。",
+      "highlights": [
+        "通过金融法、修订银行业监督管理法并修改中国人民银行法",
+        "明确风险管理要求"
+      ],
+      "analysis": "金融法为金融领域提供基础性框架。修订后的银行业监督管理法加强对实际风险和金融消费者权益的关注。修改中国人民银行法进一步明确宏观审慎管理目标。银行、保险等板块的盈利影响将取决于实施细则和具体业务调整。",
+      "knowledge": {
+        "term": "宏观审慎管理",
+        "explanation": "宏观审慎管理关注整个金融系统的风险。监管者会观察多家机构同时扩大杠杆或面临同一类资产下跌时，风险是否会在机构之间传递。",
+        "example": "假设许多银行在房价上涨时一起增加类似贷款，监管者可要求它们多留一些资本，应对房价下跌时可能同时出现的损失。"
+      },
+      "watch": "关注配套规则、过渡安排及不同金融机构披露的执行计划。",
+      "caveat": "三项法律安排已完成表决，施行日期为2027年4月1日。具体规则对机构收入和成本的影响要等实施细则与经营数据。",
+      "sources": [
+        {
+          "name": "新华社｜三项金融法律的表决及施行日期",
+          "url": "https://app.xinhuanet.com/news/article.html?articleId=2026123121ec7326b34044f08a15814604185538",
+          "verification": "full_text",
+          "publishedAt": "2026-12-31T15:09:05+08:00"
+        },
+        {
+          "name": "新华社｜公布《金融法》的主席令",
+          "url": "https://www3.xinhuanet.com/politics/20261231/1a74ba4df6564ca499f4f59b927d6059/c.html",
+          "verification": "full_text",
+          "publishedAt": "2026-12-31T19:21:53+08:00"
+        },
+        {
+          "name": "新华财经｜三项法律的监管重点，新华社报道",
+          "url": "https://www.cnfin.com/hb-lb/detail/20261231/4516392_1.html",
+          "verification": "full_text"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-31",
+          "stage": "announcement",
+          "text": "全国人大常委会完成三项法律的制定或修改。",
+          "source": {
+            "name": "新华社｜三项金融法律的表决及施行日期",
+            "url": "https://app.xinhuanet.com/news/article.html?articleId=2026123121ec7326b34044f08a15814604185538",
+            "verification": "full_text",
+            "publishedAt": "2026-12-31T15:09:05+08:00"
+          }
+        },
+        {
+          "date": "2027-04-01",
+          "stage": "scheduled",
+          "text": "三项法律安排自当日起施行。",
+          "source": {
+            "name": "新华财经｜三项法律的监管重点，新华社报道",
+            "url": "https://www.cnfin.com/hb-lb/detail/20261231/4516392_1.html",
+            "verification": "full_text"
+          }
+        },
+        {
+          "stage": "watch",
+          "text": "跟踪各金融监管部门发布的配套实施规则。",
+          "source": {
+            "name": "新华财经｜三项法律的监管重点，新华社报道",
+            "url": "https://www.cnfin.com/hb-lb/detail/20261231/4516392_1.html",
+            "verification": "full_text"
+          }
+        }
+      ]
+    },
+    {
+      "id": "20261231-a-share-year-end-close",
+      "category": "positive",
+      "markets": [
+        "A股"
+      ],
+      "topic": "A股行情与年末收盘",
+      "publishedAt": "2026-12-31T15:20:00+08:00",
+      "eventAt": "2026-12-31T15:00:00+08:00",
+      "timeLabel": "北京时间12/31 15:00收盘，北京日报15:20报道",
+      "title": "A股三大股指收涨结束全年交易，超4700只个股上涨",
+      "summary": "A股年内最后一个交易日三大股指均收涨，深证成指涨1.68%、超4700只个股上涨，年末盘面情绪有所回暖。",
+      "highlights": [
+        "三大股指均收涨",
+        "超4700只个股上涨"
+      ],
+      "analysis": "上证指数涨0.76%，创业板指涨1.45%。当天上涨范围较广，全年沪指仍下跌约9%，创业板指跌约三成。日内反弹反映当天的买卖情况，理解长期表现还需看更长周期的起点和终点。",
+      "knowledge": {
+        "term": "区间收益率",
+        "explanation": "区间收益率按同一个标的在区间起点和终点的价格变化计算。一天和一年的起点不同，可以得出不同方向的结果。",
+        "example": "假设某指数年初为100点，最后一个交易日前为89点，最后收于90点。最后一天上涨约1.1%，全年下跌10%。"
+      },
+      "watch": "节后看主要指数、上涨家数和成交额是否共同回升。",
+      "caveat": "日内涨跌与全年累计涨跌使用各自的比较基准。全年数字为指数点位口径，各家基金和个股回报取决于持仓和费用。",
+      "sources": [
+        {
+          "name": "北京日报｜12月31日收盘指数及个股涨跌",
+          "url": "https://news.bjd.com.cn/2026/12/31/12088272.shtml",
+          "verification": "full_text",
+          "publishedAt": "2026-12-31T15:20:00+08:00"
+        },
+        {
+          "name": "深圳商报·读创｜2026年A股收官，东方财富转载",
+          "url": "https://finance.eastmoney.com/a/202612313969235321.html",
+          "verification": "full_text",
+          "publishedAt": "2026-12-31T17:00:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "20261231-fed-december-minutes-rates",
+      "category": "negative",
+      "markets": [
+        "美股",
+        "A股"
+      ],
+      "topic": "美国货币政策",
+      "publishedAt": "2026-12-30T14:00:00-05:00",
+      "timeLabel": "美联储美东12/30 14:00发布，北京时间12/31 03:00",
+      "title": "美联储纪要显示，几乎所有参会者预计仍可能需要加息",
+      "summary": "美联储12月会议纪要显示多数决策者担忧通胀下降停滞，几乎所有参会者在基准情景下预计仍可能需要加息，利率预期可能继续压制高估值股票。",
+      "highlights": [
+        "通胀下降停滞",
+        "在基准情景下预计仍可能需要加息"
+      ],
+      "analysis": "12月8日至9日的会议已把联邦基金利率目标区间上调25个基点至4.00%至4.25%。本次公布了当时的讨论，几乎所有参会者认为在其基准经济情景下，进一步提高利率可能合适。债券利率较高时，投资者对股票所要求的回报通常也会提高。",
+      "knowledge": {
+        "term": "利率预期",
+        "explanation": "市场会根据通胀、就业和央行表态，估计以后利率可能到什么水平。预期会影响今天的债券价格、融资成本和股票估值。",
+        "example": "假设投资者原先预计明年利率为4%，新数据使他们把预估上调到4.5%。即使央行当天没有调整利率，部分资产也可能提前重新定价。"
+      },
+      "watch": "关注下一批美国通胀与就业数据、国债收益率和下次美联储会议。",
+      "caveat": "纪要回顾12月会议中的判断。未来利率需要按当时公布的数据与后续表决结果确认。",
+      "sources": [
+        {
+          "name": "美联储｜纪要发布公告及美东发布时间",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+          "verification": "full_text",
+          "publishedAt": "2026-12-30T14:00:00-05:00"
+        },
+        {
+          "name": "美联储｜12月8日至9日议息会议纪要全文",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+          "verification": "full_text"
+        },
+        {
+          "name": "路透社｜纪要要点和政策利率区间，MarketScreener转载",
+          "url": "https://www.marketscreener.com/news/fed-december-meeting-minutes-show-strong-lean-to-more-rate-hikes-heightened-inflation-concern-ce7959d8d08cf422",
+          "verification": "full_text",
+          "publishedAt": "2026-12-30T14:02:00-05:00",
+          "updatedAt": "2026-12-30T15:51:00-05:00"
+        }
+      ]
+    },
+    {
+      "id": "20261231-china-december-manufacturing-pmi",
+      "category": "neutral",
+      "markets": [
+        "A股"
+      ],
+      "topic": "中国经济景气",
+      "publishedAt": "2026-12-31T10:31:23+08:00",
+      "timeLabel": "国家统计局12/31发布，中新网北京时间10:31报道",
+      "title": "中国12月制造业PMI回升至49.5%，仍低于50",
+      "summary": "12月制造业PMI升至49.5%，非制造业商务活动指数回到50.0%，调查显示整体小幅改善，制造业需求仍需新数据确认。",
+      "highlights": [
+        "制造业PMI升至49.5%",
+        "非制造业商务活动指数回到50.0%"
+      ],
+      "analysis": "制造业PMI较11月上升0.1个百分点。非制造业商务活动指数升0.3个百分点，综合PMI产出指数升至50.4%。可以把生产、订单和行业分项分开看，判断需求改善能否持续。",
+      "knowledge": {
+        "term": "制造业PMI",
+        "aliases": [
+          "制造业采购经理指数"
+        ],
+        "explanation": "制造业PMI根据企业采购、生产、订单等方面的月度问卷编成。高于50通常代表较上月扩张，低于50通常代表较上月收缩，指数变化反映景气方向。",
+        "example": "假设上月PMI为49.0，本月变为49.5，指数仍低于50，但收缩信号比上月弱了一些。"
+      },
+      "watch": "关注次月新订单、生产和就业分项，以及随后公布的工业增加值。",
+      "caveat": "PMI是当月景气调查，49.5是指数点位，实际产出增速需另看统计数据。",
+      "sources": [
+        {
+          "name": "国家统计局｜12月采购经理指数解读",
+          "url": "https://www.stats.gov.cn/sj/sjjd/202612/t20261231_1966219.html",
+          "verification": "full_text"
+        },
+        {
+          "name": "中新网｜12月制造业与非制造业数据",
+          "url": "https://www.chinanews.com/cj/2026/12-31/10757705.shtml",
+          "verification": "full_text",
+          "publishedAt": "2026-12-31T10:31:23+08:00"
+        }
+      ]
+    },
+    {
+      "id": "20261231-us-wednesday-close",
+      "category": "negative",
+      "markets": [
+        "美股",
+        "A股"
+      ],
+      "topic": "美股行情",
+      "publishedAt": null,
+      "eventAt": "2026-12-30T16:00:00-05:00",
+      "timeLabel": "美东12/30 16:00常规收盘，北京时间12/31 05:00",
+      "title": "隔夜美股三大指数下跌，道指约跌1%",
+      "summary": "美东周三标普500和纳指均跌约0.8%，道指跌约1%，主要指数同步走弱可能继续压抑短线风险偏好。",
+      "highlights": [
+        "标普500和纳指均跌约0.8%",
+        "道指跌约1%"
+      ],
+      "analysis": "标普500收于7331.44点，纳斯达克综合指数收于24729.82点。美联社报道，美股主要指数连续第三个交易日收低。年末行情要结合成交量和行业表现判断下跌的持续性。",
+      "knowledge": {
+        "term": "常规交易时段",
+        "explanation": "交易所白天的主要股票交易时段通常称为常规交易时段。市场回顾里的收盘涨跌，通常比较两个常规交易日的正式收盘价。",
+        "example": "假设股票昨收100美元，今日常规交易收于98美元，盘后又报99美元。当天正式收盘涨跌按98美元计算，为下跌2%。"
+      },
+      "watch": "观察美东12月31日常规盘的涨跌家数、行业表现与成交量。",
+      "caveat": "行情属于美东12月30日常规收盘。12月31日美股常规交易在本期北京时间22:00截稿后开始。",
+      "sources": [
+        {
+          "name": "美联社｜美东12月30日主要股指收盘",
+          "url": "https://apnews.com/article/452fc0f1432ad4cb4c2f33d1ca5b34a4",
+          "verification": "full_text"
+        },
+        {
+          "name": "美联社｜连续三日下跌与周三市场回顾",
+          "url": "https://apnews.com/article/0251181728131a5f5d53b2f2fbecf9ad",
+          "verification": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "20261231-us-refined-copper-tariff",
+      "category": "neutral",
+      "markets": [
+        "A股",
+        "美股"
+      ],
+      "topic": "贸易政策与金属",
+      "publishedAt": "2026-12-31T12:01:58+08:00",
+      "timeLabel": "白宫公布已签署的公告，凤凰网北京时间12/31 12:01报道",
+      "title": "美国公告对指定进口精炼铜加征15%关税",
+      "summary": "美国发布精炼铜关税公告，指定进口品自2027年1月1日起加征15%，美国铜材采购成本和区域铜价可能受到影响。",
+      "highlights": [
+        "指定进口品自2027年1月1日起加征15%",
+        "区域铜价可能受到影响"
+      ],
+      "analysis": "公告覆盖附件列明的精炼铜产品及部分铜合金，并安排2028年1月1日起将税率提高至30%。关税提高符合范围的进口成本，可能增强美国本地炼铜的相对竞争力，同时使依赖进口的美国制造商承担更多采购压力。",
+      "knowledge": {
+        "term": "从价关税",
+        "explanation": "从价关税按进口货物计税价值的一定比例征收。进口商先缴纳税款，成本最终由进口商、供货企业和下游客户承担多少，要看各方的议价能力。",
+        "example": "假设一批货物计税价格为100万美元，适用15%的附加从价关税，仅这项税就为15万美元。实际总税费还取决于其他适用条款。"
+      },
+      "watch": "关注美方后续执行细则、美国和伦敦两地铜价及跨境库存流向。",
+      "caveat": "本期确认的是白宫公告及其列明的实施安排。15%适用于附件列明的货品，按公告自美东2027年1月1日00:01适用，实际税费仍需结合货品及例外条款。",
+      "sources": [
+        {
+          "name": "美国白宫｜精炼铜关税公告、适用范围与生效条款",
+          "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+          "verification": "full_text"
+        },
+        {
+          "name": "凤凰网｜财闻对精炼铜关税公告的同期报道",
+          "url": "https://finance.ifeng.com/c/8zIlXzdh6T2",
+          "verification": "full_text",
+          "publishedAt": "2026-12-31T12:01:58+08:00",
+          "updatedAt": "2026-12-31T13:26:09+08:00"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-31",
+          "stage": "announcement",
+          "text": "同期媒体报道白宫已公布签署后的精炼铜关税公告。",
+          "source": {
+            "name": "凤凰网｜财闻对精炼铜关税公告的同期报道",
+            "url": "https://finance.ifeng.com/c/8zIlXzdh6T2",
+            "verification": "full_text",
+            "publishedAt": "2026-12-31T12:01:58+08:00",
+            "updatedAt": "2026-12-31T13:26:09+08:00"
+          }
+        },
+        {
+          "date": "2027-01-01",
+          "stage": "scheduled",
+          "text": "对公告附件列明的进口精炼铜产品开始适用15%的附加关税。",
+          "source": {
+            "name": "美国白宫｜精炼铜关税公告、适用范围与生效条款",
+            "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+            "verification": "full_text"
+          }
+        },
+        {
+          "date": "2028-01-01",
+          "stage": "scheduled",
+          "text": "公告安排将相关附加税率提高至30%。",
+          "source": {
+            "name": "美国白宫｜精炼铜关税公告、适用范围与生效条款",
+            "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+            "verification": "full_text"
+          }
+        },
+        {
+          "stage": "watch",
+          "text": "核对执行范围、例外条款和各地区铜价差异。",
+          "source": {
+            "name": "美国白宫｜精炼铜关税公告、适用范围与生效条款",
+            "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+            "verification": "full_text"
+          }
+        }
+      ]
+    },
+    {
+      "id": "20261231-oil-rebound-and-official-stocks",
+      "category": "negative",
+      "markets": [
+        "A股",
+        "美股"
+      ],
+      "topic": "原油与地缘供应风险",
+      "publishedAt": null,
+      "eventAt": "2026-12-31T11:30:00Z",
+      "timeLabel": "北京时间12/31 19:30期货盘中报价，《海峡时报》20:50转载路透社",
+      "title": "布伦特原油期货盘中涨逾6%，美国官方库存确认增加",
+      "summary": "中东供给担忧升温，布伦特原油期货盘中涨约6.1%，若高油价延续，燃料使用企业的成本压力可能增加。",
+      "highlights": [
+        "布伦特原油期货盘中涨约6.1%",
+        "若高油价延续，燃料使用企业的成本压力可能增加"
+      ],
+      "analysis": "路透社报道北京时间19:30布伦特期货报89.46美元、涨约6.1%，WTI报81.12美元、涨约6.2%。美国能源信息署公布，截至12月25日的一周商业原油库存增加约500万桶。库存反映过去一周的供需，今天的期货价格还会计入交易者对未来供应的担忧。",
+      "knowledge": {
+        "term": "期货换月",
+        "explanation": "不同交割月份的期货是不同合约。最近月份合约结束交易后，市场常把下一月份合约作为主要报价。比较涨跌时要对照同一合约此前的价格。",
+        "example": "假设2月合约前一日最后报87美元，3月合约当日从84涨到89美元。3月合约的涨幅应以84为基准。"
+      },
+      "watch": "关注中东原油运输、同一交割月的期货结算价和下周官方库存。",
+      "caveat": "洲际交易所的布伦特2月合约12月30日结束交易，两日的近月合约可能不同。本期引用当天盘中涨幅，实际供给变化与正式结算仍待核实。",
+      "sources": [
+        {
+          "name": "路透社｜布伦特及WTI的11:30 GMT期货报价，《海峡时报》转载",
+          "url": "https://www.straitstimes.com/business/oil-prices-up-6-after-report-that-us-is-weighing-new-iran-strikes",
+          "verification": "full_text",
+          "publishedAt": "2026-12-31T20:50:00+08:00",
+          "updatedAt": "2026-12-31T21:13:00+08:00"
+        },
+        {
+          "name": "路透社｜EIA周度库存结果，BOE Report转载",
+          "url": "https://boereport.com/2026/12/30/us-crude-stocks-and-distillate-inventories-rise-gasoline-inventories-fall-eia-says/amp/",
+          "verification": "full_text"
+        },
+        {
+          "name": "洲际交易所｜布伦特2月、3月期货合约交易截止日期",
+          "url": "https://www.ice.com/products/219/brent-crude-futures/expiry",
+          "verification": "full_text"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-30",
+          "stage": "background",
+          "text": "上一期记录了原油盘中走低及行业公布的库存预估。",
+          "source": {
+            "name": "路透社｜13:27 GMT原油期货行情与行业库存数据，Investing.com转载",
+            "url": "https://ca.investing.com/news/commodities-news/oil-prices-dip-despite-fresh-houthi-strikes-on-saudi-energy-facilities-5031627",
+            "verification": "full_text"
+          },
+          "article": {
+            "date": "2026-12-30",
+            "id": "20261230-oil-api-inventory-fall"
+          }
+        },
+        {
+          "date": "2026-12-30",
+          "stage": "outcome",
+          "text": "随后公开的美国能源信息署数据确认商业原油库存增加约500万桶。",
+          "source": {
+            "name": "路透社｜EIA周度库存结果，BOE Report转载",
+            "url": "https://boereport.com/2026/12/30/us-crude-stocks-and-distillate-inventories-rise-gasoline-inventories-fall-eia-says/amp/",
+            "verification": "full_text"
+          }
+        },
+        {
+          "date": "2026-12-31",
+          "stage": "outcome",
+          "text": "路透社报道，布伦特期货在当天19:30（北京时间）盘中报每桶89.46美元。",
+          "source": {
+            "name": "路透社｜布伦特及WTI的11:30 GMT期货报价，《海峡时报》转载",
+            "url": "https://www.straitstimes.com/business/oil-prices-up-6-after-report-that-us-is-weighing-new-iran-strikes",
+            "verification": "full_text",
+            "publishedAt": "2026-12-31T20:50:00+08:00",
+            "updatedAt": "2026-12-31T21:13:00+08:00"
+          }
+        },
+        {
+          "stage": "watch",
+          "text": "关注同一交割月的结算行情和可核实的运输变化。",
+          "source": {
+            "name": "洲际交易所｜布伦特2月、3月期货合约交易截止日期",
+            "url": "https://www.ice.com/products/219/brent-crude-futures/expiry",
+            "verification": "full_text"
+          }
+        }
+      ]
+    },
+    {
+      "id": "20261231-pboc-year-end-net-addition",
+      "category": "neutral",
+      "markets": [
+        "A股"
+      ],
+      "topic": "年末流动性",
+      "publishedAt": "2026-12-31T09:52:00+08:00",
+      "timeLabel": "央行12/31操作，香港电台北京时间09:52报道",
+      "title": "央行跨年隔夜逆回购9935亿元，净投放7820亿元",
+      "summary": "央行开展9935亿元隔夜逆回购，扣除到期后净投放7820亿元，补充了银行体系跨年短期资金。",
+      "highlights": [
+        "隔夜逆回购",
+        "净投放7820亿元"
+      ],
+      "analysis": "央行操作利率仍为1.25%，当天有2115亿元到期。经济参考报报道，截至北京时间16:00，银行间DR001和DR007分别报1.34%和1.51%。年底结算需求较集中，即使有新资金投放，不同期限的借钱成本仍可能走高。",
+      "knowledge": {
+        "term": "净投放",
+        "explanation": "在同一统计范围内，央行当天新提供的资金减去到期收回的资金，若为正数，就是净投放。它衡量当天资金余额增加的部分。",
+        "example": "假设央行投放500亿元，同日有200亿元到期收回，净投放是300亿元。"
+      },
+      "watch": "关注节后这笔隔夜资金的到期安排，以及银行间短期回购利率。",
+      "caveat": "7820亿元采用当日公开市场逆回购口径。后续资金价格还受到集中到期、结算需求和央行续作影响。",
+      "sources": [
+        {
+          "name": "香港电台｜逆回购操作、净投放和当日到期额",
+          "url": "https://gbcode.rthk.hk/TuniS/news.rthk.hk/rthk/ch/component/k2/1883484-20261231.htm?spTabChangeable=0",
+          "verification": "full_text",
+          "publishedAt": "2026-12-31T09:52:00+08:00"
+        },
+        {
+          "name": "经济参考报｜逆回购净投放计算和银行间资金利率",
+          "url": "https://www.jjckb.cn/20261231/ba7f28ff82614bd08507db8ded87d30c/c.html",
+          "verification": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "20261231-china-gdp-year-end-estimate",
+      "category": "neutral",
+      "markets": [
+        "A股"
+      ],
+      "topic": "中国年度经济",
+      "publishedAt": "2026-12-31T17:39:01+08:00",
+      "timeLabel": "新华社北京时间12/31 17:39刊发新年茶话会讲话",
+      "title": "年末讲话预计2026年经济增长约4.6%，总量约148万亿元",
+      "summary": "国家主席习近平在年末茶话会上预计2026年经济增长约4.6%、总量约148万亿元，为市场提供等待年度统计初核时的参考。",
+      "highlights": [
+        "预计2026年经济增长约4.6%",
+        "总量约148万亿元"
+      ],
+      "analysis": "新华社刊发讲话全文，给出了对全年增长和总量的预计。观察企业收入和需求时，可以把经济总量和增长率一起看，也需要看物价、行业产出及上市公司经营状况。",
+      "knowledge": {
+        "term": "名义国内生产总值",
+        "aliases": [
+          "名义GDP"
+        ],
+        "explanation": "名义GDP按当期价格计算一段时间内新增生产的最终产品和服务的价值。总量会受到实际产出和价格变化共同影响。",
+        "example": "假设一个经济体只生产100件产品，单价从10元升到11元，名义产值由1000元变为1100元，实际产量仍为100件。"
+      },
+      "watch": "留意国家统计局年度GDP初步核算及相关价格和行业数据。",
+      "caveat": "4.6%左右和约148万亿元均为讲话中的预计数。年度统计初核、分行业数据和后续修订仍待发布。",
+      "sources": [
+        {
+          "name": "新华社｜全国政协新年茶话会讲话全文",
+          "url": "https://www1.xinhuanet.com/politics/20261231/deb0875c47cd4befb1d8dc879a2c86fb/c.html",
+          "verification": "full_text",
+          "publishedAt": "2026-12-31T17:39:01+08:00"
+        },
+        {
+          "name": "新华社｜二〇二七年新年贺词中的总量预计，中国政府网稿",
+          "url": "https://www.mee.gov.cn/ywdt/szyw/202612/t20261231_1192768.shtml",
+          "verification": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "20261231-ymtc-holdings-ipo-suspension",
+      "category": "neutral",
+      "markets": [
+        "A股"
+      ],
+      "topic": "存储芯片与科创板融资",
+      "publishedAt": "2026-12-31T18:07:37+08:00",
+      "timeLabel": "上交所12/31显示状态变更，IT之家北京时间18:07报道",
+      "title": "长存控股科创板IPO因财务资料过期中止审核",
+      "summary": "长存控股因财务资料过期需要补充提交，科创板IPO审核暂时中止，发行时间仍需等待后续审核进度。",
+      "highlights": [
+        "科创板IPO审核暂时中止",
+        "发行时间仍需等待后续审核进度"
+      ],
+      "analysis": "京报网和IT之家均报道，上交所项目状态变更为中止，原因是申请文件中的财务资料需要更新。补交新资料后，项目仍需按交易所流程接受审核。上市进度对存储行业融资机会的影响，要看后续状态和发行安排。",
+      "knowledge": {
+        "term": "首次公开发行",
+        "aliases": [
+          "IPO"
+        ],
+        "explanation": "首次公开发行是企业第一次向公众出售股票。申请阶段，交易所会依据规则审核文件，企业要提供有效并及时更新的财务资料。",
+        "example": "假设一家企业申请IPO时提交了一套财报，审核期间财务资料超过有效期，企业就需要补交更新后的报表，再按程序推进。"
+      },
+      "watch": "关注补交财务资料、上交所项目状态和后续募资安排。",
+      "caveat": "本次确认的是审核中止及其原因。恢复审核、发行价格和实际上市时间均需等交易所及公司披露。",
+      "sources": [
+        {
+          "name": "IT之家｜上交所披露长存控股审核状态变更",
+          "url": "https://www.ithome.com/1/050/587.htm",
+          "verification": "full_text",
+          "publishedAt": "2026-12-31T18:07:37+08:00"
+        },
+        {
+          "name": "北京日报｜长存控股中止审核原因",
+          "url": "https://news.bjd.com.cn/2026/12/31/12088647.shtml",
+          "verification": "full_text",
+          "publishedAt": "2026-12-31T18:45:00+08:00"
+        }
+      ]
+    }
+  ]
+}
