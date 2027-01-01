@@ -1,0 +1,382 @@
+{
+  "date": "2027-01-01",
+  "windowStart": "2026-12-31T22:00:00+08:00",
+  "windowEnd": "2027-01-01T22:00:00+08:00",
+  "backfilled": false,
+  "outlook": "元旦A股和美股均休市，隔夜美股收低、原油急涨及汽车贸易摩擦使海外消息面偏谨慎，部分中国车企的年度销量和交付表现提供局部支撑。",
+  "coverageNote": "本期覆盖北京时间12月31日22:00之后至1月1日22:00。A股和美股常规盘1月1日休市，美股行情为美东12月31日实际收盘，对应北京时间1月1日05:00。原油采用美东12月31日交易时段的期货结算。美国对加拿大汽车新关税的生效日和中方反制措施的细则截至本期均未核实。",
+  "featuredArticleIds": [
+    "20270101-us-stocks-year-end-close",
+    "20270101-crude-year-end-settlement",
+    "20270101-china-automaker-full-year-sales"
+  ],
+  "items": [
+    {
+      "id": "20270101-us-stocks-year-end-close",
+      "category": "negative",
+      "markets": [
+        "美股",
+        "A股"
+      ],
+      "topic": "美股年末收盘",
+      "publishedAt": null,
+      "eventAt": "2026-12-31T16:00:00-05:00",
+      "timeLabel": "美东12/31 16:00常规盘收盘，北京时间1/1 05:00",
+      "title": "美股2026年最后一场交易收低，标普500全年仍上涨6.1%",
+      "summary": "美股三大指数在2026年最后一场交易均下跌，标普500当日跌0.9%、全年涨6.1%，短线回落可能让节后资金更谨慎。",
+      "highlights": [
+        "标普500当日跌0.9%、全年涨6.1%",
+        "短线回落可能让节后资金更谨慎"
+      ],
+      "analysis": "道琼斯工业平均指数下跌约0.9%，纳斯达克综合指数下跌约1.0%。标普500的当日涨跌与全年涨跌使用不同起点，所以一年整体上涨和最后一天下跌可以同时发生。A股节后的表现还取决于国内消息和资金流向。",
+      "knowledge": {
+        "term": "区间收益率",
+        "aliases": [
+          "区间涨跌幅"
+        ],
+        "explanation": "区间收益率衡量一段时间内从起点到终点的回报。对这里使用的指数点位，计算方式是期末点位除以期初点位再减一。这些指数涨跌按点位计算，未计入再投资股息。",
+        "example": "假设一个指数年初是100点、倒数第二天是110点、年末是106点，最后一天跌约3.6%，全年仍涨6%。"
+      },
+      "watch": "看假期后首个交易日的涨跌是否延续，以及下跌是否扩展到更多行业。",
+      "caveat": "以上是美东12月31日收盘数据，百分比按报道四舍五入；1月1日A股和美股常规盘均休市。",
+      "sources": [
+        {
+          "name": "美联社｜美股12月31日收盘与2026年指数表现",
+          "url": "https://apnews.com/article/5100e06c7dfd3bae4fc2b18021c0b273",
+          "verification": "full_text"
+        },
+        {
+          "name": "纽约证券交易所｜2027年美股休市日历与常规交易时段",
+          "url": "https://www.nyse.com/trade/hours-calendars",
+          "verification": "full_text"
+        },
+        {
+          "name": "上海证券交易所｜元旦休市及1月4日复市安排",
+          "url": "https://www.sse.com.cn/disclosure/announcement/general/c/c_20261223_10841920.shtml",
+          "verification": "full_text"
+        },
+        {
+          "name": "深圳证券交易所｜2027年元旦休市安排",
+          "url": "https://www.szse.cn/disclosure/notice/general/t20261223_624535.html",
+          "verification": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "20270101-crude-year-end-settlement",
+      "category": "negative",
+      "markets": [
+        "A股",
+        "美股"
+      ],
+      "topic": "国际原油与燃料成本",
+      "publishedAt": "2026-12-31T19:39:00Z",
+      "timeLabel": "布伦特结算快讯于北京时间1/1 03:39发出",
+      "title": "布伦特3月原油期货结算涨7.13%，WTI 2月合约涨5.91%",
+      "summary": "布伦特3月期货结算涨7.13%至每桶90.33美元、WTI 2月期货涨5.91%至80.87美元，若高油价延续，燃料使用企业的成本压力可能增加。",
+      "highlights": [
+        "布伦特3月期货结算涨7.13%至每桶90.33美元",
+        "WTI 2月期货涨5.91%至80.87美元",
+        "燃料使用企业的成本压力可能增加"
+      ],
+      "analysis": "本期确认的是12月31日交易时段的结算结果。布伦特2月合约已于12月30日结束交易，3月合约的涨幅以自身前一结算价84.32美元为基准。供给担忧可能推高期货价格，航空和物流企业的实际采购成本还取决于采购周期及各自锁价安排。",
+      "knowledge": {
+        "term": "期货结算价",
+        "aliases": [
+          "结算价"
+        ],
+        "explanation": "期货结算价是交易所对指定合约在交易日确定的结算用价格，也用来算持仓盈亏。比较单日涨跌时，要找同一交割月合约前一日的结算价。",
+        "example": "假设3月原油合约从每桶80美元结算到84美元，它当日上涨5%；即使已经到期的2月合约最后结算在82美元，计算3月合约的涨幅仍用80美元。"
+      },
+      "watch": "看下一次结算是否维持高位，并关注实际供应和库存数据，以及用油企业的成本披露。",
+      "caveat": "这里是美东12月31日的期货结算，快讯在北京时间1月1日发出；期货价格变化对现货价格和公司利润的影响有待验证。",
+      "sources": [
+        {
+          "name": "FinancialJuice｜12月31日布伦特与WTI期货结算快讯",
+          "url": "https://account2.financialjuice.com/news/2rkVGW/brent-crude-futures-settle-at-90-33-bbl-up-6-01-7-13",
+          "verification": "full_text",
+          "publishedAt": "2026-12-31T19:39:00Z"
+        },
+        {
+          "name": "美联社｜布伦特与美国基准原油的结算价和涨幅",
+          "url": "https://apnews.com/article/336451e25b4884a601ec0e85366b7543",
+          "verification": "full_text"
+        },
+        {
+          "name": "Centrifax｜布伦特3月、WTI 2月合约及同月比较",
+          "url": "https://centrifax.com/article/oil-surges-year-end-settlement-2027-01-01",
+          "verification": "full_text"
+        },
+        {
+          "name": "洲际交易所｜布伦特各交割月期货最后交易日",
+          "url": "https://www.ice.com/products/219/brent-crude-futures/expiry",
+          "verification": "full_text"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-31",
+          "stage": "background",
+          "text": "前一期记录了布伦特近月期货上涨的盘中报价，尚未取得结算价。",
+          "source": {
+            "name": "路透社｜12月31日盘中报价，《海峡时报》转载",
+            "url": "https://www.straitstimes.com/business/oil-prices-up-6-after-report-that-us-is-weighing-new-iran-strikes",
+            "verification": "full_text"
+          },
+          "article": {
+            "date": "2026-12-31",
+            "id": "20261231-oil-rebound-and-official-stocks"
+          }
+        },
+        {
+          "date": "2027-01-01",
+          "stage": "outcome",
+          "text": "北京时间凌晨发布的快讯确认了上一交易时段的结算价格。",
+          "source": {
+            "name": "FinancialJuice｜12月31日布伦特与WTI期货结算快讯",
+            "url": "https://account2.financialjuice.com/news/2rkVGW/brent-crude-futures-settle-at-90-33-bbl-up-6-01-7-13",
+            "verification": "full_text",
+            "publishedAt": "2026-12-31T19:39:00Z"
+          }
+        },
+        {
+          "stage": "watch",
+          "text": "跟踪后续结算和实际原油供应，判断这次跳涨能否持续。",
+          "source": {
+            "name": "美联社｜布伦特与美国基准原油的结算价和涨幅",
+            "url": "https://apnews.com/article/336451e25b4884a601ec0e85366b7543",
+            "verification": "full_text"
+          }
+        }
+      ]
+    },
+    {
+      "id": "20270101-china-automaker-full-year-sales",
+      "category": "positive",
+      "markets": [
+        "A股",
+        "美股"
+      ],
+      "topic": "中国车企年度交付",
+      "publishedAt": "2027-01-01T19:23:00+08:00",
+      "timeLabel": "车企1/1披露，21世纪经济报道北京时间19:23汇总",
+      "title": "比亚迪全年销售逾460万辆，蔚来全年交付增长24.1%",
+      "summary": "比亚迪全年销售逾460万辆、乘用车及皮卡海外销量增长76.5%，蔚来全年交付增长24.1%，为两家公司经营规模提供正面数据。",
+      "highlights": [
+        "比亚迪全年销售逾460万辆",
+        "乘用车及皮卡海外销量增长76.5%",
+        "蔚来全年交付增长24.1%"
+      ],
+      "analysis": "比亚迪全年乘用车及皮卡海外销量约185.3万辆。蔚来全年交付40.45万辆，但12月交付3.56万辆，同比约降26.1%。全年规模和单月变化要分别看，也要结合销量较大的车型是否有足够的单车利润。",
+      "knowledge": {
+        "term": "汽车交付量",
+        "aliases": [
+          "交付量"
+        ],
+        "explanation": "汽车交付量是车企按披露口径在某段时间交付的车辆数。销量可能按批发或零售等口径统计，跨公司比较前要先看各自披露口径。",
+        "example": "假设一家车企在12月签下1000份订单，只交付了800辆，剩余订单要等下一月交车，12月交付量为800辆。"
+      },
+      "watch": "关注1月交付、海外销量是否继续增长，以及财报里的交付结构、平均售价和利润率。",
+      "caveat": "汇总的是公司经营数据，比亚迪海外销量统计乘用车和皮卡，与蔚来的整车交付口径不同。实际盈利仍需等财报。",
+      "sources": [
+        {
+          "name": "21世纪经济报道｜主要车企2026年交付及比亚迪海外销量",
+          "url": "https://m.21jingji.com/article/20270101/herald/102a10d912e2ca9d740f954e693d39d8.html",
+          "verification": "full_text",
+          "publishedAt": "2027-01-01T19:23:00+08:00"
+        },
+        {
+          "name": "中讯社｜比亚迪全年累计销量及乘用车和皮卡海外销量",
+          "url": "https://www.cnsonews.com.cn/auto-news/20270101/5ef5828190a9bf4e4b24aacaacaf473c.html",
+          "verification": "full_text"
+        },
+        {
+          "name": "蔚来｜2026年12月和全年交付公告",
+          "url": "https://www.nio.com/news/20270101001",
+          "verification": "full_text"
+        },
+        {
+          "name": "每日经济新闻｜蔚来12月交付同比及分品牌数据",
+          "url": "https://m.nbd.com.cn/articles/2027-01-01/4693382.html",
+          "verification": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "20270101-us-canada-auto-tariffs",
+      "category": "negative",
+      "markets": [
+        "美股"
+      ],
+      "topic": "北美汽车关税",
+      "publishedAt": "2026-12-31T19:19:00-05:00",
+      "timeLabel": "美东12/31 19:19媒体报道公告，北京时间1/1 08:19",
+      "title": "美国宣布加拿大乘用车关税拟升至35%，生效日待通知",
+      "summary": "美国公告将把加拿大乘用车关税由25%提高至35%，并对相关核心零部件征35%，可能抬高北美汽车供应链成本，生效日仍待通知。",
+      "highlights": [
+        "关税由25%提高至35%",
+        "可能抬高北美汽车供应链成本",
+        "生效日仍待通知"
+      ],
+      "analysis": "白宫表示，新税率在美国商务部发布《联邦公报》通知后一周内生效。汽车组装常跨境采购零件，实际影响取决于适用产品、计税价值和企业能否把新增成本转给客户。加拿大政府表示将视实施情况回应。",
+      "knowledge": {
+        "term": "关税计税基础",
+        "aliases": [
+          "计税价值",
+          "计税基础"
+        ],
+        "explanation": "关税计税基础是计算关税时适用的货物价值。按货值比例征税时，最终税额取决于税率和哪些价值被计入计税基础。",
+        "example": "假设某笔货物的计税价值维持在1万美元，税率从25%变到35%后，关税就从2500美元变为3500美元，增加1000美元。"
+      },
+      "watch": "关注美国商务部的《联邦公报》通知、适用范围和通关规则，同时留意加拿大是否公布具体应对措施。",
+      "caveat": "截至北京时间1月1日22:00，已核实公告和拟调整的税率，尚未核实新税率的具体生效日或海关已按新税率征收的实例。",
+      "sources": [
+        {
+          "name": "美国白宫｜调整加拿大乘用车与核心零部件进口关税的公告",
+          "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-american-automotive-manufacturing-and-adjusting-imports-of-automobiles-and-automobile-parts-into-the-united-states/",
+          "verification": "full_text"
+        },
+        {
+          "name": "美国白宫｜税率、适用范围与生效通知",
+          "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/",
+          "verification": "full_text"
+        },
+        {
+          "name": "华盛顿邮报｜12月31日晚关税公告及加拿大回应",
+          "url": "https://www.washingtonpost.com/business/2026/12/31/trump-raise-tariffs-canadian-cars-auto-parts-35-percent/",
+          "verification": "full_text",
+          "publishedAt": "2026-12-31T19:19:00-05:00"
+        },
+        {
+          "name": "加拿大总理办公室｜对美国汽车关税公告的声明",
+          "url": "https://www.pm.gc.ca/en/news/statements/2026/12/31/statement-prime-minister-carney-proposed-us-auto-tariffs",
+          "verification": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "20270101-china-response-connected-vehicle-law",
+      "category": "negative",
+      "markets": [
+        "A股",
+        "美股"
+      ],
+      "topic": "网联汽车市场准入",
+      "publishedAt": "2027-01-01T12:00:00+08:00",
+      "timeLabel": "中国商务部北京时间1/1 12:00公布回应",
+      "title": "商务部回应美国网联汽车限制法成法，称将适时公布反制措施",
+      "summary": "中国商务部回应美国网联汽车安全法已签署成法，称将适时公布反制措施，相关车企和供应商的市场准入不确定性上升。",
+      "highlights": [
+        "称将适时公布反制措施",
+        "相关车企和供应商的市场准入不确定性上升"
+      ],
+      "analysis": "白宫确认美国总统于美东12月30日签署法律，限制来自特定国家或受其控制的网联车辆及相关软硬件在美进口或销售。本期新增的是商务部的公开回应，企业需要根据自身产品、供应链和销售地核查是否会受影响。",
+      "knowledge": {
+        "term": "市场准入",
+        "aliases": [],
+        "explanation": "市场准入指商品或企业进入一个市场销售或运营所需满足的条件，包括许可、产品标准和进口限制等。",
+        "example": "假设某国只允许通过特定审核的车型上市，车企即使已经有客户下单，也需要先确认车辆是否满足准入要求。"
+      },
+      "watch": "关注中方措施的正式文本和适用对象，以及美方执行口径和相关企业披露的合规安排。",
+      "caveat": "美国签署日期早于本期窗口；本期核实的是中方在1月1日的回应。反制措施的内容、实施日期和实际影响仍待公开证据。",
+      "sources": [
+        {
+          "name": "中国商务部｜1月1日就美国网联汽车安全法成法答记者问",
+          "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2027/art_94ee7dc4d6f640798f0ec2aea00ad7bf.html",
+          "verification": "full_text",
+          "publishedAt": "2027-01-01T12:00:00+08:00"
+        },
+        {
+          "name": "美国白宫｜12月30日签署 H.R. 8730 成法",
+          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/",
+          "verification": "full_text"
+        },
+        {
+          "name": "美国政府出版局｜H.R. 8730 经国会通过的文本",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr8730enr",
+          "verification": "full_text"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-18",
+          "stage": "background",
+          "text": "JR News前期记录美国国会通过法案，当时仍待总统签署。",
+          "source": {
+            "name": "美国众议院书记官办公室｜有关法案的第380次表决",
+            "url": "https://clerk.house.gov/Votes/2026380",
+            "verification": "full_text"
+          },
+          "article": {
+            "date": "2026-12-18",
+            "id": "20261218-us-connected-vehicle-bill"
+          }
+        },
+        {
+          "date": "2026-12-30",
+          "stage": "outcome",
+          "text": "美国总统于美东12月30日签署法案，白宫随后公布签署事实。",
+          "source": {
+            "name": "美国白宫｜12月30日签署 H.R. 8730 成法",
+            "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/",
+            "verification": "full_text"
+          }
+        },
+        {
+          "date": "2027-01-01",
+          "stage": "announcement",
+          "text": "中国商务部公布回应，称将适时公布反制措施。",
+          "source": {
+            "name": "中国商务部｜1月1日就美国网联汽车安全法成法答记者问",
+            "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2027/art_94ee7dc4d6f640798f0ec2aea00ad7bf.html",
+            "verification": "full_text",
+            "publishedAt": "2027-01-01T12:00:00+08:00"
+          }
+        },
+        {
+          "stage": "watch",
+          "text": "等候反制措施的正式内容和具体实施时间。",
+          "source": {
+            "name": "中国商务部｜1月1日就美国网联汽车安全法成法答记者问",
+            "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2027/art_94ee7dc4d6f640798f0ec2aea00ad7bf.html",
+            "verification": "full_text",
+            "publishedAt": "2027-01-01T12:00:00+08:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "20270101-china-holiday-mobility-estimate",
+      "category": "neutral",
+      "markets": [
+        "A股"
+      ],
+      "topic": "元旦出行与服务消费",
+      "publishedAt": "2027-01-01T16:57:00+08:00",
+      "timeLabel": "人民网北京时间1/1 16:57引述交通运输部预计值",
+      "title": "元旦首日跨区域流动量预计2.06亿人次，同比略降",
+      "summary": "交通运输部预计元旦首日全国跨区域人员流动量约2.06亿人次、同比下降0.9%，假日出行需求整体接近去年同期，旅游消费仍待更多数据验证。",
+      "highlights": [
+        "预计元旦首日全国跨区域人员流动量约2.06亿人次",
+        "同比下降0.9%"
+      ],
+      "analysis": "该预计值比前一日增长1.9%，比去年同期略低，两个比较的参照时间不同。对交通、住宿和景区企业来说，客流要与客单价、出行距离及运营成本合看。",
+      "knowledge": {
+        "term": "跨区域人员流动量",
+        "aliases": [],
+        "explanation": "跨区域人员流动量按出行人次记录铁路、公路、水路和民航等方式的跨区域流动。人次可以重复计算同一人的多次出行。",
+        "example": "假设50个人分别在同一天跨城往返一次，按出行次数统计是100人次，独立出行者为50人。"
+      },
+      "watch": "关注交通运输部的假期汇总，以及旅游收入、酒店入住率等后续数据。",
+      "caveat": "这是首日预计值，假期总量和最终统计仍待发布。出行人次无法直接换算成游客人数、消费金额或企业利润。",
+      "sources": [
+        {
+          "name": "人民网｜交通运输部元旦首日跨区域流动量预计值",
+          "url": "https://finance.people.com.cn/BIG5/n1/2027/0101/c1004-40861965.html",
+          "verification": "full_text",
+          "publishedAt": "2027-01-01T16:57:00+08:00"
+        }
+      ]
+    }
+  ]
+}
