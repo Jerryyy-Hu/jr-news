@@ -1,0 +1,272 @@
+{
+  "date": "2027-01-02",
+  "windowStart": "2027-01-01T22:00:00+08:00",
+  "windowEnd": "2027-01-02T22:00:00+08:00",
+  "backfilled": false,
+  "outlook": "周末两市休市，中东港口暂停作业与美国芯片管制报道增添外部不确定性，国内出行预计同比小增，整体消息面偏谨慎。",
+  "coverageNote": "本期覆盖北京时间1月1日22:00之后至1月2日22:00。A股处于元旦假期，美股周末休市，本窗口内没有两市常规盘收盘行情。卡塔尔油气实际出口变化和美国芯片管制法案的官方公法编号仍待核实。国内出行数据为预计值，票房按报道时的统计口径标注。",
+  "featuredArticleIds": [
+    "20270102-gulf-conflict-qatar-port-suspension",
+    "20270102-us-ai-chip-export-law-reported",
+    "20270102-china-mini-program-compliance-guidance"
+  ],
+  "items": [
+    {
+      "id": "20270102-gulf-conflict-qatar-port-suspension",
+      "category": "negative",
+      "markets": [
+        "A股",
+        "美股"
+      ],
+      "topic": "中东局势与能源运输",
+      "publishedAt": "2027-01-02T14:29:00+05:30",
+      "timeLabel": "路透北京时间1/2 16:59报道卡塔尔能源港口公告",
+      "title": "中东冲突再度升级，卡塔尔能源暂停旗下两港作业",
+      "summary": "美以对伊朗发起新一轮打击后，卡塔尔能源宣布暂停旗下两港作业，运输受阻若延续，可能推高国际油气价格和运费。",
+      "highlights": [
+        "卡塔尔能源宣布暂停旗下两港作业",
+        "运输受阻若延续，可能推高国际油气价格和运费"
+      ],
+      "analysis": "新华社报道了冲突升级及伊方回应。卡塔尔能源暂停的港口涉及原油和液化天然气运输，官方声明尚未给出恢复时间。总台另报道伊方宣布限制相关海湾石油码头接纳油轮，实际执行和装船变化仍待跟踪。油气公司与航空、物流等用油企业对成本变化的反应可能不同。",
+      "knowledge": {
+        "term": "地缘风险溢价",
+        "aliases": [],
+        "explanation": "即使实物供应暂时没有减少，买家担心将来断供，也可能愿意多付钱锁定货源。这部分因地缘政治风险产生的额外价格称为地缘风险溢价，通常只能估计。",
+        "example": "假设一批原油平时买家愿意出每桶80美元，运输受阻的担忧让买家愿意出85美元，新增的5美元可以用来理解风险溢价。"
+      },
+      "watch": "关注港口何时复工、实际装船与船舶通行量是否减少，以及下一交易时段的油气价格。",
+      "caveat": "截至本期已核实的是冲突升级、卡塔尔能源的停运声明和伊方公告。出口减量、限制实际执行情况和节后期货涨跌均待核实。",
+      "sources": [
+        {
+          "name": "新华社｜美以对伊朗发动新一轮军事打击与伊方回应",
+          "url": "https://www3.xinhuanet.com/world/20270102/2ff208554b6f44a18a985d89b26858fd/c.html",
+          "verification": "full_text",
+          "publishedAt": "2027-01-02T12:00:40+08:00"
+        },
+        {
+          "name": "路透社｜卡塔尔能源宣布暂停旗下两港作业，Devdiscourse 转载",
+          "url": "https://www.devdiscourse.com/article/international/4027738-qatarenergy-suspends-port-operations-orders-all-vessels-to-leave-ras-laffan-and-mesaieed-ports",
+          "verification": "full_text",
+          "publishedAt": "2027-01-02T14:29:00+05:30"
+        },
+        {
+          "name": "卡塔尔通讯社｜卡塔尔能源暂停港口作业的声明，Gulf Times 转载",
+          "url": "https://www.gulf-times.com/article/741326/qatar/all-operations-in-qatarenergy-ports-suspended",
+          "verification": "full_text"
+        },
+        {
+          "name": "中央广播电视总台｜地区局势与伊方宣布的油轮限制",
+          "url": "https://news.cri.cn/20270102/0594e5e5-d2bb-4711-9f40-72aa65515b0b.html",
+          "verification": "full_text",
+          "publishedAt": "2027-01-02T20:19:45+08:00"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2027-01-01",
+          "stage": "background",
+          "text": "上一期记录了美东12月31日交易时段的原油结算价，早于新一轮冲突。",
+          "source": {
+            "name": "FinancialJuice｜12月31日布伦特结算快讯",
+            "url": "https://account2.financialjuice.com/news/2rkVGW/brent-crude-futures-settle-at-90-33-bbl-up-6-01-7-13",
+            "verification": "full_text"
+          },
+          "article": {
+            "date": "2027-01-01",
+            "id": "20270101-crude-year-end-settlement"
+          }
+        },
+        {
+          "date": "2027-01-02",
+          "stage": "outcome",
+          "text": "新华社12:00确认新一轮冲突及伊方回应。",
+          "source": {
+            "name": "新华社｜美以对伊朗发动新一轮军事打击与伊方回应",
+            "url": "https://www3.xinhuanet.com/world/20270102/2ff208554b6f44a18a985d89b26858fd/c.html",
+            "verification": "full_text",
+            "publishedAt": "2027-01-02T12:00:40+08:00"
+          }
+        },
+        {
+          "date": "2027-01-02",
+          "stage": "announcement",
+          "text": "卡塔尔能源宣布暂停旗下两港作业，恢复时间待通知。",
+          "source": {
+            "name": "路透社｜卡塔尔能源宣布暂停旗下两港作业，Devdiscourse 转载",
+            "url": "https://www.devdiscourse.com/article/international/4027738-qatarenergy-suspends-port-operations-orders-all-vessels-to-leave-ras-laffan-and-mesaieed-ports",
+            "verification": "full_text",
+            "publishedAt": "2027-01-02T14:29:00+05:30"
+          }
+        },
+        {
+          "stage": "watch",
+          "text": "等待港口复工通知和实物装运数据。",
+          "source": {
+            "name": "卡塔尔通讯社｜卡塔尔能源暂停港口作业的声明，Gulf Times 转载",
+            "url": "https://www.gulf-times.com/article/741326/qatar/all-operations-in-qatarenergy-ports-suspended",
+            "verification": "full_text"
+          }
+        }
+      ]
+    },
+    {
+      "id": "20270102-us-ai-chip-export-law-reported",
+      "category": "negative",
+      "markets": [
+        "A股",
+        "美股"
+      ],
+      "topic": "先进芯片与出口管制",
+      "publishedAt": "2027-01-02T08:51:00Z",
+      "timeLabel": "北京时间1/2 16:51已有公开报道引述路透更新",
+      "title": "路透报道美国先进芯片出口管制法案成法，官方编号待核实",
+      "summary": "路透社报道美国收紧先进芯片出口管制的法案已经成法，芯片和云服务企业可能面临更多审批要求，官方公法编号仍待核实。",
+      "highlights": [
+        "路透社报道美国收紧先进芯片出口管制的法案已经成法",
+        "可能面临更多审批要求",
+        "官方公法编号仍待核实"
+      ],
+      "analysis": "路透报道称，美国总统未在期限内签署或否决S.6088，法案因而成法。美国政府出版局公开文本列出了指定芯片的出口许可，并要求相关部门制定部分远程算力服务的实施规定。具体哪些订单需要申请、审批要多久，将影响企业安排交付。",
+      "knowledge": {
+        "term": "出口许可",
+        "aliases": [
+          "出口许可证"
+        ],
+        "explanation": "出口许可是对受管制产品、技术或交易的行政批准。监管方可根据产品、用途、买方等条件决定是否需要申请及是否批准。",
+        "example": "假设甲公司对一笔芯片订单必须申请出口许可，接单后还要等监管批准，交货时间就取决于审批进度。"
+      },
+      "watch": "核对美国正式立法记录与公法编号，随后看商务部门实施规则以及企业对在手订单的披露。",
+      "caveat": "成法进展来自路透报道。截稿时可见的美国政府出版局页面是送交总统版本，最终公法编号与生效适用细节仍待官方记录。当前没有据此核实个别公司的订单取消金额。",
+      "sources": [
+        {
+          "name": "路透社｜芯片出口管制成法的更新报道，Investing.com 转载",
+          "url": "https://www.investing.com/news/commodities-news/us-chip-curbs-on-china-set-to-become-law-risking-renewed-trade-tensions-5109685",
+          "verification": "full_text"
+        },
+        {
+          "name": "Guth News｜北京时间16:51引述路透更新并核对可见官方记录",
+          "url": "https://guthlabs.ai/news/story/us-ai-chip-export-controls-act-reported-enacted-without-signature-2027-01-02",
+          "verification": "full_text",
+          "publishedAt": "2027-01-02T08:51:00Z"
+        },
+        {
+          "name": "美国政府出版局｜S.6088送交总统的法案文本",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/xhtml/BILLS-119s6088enr.html",
+          "verification": "full_text"
+        }
+      ]
+    },
+    {
+      "id": "20270102-china-mini-program-compliance-guidance",
+      "category": "neutral",
+      "markets": [
+        "A股",
+        "美股"
+      ],
+      "topic": "小程序电商与合规",
+      "publishedAt": "2027-01-02T10:30:00+08:00",
+      "timeLabel": "市场监管总局北京时间1/2 10:30发布",
+      "title": "三部门发布网络交易小程序合规指引，平台需核验经营者信息",
+      "summary": "三部门发布小程序电商合规指引，平台需至少每六个月更新核验经营者信息，可能增加审核投入，也有助于减少交易纠纷。",
+      "highlights": [
+        "平台需至少每六个月更新核验经营者信息",
+        "可能增加审核投入，也有助于减少交易纠纷"
+      ],
+      "analysis": "市场监管总局、税务总局和国家网信办发布的指引，还涉及平台对高风险经营者的检查及便捷投诉渠道。平台可能需要更多审核人员或系统能力，更可靠的商户信息也可能降低消费者维权成本。",
+      "knowledge": {
+        "term": "平台合规成本",
+        "aliases": [],
+        "explanation": "平台为遵守经营规则支付的资源，包括核验商户、记录交易、处理投诉所需的人力和系统费用。原先已经投入的部分，会影响新增支出。",
+        "example": "假设某平台原来用3人审核商家，定期复核后还要增聘2人并升级系统，这些新增支出属于平台合规成本。"
+      },
+      "watch": "关注平台商家协议、核验流程和投诉数据是否变化，以及公司财报披露的运营投入。",
+      "caveat": "已核实的是指引及其具体要求，各平台的流程调整、实际成本和纠纷变化仍需后续数据。",
+      "sources": [
+        {
+          "name": "市场监管总局｜三部门发布网络交易小程序平台合规经营指引",
+          "url": "https://www.samr.gov.cn/xw/sj/art/2027/art_e6fffee4452f45a1a2a0a970de7f8766.html",
+          "verification": "full_text",
+          "publishedAt": "2027-01-02T10:30:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "20270102-china-new-year-day-two-mobility",
+      "category": "neutral",
+      "markets": [
+        "A股"
+      ],
+      "topic": "假期出行与旅游消费",
+      "publishedAt": "2027-01-02T15:57:00+08:00",
+      "timeLabel": "央视新闻北京时间1/2 15:57报道交通运输部预计值",
+      "title": "元旦假期次日跨区域人员流动量预计1.86亿人次",
+      "summary": "交通运输部预计假期第二天跨区域人员流动量约1.86亿人次、同比增0.8%，出行需求略有增长，消费表现仍需收入数据验证。",
+      "highlights": [
+        "预计假期第二天跨区域人员流动量约1.86亿人次",
+        "同比增0.8%",
+        "消费表现仍需收入数据验证"
+      ],
+      "analysis": "全国次日客流的预计值反映了出行规模，还需结合消费额才能了解花费。作为地方例子，扬子晚报1月1日晚报道，据银联商务估算，南京假期首日含跨年夜的文旅消费为23.7亿元、同比增长28.5%。两项数据的地区、时段和指标不同。",
+      "knowledge": {
+        "term": "人均消费",
+        "aliases": [],
+        "explanation": "把一段时期的消费额除以相同地区和口径的人数或人次，就能得到平均每人或每人次消费额。客流增加时，人均消费和总收入可能各自有不同变化。",
+        "example": "假设景区游客从100人增加到110人，门票收入维持1000元，人均门票消费就从10元降到约9.09元。"
+      },
+      "watch": "关注交通运输部假期汇总和文旅部门收入数据，再比较客流和人均消费是否同步增长。",
+      "caveat": "1.86亿人次为假期次日的全国预计值。南京消费金额为当地监测估算，包含跨年夜，不能用来推算全国或上市公司的实际收入。",
+      "sources": [
+        {
+          "name": "央视新闻｜交通运输部元旦假期第二日客流预计值，京报网转载",
+          "url": "https://news.bjd.com.cn/2027/01/02/12090146.shtml",
+          "verification": "full_text",
+          "publishedAt": "2027-01-02T15:57:00+08:00"
+        },
+        {
+          "name": "扬子晚报｜南京市监测客流及银联商务文旅消费估算",
+          "url": "https://www.yzwb.net/news/jiangsu/nanjing/202701/t20270101_428568.html",
+          "verification": "full_text",
+          "publishedAt": "2027-01-01T22:11:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "20270102-china-new-year-film-box-office",
+      "category": "neutral",
+      "markets": [
+        "A股"
+      ],
+      "topic": "电影票房与院线",
+      "publishedAt": "2027-01-02T17:40:00+08:00",
+      "timeLabel": "北京时间1/2 17:40媒体转引灯塔专业版数据",
+      "title": "元旦档票房突破4亿元，含点映和预售",
+      "summary": "灯塔专业版数据显示，含点映和预售的元旦档电影票房已超4亿元，为观察院线假期客流提供参考。",
+      "highlights": [
+        "含点映和预售的元旦档电影票房已超4亿元"
+      ],
+      "analysis": "点映是正式上映前的少量场次，预售则可能对应还未放映的场次。两项都计入时，档期票房可以提前体现部分购票需求。片方和院线还要按各自协议分账，行业票房增长对单家公司的影响取决于参与的影片和比例。",
+      "knowledge": {
+        "term": "预售票房",
+        "aliases": [],
+        "explanation": "预售票房来自观众提前购买未来场次的电影票。看实时票房时，先确认金额有没有计入预售、点映以及对应哪些日期。",
+        "example": "假设今天已放映场次卖出80万元电影票，未来两天的场次已预售20万元，含预售的合计为100万元。"
+      },
+      "watch": "看假期结束后的完整票房、实际观影人次及主要影片表现，并按相同口径比较往年。",
+      "caveat": "这里引用的是灯塔专业版报道时的口径，包含点映和预售。不同平台或不同统计时点的数字可有差异，最终档期票房及各公司分账仍待确认。",
+      "sources": [
+        {
+          "name": "财闻｜灯塔专业版元旦档票房，东方财富网转载",
+          "url": "https://finance.eastmoney.com/a/202701023969990519.html",
+          "verification": "full_text",
+          "publishedAt": "2027-01-02T17:40:00+08:00"
+        },
+        {
+          "name": "证券时报｜猫眼专业版统计元旦档新片票房",
+          "url": "https://www.stcn.com/article/detail/4405033.html",
+          "verification": "full_text",
+          "publishedAt": "2027-01-02T17:05:00+08:00"
+        }
+      ]
+    }
+  ]
+}
